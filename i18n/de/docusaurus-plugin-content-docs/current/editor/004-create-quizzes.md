@@ -66,7 +66,11 @@ Denk daran:
 - **Teste und spiele** jederzeit
 - **Veröffentliche** dein Quiz, wenn es bereit ist zum Teilen
 
-> 📢 Um ein Quiz zu veröffentlichen, muss es **mindestens 14 Fragen** enthalten. Nach der Veröffentlichung wird es der Community zugänglich - du kannst es aber bei Bedarf später wieder zurückziehen.
+Oben im Editor steht **Gespeichert** oder **Ungespeicherte Änderungen**. Klicke auf diesen Status oder drücke Strg+S, um zu speichern. Du kannst das Quiz nur spielen, wenn alles gespeichert ist.
+
+Das Drei-Punkte-Menü am Ende der Kopfzeile enthält alles Weitere: die Ansichten **Bauen** und **Schreiben**, die Teamaktivität und die Optionen, das Quiz zu duplizieren oder zu löschen.
+
+> 📢 Um ein Quiz zu veröffentlichen, muss es **mindestens 14 Fragen** enthalten. Nach der Veröffentlichung wird es der Community zugänglich - du kannst es aber bei Bedarf später wieder zurückziehen. Nach dem Veröffentlichen zeigt die Schaltfläche **Veröffentlichen** den Text **Veröffentlicht** oder dass das Quiz in Prüfung ist. Klicke darauf, um **Veröffentlichung rückgängig machen** zu finden.
 
 > 📝 **Veröffentlichen ist vollkommen optional.** Du kannst jedes Quiz oder Round-About privat spielen, ohne es zu veröffentlichen. Das ist ideal für den persönlichen Gebrauch, zum Testen oder für private Events.
 
@@ -74,13 +78,13 @@ Denk daran:
 
 ## ▶️ Testen & Spielen
 
-Wenn du bereit bist, dein Quiz zu testen oder zu starten, drücke den **Start Quiz** Button. Du siehst dann folgende Optionen:
+Wenn du bereit bist, dein Quiz zu testen oder zu starten, speichere es und klicke oben im Editor auf **Spielen**. Hat das Quiz einen Quizmaster, steht auf der Schaltfläche **Live spielen** und sie startet ein QuizWitz Live-Spiel. Klicke auf den Pfeil daneben, um alle Optionen zu sehen:
 
 ![Quiz playlinks](/images/quiz-playlinks.png)
 
-- **[Partyspiel spielen](../players/001-playing-quizwitz.md)** - Ein Gelegenheits-Quizerlebnis, das du mit Freunden auf dem gleichen Bildschirm oder per Bildschirmfreigabe genießen kannst. Das Spiel läuft automatisch; der Gastgeber kann es pausieren, hat aber keine weitere Kontrolle über das Tempo.
-- **[Start QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Starte ein professionelles Live-Quiz-Event mit der Quizmaster-App. Dies ist der \*\*einzige Modus, in dem der Quizmaster das Tempo des Spiels kontrolliert.
-- **[Konferenzmodus starten (PRO)](../tutorials/050-conference-booth.md)** - Veranstalte ein Konferenz-Quiz für ein größeres Publikum mit zugewiesenen Plätzen, Team-Codes und Produktionswerkzeugen. Wie Partyspiele laufen auch Konferenzspiele automatisch.
+- **[Spielen](../players/001-playing-quizwitz.md)** (Party Game) - Ein Gelegenheits-Quizerlebnis, das du mit Freunden auf dem gleichen Bildschirm oder per Bildschirmfreigabe genießen kannst. Das Spiel läuft automatisch; der Gastgeber kann es pausieren, hat aber keine weitere Kontrolle über das Tempo.
+- **[Live spielen (PRO)](../quizmaster/001-introduction.md)** - Starte ein professionelles Live-Quiz-Event mit der Quizmaster-App. Dies ist der \*\*einzige Modus, in dem der Quizmaster das Tempo des Spiels kontrolliert.
+- **[Präsentation (PRO)](../tutorials/050-conference-booth.md)** (Konferenzmodus) - Veranstalte ein Konferenz-Quiz für ein größeres Publikum mit zugewiesenen Plätzen, Team-Codes und Produktionswerkzeugen. Wie Partyspiele laufen auch Konferenzspiele automatisch.
 
 ---
 

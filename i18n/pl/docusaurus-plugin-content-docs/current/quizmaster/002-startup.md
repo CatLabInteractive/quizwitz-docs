@@ -13,7 +13,7 @@ Witamy w QuizWitz Live - profesjonalnym sposobie prowadzenia quizów dla drużyn
 
 Grę QuizWitz Live możesz rozpocząć z edytora quizów lub bezpośrednio ze swojej kolekcji quizów.
 
-- W edytorze quizów kliknij **„Uruchom QuizWitz Live”**  
+- W edytorze quizów kliknij **Graj na żywo**. Jeśli na przycisku widnieje **Graj**, kliknij strzałkę obok niego i wybierz **Graj na żywo**  
   ![Uruchom QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - W swojej kolekcji kliknij **ikonę Live**, aby uruchomić grę  

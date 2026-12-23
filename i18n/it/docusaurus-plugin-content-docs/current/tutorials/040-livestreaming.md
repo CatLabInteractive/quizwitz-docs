@@ -15,7 +15,7 @@ Con QuizWitz Live è facile organizzare un quiz in diretta streaming completamen
 
 Il quizmaster è il cuore del tuo evento. Gestisce il ritmo, presenta le domande e mantiene coinvolto il pubblico.
 
-Usa la **Quizmaster App** per avviare il gioco. Avvia QuizWitz Live dall’editor del quiz cliccando su **Avvia QuizWitz Live**.
+Usa la **Quizmaster App** per avviare il gioco. Avvia QuizWitz Live dall’editor del quiz cliccando su **Gioca dal vivo**.
 
 > 💡 La Quizmaster App è una **web app** - non serve installare nulla. Basta andare su [**quizwitz.tv**](https://quizwitz.tv) sul tuo dispositivo quizmaster e inserire il **codice quizmaster**.
 

@@ -15,7 +15,7 @@ A QuizWitz Live-val könnyű teljesen interaktív élő közvetítéses kvízt v
 
 A quizmaster az eseményed szíve. Ő irányítja a tempót, bemutatja a kérdéseket, és leköti a közönségedet.
 
-A játék levezetéséhez használd a **Quizmaster appot**. Indítsd el a QuizWitz Live-ot a kvízszerkesztőből a **QuizWitz Live indítása** gombra kattintva.
+A játék levezetéséhez használd a **Quizmaster appot**. Indítsd el a QuizWitz Live-ot a kvízszerkesztőből az **Élő játék** gombra kattintva.
 
 > 💡 A Quizmaster app egy **webalkalmazás** - nincs telepítés. Csak menj a [**quizwitz.tv**](https://quizwitz.tv) oldalra a quizmaster eszközödön, és írd be a **quizmaster kódot**.
 

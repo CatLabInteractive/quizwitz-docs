@@ -5,7 +5,7 @@ title: Quizalternativer
 
 # ⚙️ Quizalternativer
 
-Når du lager en quiz, kan du åpne panelet **Quizinnstillinger** for å konfigurere overordnet oppførsel og presentasjonsvalg. Disse innstillingene gjelder for **hele quizen**.
+Når du lager en quiz, klikker du på **Innstillinger** (tannhjulet) øverst i editoren for å åpne innstillingspanelet. Der konfigurerer du overordnet oppførsel og presentasjonsvalg for **hele quizen**. Lukk panelet ved å klikke på lukkeknappen, klikke utenfor panelet eller trykke på Escape.
 
 | ![Åpne quizalternativene](/images/open-quiz-options.png) | ![Quizalternativer](/images/quiz-options.png) |
 | :------------------------------------------------------: | :-------------------------------------------: |
@@ -50,31 +50,35 @@ Gjør quizen din rikere med bilder, lyd eller video i bestemte felt:
 
 - **Under spillets avslutning** - (Bare lyd) Spilles av over skjermen der vinneren avsløres
 
+Logoene, venteskjermen, bakgrunnen og tilkoblingsskjermen ligger under **Merkevare og skjermer** i innstillingspanelet. Vedlegg før og etter quizen legger du til i selve quizen, i begynnelsen og på slutten.
+
 📘 Tekniske detaljer og anbefalinger finner du i [veiledningen for vedlegg](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Ekstra alternativer
+## 🔧 Alternativer for spillingen
 
 Valgfrie innstillinger for å tilpasse spillet og synligheten:
 
-- **Slå på flerspiller** - Standard PÅ. Gjør det mulig å spille som partyspill med venner
-- **Tilfeldig rundefølge** - Stokk rekkefølgen på rundene
+- **Flerspiller** - Standard PÅ. Gjør det mulig å spille som partyspill med venner
+- **Stokk om rundene** - Stokk rekkefølgen på rundene
   > ⚠️ Anbefales ikke når du forbereder [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Tillat brukere å vurdere spørsmål** - Lar spillerne vurdere hvert spørsmål etter en runde
-- **Slå på kommentarer** - Tillat tilbakemeldinger etter publisering
-- **Gå videre når alle har svart** - Hvis dette er aktivert, hopper spillet videre når alle spillerne har svart
+- **Tillat vurderinger** - Lar spillerne vurdere hvert spørsmål etter en runde
+- **Tillat kommentarer** - Tillat tilbakemeldinger etter publisering
+- **Avslutt tidlig når alle har svart** - Hvis dette er aktivert, hopper spillet videre når alle spillerne har svart
   > ⏱️ Anbefales ved bruk av **Tidsbasert poengberegning**
 
 ---
 
-## 📤 Del eller bygg inn
+## 🎛️ Avanserte spillinnstillinger
 
-Lager delingslenker eller innbyggingskode med avanserte spillinnstillinger.
+Lager spillelenker eller innbyggingskode med din egen spillmodus og dine egne spillalternativer. Lagre quizen, klikk på pilen ved siden av **Spill** og velg **Avanserte spillinnstillinger** nederst i menyen.
 
 ---
 
 ## 📜 Tekst for quizmasteren
+
+Slå først på **Presentert av en quizmaster** i innstillingspanelet. Uten denne innstillingen er tekstene til quizmasteren skjult.
 
 Legg til egne instruksjoner for quizmasteren til:
 

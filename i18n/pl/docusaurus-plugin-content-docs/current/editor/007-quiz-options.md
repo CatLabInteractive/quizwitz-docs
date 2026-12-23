@@ -5,7 +5,7 @@ title: Opcje quizu
 
 # ⚙️ Opcje quizu
 
-Podczas tworzenia quizu możesz otworzyć panel **Ustawienia quizu**, aby skonfigurować ogólne zachowanie i opcje prezentacji. Te ustawienia dotyczą **całego quizu**.
+Podczas tworzenia quizu kliknij **Ustawienia** (ikona koła zębatego) w nagłówku edytora, aby otworzyć panel ustawień. Skonfigurujesz tam ogólne zachowanie i opcje prezentacji **całego quizu**. Aby zamknąć panel, kliknij przycisk zamykania, kliknij poza panelem lub naciśnij Escape.
 
 | ![Otwieranie opcji quizu](/images/open-quiz-options.png) | ![Opcje quizu](/images/quiz-options.png) |
 | :------------------------------------------------------: | :--------------------------------------: |
@@ -50,31 +50,35 @@ Wzbogać quiz o obrazy, dźwięk lub filmy w określonych slotach:
 
 - **Podczas zakończenia gry** - (Tylko audio) Odtwarzane podczas ekranu ogłoszenia zwycięzcy
 
+Logo, ekran oczekiwania, tło i ekran dołączania znajdziesz w sekcji **Branding i ekrany** panelu ustawień. Załączniki przed quizem i po quizie dodajesz w samym quizie, na jego początku i końcu.
+
 📘 Szczegóły techniczne i zalecenia znajdziesz w [przewodniku po załącznikach](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Dodatkowe opcje
+## 🔧 Opcje rozgrywki
 
 Opcjonalne ustawienia do dostosowania rozgrywki i widoczności:
 
-- **Włącz tryb wieloosobowy** - Domyślnie WŁĄCZONE. Umożliwia wspólną grę ze znajomymi
+- **Tryb wieloosobowy** - Domyślnie WŁĄCZONE. Umożliwia wspólną grę ze znajomymi
 - **Losowa kolejność rund** - Przetasuj kolejność rund
   > ⚠️ Niezalecane przy przygotowaniach do [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Zezwalaj użytkownikom na ocenianie pytań** - Gracze mogą ocenić każde pytanie po rundzie
-- **Włącz komentarze** - Zezwól na opinie po publikacji
-- **Przyspiesz, gdy wszyscy odpowiedzą** - Po włączeniu gra przechodzi dalej, gdy wszyscy gracze odpowiedzą
+- **Zezwalaj na oceny** - Gracze mogą ocenić każde pytanie po rundzie
+- **Zezwalaj na komentarze** - Zezwól na opinie po publikacji
+- **Zakończ wcześniej, gdy wszyscy odpowiedzą** - Po włączeniu gra przechodzi dalej, gdy wszyscy gracze odpowiedzą
   > ⏱️ Zalecane przy korzystaniu z **punktacji zależnej od czasu**
 
 ---
 
-## 📤 Udostępnianie lub osadzanie
+## 🎛️ Zaawansowane ustawienia gry
 
-Generuje linki do udostępniania lub kod do osadzenia z zaawansowanymi ustawieniami gry.
+Tworzy linki do gry lub kod do osadzenia z wybranym przez ciebie trybem i opcjami gry. Zapisz quiz, kliknij strzałkę obok przycisku **Graj** i wybierz **Zaawansowane ustawienia gry** na dole menu.
 
 ---
 
 ## 📜 Teksty dla quizmastera
+
+Najpierw włącz **Prowadzone przez quizmastera** w panelu ustawień. Bez tego ustawienia teksty dla quizmastera są ukryte.
 
 Dodaj własne instrukcje dla quizmastera na:
 

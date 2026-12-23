@@ -13,7 +13,7 @@ Boas-vindas ao QuizWitz Live - a forma profissional de conduzir quizzes para equ
 
 Podes iniciar um jogo do QuizWitz Live a partir do editor de quiz ou diretamente a partir da tua coleção de quizzes.
 
-- No editor do quiz, clica em **'Iniciar QuizWitz Live'**  
+- No editor do quiz, clica em **Reproduzir ao vivo**. Se o botão mostrar **Jogar**, clica na seta ao lado e escolhe **Reproduzir ao vivo**  
   ![Start QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Na tua coleção, clica no **ícone Live** para iniciar  

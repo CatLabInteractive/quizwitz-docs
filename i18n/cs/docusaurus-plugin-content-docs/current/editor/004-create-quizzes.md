@@ -66,7 +66,11 @@ Nezapomeň:
 - Kdykoli ho **otestovat a zahrát si ho**
 - Až bude připravený ke sdílení, **publikovat** ho
 
-> 📢 Aby šel kvíz publikovat, musí obsahovat **alespoň 14 otázek**. Po zveřejnění bude dostupný komunitě - ale v případě potřeby jeho zveřejnění můžeš později zrušit.
+Záhlaví ukazuje **Uloženo** nebo **Neuložené změny**. Kvíz uložíš kliknutím na tento stav nebo klávesami Ctrl+S. Hrát ho můžeš, jen když je všechno uložené.
+
+Nabídka se třemi tečkami na konci záhlaví obsahuje vše ostatní: zobrazení **Postavit** a **Napsat**, aktivitu týmu a možnosti kvíz duplikovat nebo smazat.
+
+> 📢 Aby šel kvíz publikovat, musí obsahovat **alespoň 14 otázek**. Po zveřejnění bude dostupný komunitě - ale v případě potřeby jeho zveřejnění můžeš později zrušit. Po publikování tlačítko **Publikovat** ukazuje **Zveřejněno**, nebo že je kvíz v recenzi. Po kliknutí na něj najdeš **Zrušit publikování**.
 
 > 📝 **Publikování je zcela volitelné.** Jakýkoli kvíz nebo Round-About si můžeš zahrát soukromě bez publikování. Skvělé pro osobní použití, testování nebo soukromé události.
 
@@ -74,13 +78,13 @@ Nezapomeň:
 
 ## ▶️ Testování a hraní
 
-Až budeš připravený/připravená kvíz otestovat nebo spustit, stiskni tlačítko **Spustit kvíz**. Uvidíš následující možnosti:
+Až budeš chtít kvíz otestovat nebo spustit, ulož ho a klikni v záhlaví editoru na **Hrát**. Pokud má kvíz quizmastera, na tlačítku je **Hrát živě** a spustí se hra QuizWitz Live. Kliknutím na šipku vedle tlačítka zobrazíš všechny možnosti:
 
 ![Odkazy pro hraní kvízu](/images/quiz-playlinks.png)
 
-- **[Hrát Party hru](../players/001-playing-quizwitz.md)** - Nenucený kvízový zážitek s přáteli na stejné obrazovce nebo přes sdílení obrazovky. Hra běží automaticky; hostitel ji může zastavit, ale nemá žádnou další kontrolu nad pacemi.
-- **[Spustit QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Spusť profesionální živou kvízovou akci pomocí Quizmaster App. Tohle je **jediný režim, kde kvízmistr ovládá pacing** hry.
-- **[Spustit konferenční režim (PRO)](../tutorials/050-conference-booth.md)** - Hostuj kvíz v konferenčním stylu pro větší publikum s přiřazenými místy, týmovými kódy a produkčními nástroji. Stejně jako Party Games, konferenční hry běží automaticky.
+- **[Hrát](../players/001-playing-quizwitz.md)** (Party hra) - Nenucený kvízový zážitek s přáteli na stejné obrazovce nebo přes sdílení obrazovky. Hra běží automaticky; hostitel ji může zastavit, ale nemá žádnou další kontrolu nad pacemi.
+- **[Hrát živě (PRO)](../quizmaster/001-introduction.md)** - Spusť profesionální živou kvízovou akci pomocí Quizmaster App. Tohle je **jediný režim, kde kvízmistr ovládá pacing** hry.
+- **[Zobrazení (PRO)](../tutorials/050-conference-booth.md)** (Konferenční režim) - Hostuj kvíz v konferenčním stylu pro větší publikum s přiřazenými místy, týmovými kódy a produkčními nástroji. Stejně jako Party Games, konferenční hry běží automaticky.
 
 ---
 
@@ -89,7 +93,7 @@ Až budeš připravený/připravená kvíz otestovat nebo spustit, stiskni tlač
 Chceš nasimulovat celý průběh kvízu? Použij pokročilé nástroje pro testování:
 
 - **Simulovat** - Spusť testovací průchod s boty (bez prezentace)
-- **Simulovat Live** - Nasimuluj celou hru [QuizWitz Live](../quizmaster/001-introduction.md) s boty, včetně zobrazení pro quizmastera, porotu a hráče
+- **Simulovat živě** - Nasimuluj celou hru [QuizWitz Live](../quizmaster/001-introduction.md) s boty, včetně zobrazení pro quizmastera, porotu a hráče
 
 ---
 

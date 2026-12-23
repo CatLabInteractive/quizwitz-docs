@@ -31,13 +31,13 @@ Repete estes passos para todas as rondas do quiz.
 
 ## 🚀 Inicia o torneio
 
-Os torneios só podem ser iniciados a partir do menu **Opções avançadas do jogo**.
+Os torneios só podem ser iniciados a partir de **Configurações avançadas de jogo**.
 
-1. Seleciona **Jogar quiz** e escolhe **Opções avançadas do jogo**.
+1. No editor do quiz, clica na seta ao lado de **Jogar** e escolhe **Configurações avançadas de jogo**.
 
    ![Uma captura de ecrã do menu 'Iniciar quiz'](/images/tutorials/tournament/tournament-start.png)
 
-2. Na janela pop-up, seleciona o modo de jogo **Torneio** e clica em **Gerar link de jogo**.
+2. Na janela pop-up, seleciona o modo de jogo **Torneio** e clica em **Criar link de jogo com estas definições**.
 
    ![Uma captura de ecrã do menu 'Opções avançadas do jogo'](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

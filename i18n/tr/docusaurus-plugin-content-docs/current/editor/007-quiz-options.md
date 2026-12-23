@@ -5,7 +5,7 @@ title: Quiz seçenekleri
 
 # ⚙️ Quiz seçenekleri
 
-Bir quiz oluştururken genel davranışı ve sunum seçeneklerini yapılandırmak için **Quiz ayarları** panelini açabilirsin. Bu ayarlar **quizin tamamı** için geçerlidir.
+Bir quiz oluştururken ayarlar panelini açmak için editörün üst kısmındaki **Ayarlar** düğmesine (dişli simgesi) tıkla. **Quizin tamamı** için genel davranışı ve sunum seçeneklerini burada yapılandırırsın. Paneli kapatmak için kapatma düğmesine tıkla, panelin dışına tıkla veya Escape tuşuna bas.
 
 | ![Quiz seçeneklerini açma](/images/open-quiz-options.png) | ![Quiz seçenekleri](/images/quiz-options.png) |
 | :-------------------------------------------------------: | :-------------------------------------------: |
@@ -50,31 +50,35 @@ Quizini belirli yuvalarda görseller, ses veya videoyla zenginleştir:
 
 - **Oyun kapanışı sırasında** - (Yalnızca ses) Kazananın açıklandığı ekran boyunca çalar
 
+Logolar, bekleme ekranı, arka plan ve bağlantı ekranı ayarlar panelindeki **Marka ve ekranlar** bölümündedir. Quizden önceki ve sonraki ekleri quizin içinde, başında ve sonunda eklersin.
+
 📘 Teknik ayrıntılar ve öneriler için [ekler kılavuzuna](../editor/006-attachments.md) göz at.
 
 ---
 
-## 🔧 Ekstra seçenekler
+## 🔧 Oynanış seçenekleri
 
 Oyunu ve görünürlüğü özelleştirmek için isteğe bağlı ayarlar:
 
-- **Çok oyunculuyu etkinleştir** - Varsayılan olarak AÇIK. Arkadaşlarla Parti Oyunu oynamaya olanak tanır
-- **Rastgele tur sırası** - Turların sırasını karıştır
+- **Çok oyunculu** - Varsayılan olarak AÇIK. Arkadaşlarla Parti Oyunu oynamaya olanak tanır
+- **Turları karıştır** - Turların sırasını karıştır
   > ⚠️ [QuizWitz Live](../quizmaster/001-introduction.md) için hazırlık yaparken önerilmez
-- **Kullanıcıların soruları puanlamasına izin ver** - Oyuncuların her turdan sonra her soruyu puanlamasını sağlar
-- **Yorumları etkinleştir** - Yayınladıktan sonra geri bildirime izin ver
-- **Herkes cevapladığında hızlandır** - Etkinleştirilirse, tüm oyuncular cevap verdiğinde oyun ileri atlar
+- **Puanlamaya izin ver** - Oyuncuların her turdan sonra her soruyu puanlamasını sağlar
+- **Yorumlara izin ver** - Yayınladıktan sonra geri bildirime izin ver
+- **Herkes cevap verince erken bitir** - Etkinleştirilirse, tüm oyuncular cevap verdiğinde oyun ileri atlar
   > ⏱️ **Zamana dayalı puanlama** kullanılırken önerilir
 
 ---
 
-## 📤 Paylaş veya yerleştir
+## 🎛️ Gelişmiş oyun ayarları
 
-Gelişmiş oyun ayarlarıyla paylaşım bağlantıları veya yerleştirme kodu oluşturur.
+Kendi oyun modun ve oyun seçeneklerinle oynatma bağlantıları veya yerleştirme kodu oluşturur. Quizini kaydet, **Oyna** düğmesinin yanındaki oka tıkla ve menünün en altında **Gelişmiş oyun ayarları** seçeneğini seç.
 
 ---
 
 ## 📜 Quizmaster metni
+
+Önce ayarlar panelinde **Bir quizmaster tarafından sunulur** seçeneğini aç. Bu ayar kapalıyken quizmaster metinleri gizlidir.
 
 Şunlar için özel quizmaster talimatları ekle:
 

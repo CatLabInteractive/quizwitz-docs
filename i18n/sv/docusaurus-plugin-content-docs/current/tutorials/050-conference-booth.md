@@ -50,8 +50,8 @@ Varje gång quizet körs väljer QuizWitz 5 slumpmässiga frågor från varje ru
 
 Det snabbaste sättet att starta ditt konferensquiz:
 
-1. Klicka på **Spela quiz**.
-2. Välj **Starta konferensläge**.
+1. Klicka på pilen bredvid **Spela** i quizredigeraren.
+2. Välj **Presentation** (Konferensläge).
 
 I det här läget använder spelarna sina telefoner för att ansluta via spellänken på spelskärmen.  
 När alla är redo trycker monterns värd på Enter - och spelet körs automatiskt.  
@@ -59,10 +59,10 @@ När spelet är slut tar ett tryck på Enter dig direkt tillbaka till anslutning
 
 ---
 
-## ⚙️ Avancerade spelalternativ
+## ⚙️ Avancerade spelinställningar
 
 Vill du ha mer kontroll?  
-Välj **Avancerade spelalternativ** och välj **konferensläge** i lägesväljaren.  
+Välj **Avancerade spelinställningar** och välj **konferensläge** i lägesväljaren.  
 Du får en unik länk med alla alternativ du har valt.
 
 - **Fråga efter spelarnas e-post:**  

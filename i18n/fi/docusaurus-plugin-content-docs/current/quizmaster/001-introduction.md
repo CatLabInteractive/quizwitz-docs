@@ -10,7 +10,7 @@ title: Johdanto
 Onnistuneen QuizWitz Live -tapahtuman ensimmäinen ainesosa on innostava visamestari - joku, joka ohjaa peliä ja pitää tunnelman korkealla. Visamestari johtaa visan kulkua, lukee kysymykset ääneen ja tuo sen ylimääräisen kipinän, joka viihdyttää yleisöä.
 
 Ota tapahtumasi täysin hallintaan **Quizmaster-sovelluksella**, joka on suunniteltu nimenomaan QuizWitz Liveä varten.  
-Voit käynnistää QuizWitz Liven suoraan visaeditorista napsauttamalla **”Käynnistä QuizWitz Live”**.
+Voit käynnistää QuizWitz Liven suoraan visaeditorista napsauttamalla **Pelaa livenä**.
 
 > 💡 **Huom:** Quizmaster-sovellus on **verkkosovellus** - mitään ei tarvitse asentaa. Mene vain selaimellasi osoitteeseen [**quizwitz.tv**](https://quizwitz.tv), niin pääset käyttämään sitä älylaitteellasi.
 

@@ -50,8 +50,8 @@ Przy każdym uruchomieniu quizu QuizWitz wybierze 5 losowych pytań z każdej ru
 
 Najszybszy sposób na uruchomienie quizu konferencyjnego:
 
-1. Kliknij **Zagraj w quiz**.
-2. Wybierz **Uruchom tryb konferencyjny**.
+1. W edytorze quizów kliknij strzałkę obok przycisku **Graj**.
+2. Wybierz **Prezentacja** (Tryb konferencyjny).
 
 W tym trybie gracze łączą się telefonami z grą za pomocą linku widocznego na ekranie gry.  
 Gdy wszyscy są gotowi, gospodarz stoiska naciska Enter - i gra toczy się automatycznie.  
@@ -59,10 +59,10 @@ Po zakończeniu gry naciśnięcie Enter przenosi cię z powrotem do ekranu doł�
 
 ---
 
-## ⚙️ Zaawansowane opcje gry
+## ⚙️ Zaawansowane ustawienia gry
 
 Chcesz mieć większą kontrolę?  
-Wybierz **Zaawansowane opcje gry** i w selektorze trybu wybierz **tryb konferencyjny**.  
+Wybierz **Zaawansowane ustawienia gry** i w selektorze trybu wybierz **tryb konferencyjny**.  
 Otrzymasz unikalny link ze wszystkimi wybranymi opcjami.
 
 - **Pytaj graczy o e-mail:**  

@@ -50,8 +50,8 @@ Sempre que o quiz é executado, o QuizWitz vai selecionar 5 perguntas aleatória
 
 A forma mais rápida de iniciar o teu quiz de conferência:
 
-1. Clica em **Jogar quiz**.
-2. Seleciona o **modo de conferência**.
+1. No editor do quiz, clica na seta ao lado de **Jogar**.
+2. Seleciona **Apresentação** (Modo conferência).
 
 Neste modo, os jogadores usam os telemóveis deles para se ligar ao link do jogo no ecrã do jogo.  
 Quando todos estiverem prontos, o anfitrião do stand prime Enter - e o jogo corre automaticamente.  
@@ -59,10 +59,10 @@ Depois de o jogo terminar, ao premir Enter voltas diretamente ao ecrã de ligaç
 
 ---
 
-## ⚙️ Opções avançadas do jogo
+## ⚙️ Configurações avançadas de jogo
 
 Queres mais controlo?  
-Escolhe **Opções avançadas do jogo** e seleciona **Modo de conferência** no seletor de modo.  
+Escolhe **Configurações avançadas de jogo** e seleciona **Modo de conferência** no seletor de modo.  
 Vais receber um link único com todas as opções que escolheste.
 
 - **Pedir o email dos jogadores:**  

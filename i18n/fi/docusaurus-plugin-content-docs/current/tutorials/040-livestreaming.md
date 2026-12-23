@@ -15,7 +15,7 @@ QuizWitz Liven avulla on helppo isännöidä täysin vuorovaikutteinen livelähe
 
 Visamestari on tapahtumasi sydän. Hän ohjaa tahtia, esittää kysymykset ja pitää yleisön mukana.
 
-Pyöritä peliä **Quizmaster-sovelluksella**. Käynnistä QuizWitz Live visaeditorista napsauttamalla **Käynnistä QuizWitz Live**.
+Pyöritä peliä **Quizmaster-sovelluksella**. Käynnistä QuizWitz Live visaeditorista napsauttamalla **Pelaa livenä**.
 
 > 💡 Quizmaster-sovellus on **verkkosovellus** - mitään ei tarvitse asentaa. Mene vain visamestarin laitteella osoitteeseen [**quizwitz.tv**](https://quizwitz.tv) ja syötä **visamestarikoodi**.
 

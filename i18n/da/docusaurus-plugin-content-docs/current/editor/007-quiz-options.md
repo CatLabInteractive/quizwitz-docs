@@ -5,7 +5,7 @@ title: Quizindstillinger
 
 # ⚙️ Quizindstillinger
 
-Når du opretter en quiz, kan du åbne panelet **Quizindstillinger** for at indstille den overordnede opførsel og præsentation. Disse indstillinger gælder for **hele quizzen**.
+Når du opretter en quiz, skal du klikke på **Indstillinger** (tandhjulet) øverst i editoren for at åbne indstillingspanelet. Der indstiller du den overordnede opførsel og præsentation for **hele quizzen**. Luk panelet ved at klikke på lukkeknappen, klikke uden for panelet eller trykke på Escape.
 
 | ![Åbn quizindstillinger](/images/open-quiz-options.png) | ![Quizindstillinger](/images/quiz-options.png) |
 | :-----------------------------------------------------: | :--------------------------------------------: |
@@ -50,31 +50,35 @@ Gør din quiz mere spændende med billeder, lyd eller video i bestemte felter:
 
 - **Under spillets outro** - (kun lyd) Afspilles over skærmen, hvor vinderen afsløres
 
+Logoerne, venteskærmen, baggrunden og tilslutningsskærmen finder du under **Branding & skærme** i indstillingspanelet. Vedhæftninger før og efter quizzen tilføjer du i selve quizzen, i begyndelsen og i slutningen.
+
 📘 Tekniske detaljer og anbefalinger finder du i [vejledningen om vedhæftninger](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Ekstra muligheder
+## 🔧 Spilmuligheder
 
 Valgfrie indstillinger til at tilpasse spillet og synligheden:
 
-- **Slå multiplayer til** - Slået TIL som standard. Gør det muligt at spille et Partyspil med venner
-- **Tilfældig rækkefølge af runder** - Bland rækkefølgen af runderne
+- **Multiplayer** - Slået TIL som standard. Gør det muligt at spille et Partyspil med venner
+- **Bland runderne** - Bland rækkefølgen af runderne
   > ⚠️ Anbefales ikke, når du forbereder [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Tillad brugere at bedømme spørgsmål** - Lader spillerne bedømme hvert spørgsmål efter en runde
-- **Slå kommentarer til** - Tillad feedback efter udgivelse
-- **Sæt tempoet op, når alle har svaret** - Hvis det er slået til, springer spillet videre, når alle spillere har svaret
+- **Tillad bedømmelser** - Lader spillerne bedømme hvert spørgsmål efter en runde
+- **Tillad kommentarer** - Tillad feedback efter udgivelse
+- **Afslut tidligt, når alle har svaret** - Hvis det er slået til, springer spillet videre, når alle spillere har svaret
   > ⏱️ Anbefales ved brug af **tidsbaseret pointgivning**
 
 ---
 
-## 📤 Del eller indlejr
+## 🎛️ Avancerede spilindstillinger
 
-Genererer delingslinks eller indlejringskode med avancerede spilindstillinger.
+Laver links til spillet eller indlejringskode med din egen spiltilstand og dine egne spilmuligheder. Gem quizzen, klik på pilen ved siden af **Spil**, og vælg **Avancerede spilindstillinger** nederst i menuen.
 
 ---
 
 ## 📜 Tekster til quizmasteren
+
+Slå først **Præsenteres af en quizmaster** til i indstillingspanelet. Uden den indstilling er teksterne til quizmasteren skjult.
 
 Tilføj dine egne instruktioner til quizmasteren for:
 

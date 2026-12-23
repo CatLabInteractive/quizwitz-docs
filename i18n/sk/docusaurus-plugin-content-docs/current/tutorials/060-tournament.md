@@ -31,13 +31,13 @@ Zopakuj tieto kroky pre každé kolo v kvíze.
 
 ## 🚀 Spusti turnaj
 
-Turnaje sa dajú spustiť iba z menu **Rozšírené možnosti hry**.
+Turnaje sa dajú spustiť iba cez **Pokročilé nastavenia hry**.
 
-1. Vyber **Hrať kvíz** a potom **Rozšírené možnosti hry**.
+1. V editore kvízu klikni na šípku vedľa tlačidla **Hrať** a vyber **Pokročilé nastavenia hry**.
 
    ![Snímka obrazovky menu „Spustiť kvíz“](/images/tutorials/tournament/tournament-start.png)
 
-2. Vo vyskakovacom okne vyber herný režim **Turnaj** a klikni na **Vygenerovať odkaz na hranie**.
+2. Vo vyskakovacom okne vyber herný režim **Turnaj** a klikni na **Vytvoriť herný odkaz s týmito nastaveniami**.
 
    ![Snímka obrazovky menu „Rozšírené možnosti hry“](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

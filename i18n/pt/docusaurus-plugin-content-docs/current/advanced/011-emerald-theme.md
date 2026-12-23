@@ -15,7 +15,7 @@ Podes usar o nosso [testador de tema](https://client.quizwitz.com/test.html?them
 
 ## Seleciona o tema Emerald
 
-Nas tuas **Definições do quiz**, seleciona **Tema** e ativa **Emerald**.
+No editor do quiz, clica em **Configurações** e seleciona **Emerald** em **Tema**.
 
 Podes testar um quiz usando o tema Emerald [aqui](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Podes testar um quiz usando o tema Emerald [aqui](https://play.quizwitz.com/1148
 
 ### Anexos do quiz
 
-De longe, a forma mais fácil de mudar o visual e a sensação do jogo é anexando imagens ao teu quiz. Abre as **Definições do quiz** e desce até à secção **Anexos**. Aqui podes carregar imagens que serão usadas como fundo, logótipo do cliente, ecrãs de ligação e de espera (para quizzes de conferência e ao vivo), e muito mais.
+De longe, a forma mais fácil de mudar o visual e a sensação do jogo é anexando imagens ao teu quiz. Abre as **Configurações** e desce até à secção **Marca e ecrãs**. Aqui podes carregar imagens que serão usadas como fundo, logótipo do cliente, ecrãs de ligação e de espera (para quizzes de conferência e ao vivo), e muito mais.
 
 ![Uma captura de ecrã dos anexos do quiz](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ O botão precisa de um quiz guardado e de Premium, e funciona num computador: o 
 
 ### Guardar os modificadores no teu quiz
 
-Não precisas de adicionar os parâmetros a cada link à mão. Abre **Partilhar ou incorporar** no editor do quiz, expande **Opções avançadas do jogo**, cola os parâmetros (sem o ponto de interrogação inicial, por exemplo `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) no campo **query em bruto** e clica em **Guardar definições no quiz**. A partir daí, todos os links de jogo e de partilha do quiz passam a incluí-los.
+Não precisas de adicionar os parâmetros a cada link à mão. Abre **Configurações avançadas de jogo** (no menu ao lado de **Jogar**) no editor do quiz, expande **Opções avançadas do jogo**, cola os parâmetros (sem o ponto de interrogação inicial, por exemplo `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) no campo **query em bruto** e clica em **Guardar definições no quiz**. A partir daí, todos os links de jogo e de partilha do quiz passam a incluí-los.
 
 O assistente de IA do QuizWitz também pode fazer isto por ti: pede-lhe para mudar a cor de fundo do teu quiz e ele muda o quiz para o tema Emerald e guarda os modificadores.
 

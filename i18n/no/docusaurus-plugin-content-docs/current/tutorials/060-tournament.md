@@ -31,13 +31,13 @@ Gjenta disse trinnene for hver runde i quizen.
 
 ## 🚀 Start turneringen
 
-Turneringer kan bare startes fra menyen **Avanserte spillalternativer**.
+Turneringer kan bare startes fra **Avanserte spillinnstillinger**.
 
-1. Velg **Spill quiz** og velg **Avanserte spillalternativer**.
+1. Klikk på pilen ved siden av **Spill** i quizeditoren og velg **Avanserte spillinnstillinger**.
 
    ![Et skjermbilde av menyen «Start quizen»](/images/tutorials/tournament/tournament-start.png)
 
-2. Velg spillmodusen **Turnering** i popup-vinduet og klikk på **Generer spillelenke**.
+2. Velg spillmodusen **Turnering** i popup-vinduet og klikk på **Lag spillelenke med disse innstillingene**.
 
    ![Et skjermbilde av menyen «Avanserte spillalternativer»](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

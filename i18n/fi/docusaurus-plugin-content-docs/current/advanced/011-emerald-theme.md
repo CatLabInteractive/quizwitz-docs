@@ -15,7 +15,7 @@ Emerald-teema on helpoin tapa mukauttaa QuizWitz-pelisi ulkoasua. Oletuksena tee
 
 ## Valitse Emerald-teema
 
-Valitse **Visan asetuksissa** kohta **Teema** ja ota käyttöön **Emerald**.
+Napsauta visaeditorissa **Asetukset** ja valitse kohdasta **Teema** **Emerald**.
 
 Voit testata Emerald-teemaa käyttävää visaa [täällä](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Voit testata Emerald-teemaa käyttävää visaa [täällä](https://play.quizwit
 
 ### Visan liitteet
 
-Ylivoimaisesti helpoin tapa muuttaa pelin ilmettä ja tunnelmaa on liittää visaan kuvia. Avaa **Visan asetukset** ja vieritä alas **Liitteet**-osioon. Täällä voit ladata kuvia, joita käytetään taustana, asiakkaan logona, liittymis- ja odotusnäyttöinä (konferenssi- ja live-visoissa) ja muuhun.
+Ylivoimaisesti helpoin tapa muuttaa pelin ilmettä ja tunnelmaa on liittää visaan kuvia. Avaa **Asetukset** ja vieritä alas osioon **Brändäys ja näytöt**. Täällä voit ladata kuvia, joita käytetään taustana, asiakkaan logona, liittymis- ja odotusnäyttöinä (konferenssi- ja live-visoissa) ja muuhun.
 
 ![Kuvakaappaus visan liitteistä](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Painike vaatii tallennetun visan ja Premiumin, ja se toimii tietokoneella: teema
 
 ### Muokkainten tallentaminen visaan
 
-Parametreja ei tarvitse lisätä jokaiseen linkkiin käsin. Avaa visaeditorissa **Jaa tai upota**, laajenna **Pelin lisäasetukset**, liitä parametrit (ilman alun kysymysmerkkiä, esimerkiksi `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) **raaka kyselymerkkijono** -kenttään ja napsauta **Tallenna asetukset visaan**. Siitä lähtien ne sisältyvät visan jokaiseen peli- ja jakolinkkiin.
+Parametreja ei tarvitse lisätä jokaiseen linkkiin käsin. Avaa visaeditorissa **Pelin lisäasetukset** (valikossa painikkeen **Pelaa** vieressä), laajenna **Pelin lisäasetukset**, liitä parametrit (ilman alun kysymysmerkkiä, esimerkiksi `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) **raaka kyselymerkkijono** -kenttään ja napsauta **Tallenna asetukset visaan**. Siitä lähtien ne sisältyvät visan jokaiseen peli- ja jakolinkkiin.
 
 Myös QuizWitzin tekoälyavustaja voi tehdä tämän puolestasi: pyydä sitä vaihtamaan visasi taustaväri, niin se vaihtaa visan Emerald-teemaan ja tallentaa muokkaimet.
 

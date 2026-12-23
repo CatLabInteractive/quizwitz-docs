@@ -50,8 +50,8 @@ Elke keer dat de quiz wordt gespeeld, selecteert QuizWitz 5 willekeurige vragen 
 
 De snelste manier om je conferentiequiz te starten:
 
-1. Klik op **Speel quiz**.
-2. Selecteer **Start Conferentiemodus**.
+1. Klik in de quiz-editor op het pijltje naast **Spelen**.
+2. Kies **Presentatie** (Conferentiemodus).
 
 In deze modus gebruiken spelers hun telefoon om verbinding te maken via de spellink op het spelscherm.  
 Als iedereen klaar is, drukt de host van de stand op Enter - en het spel verloopt automatisch.  
@@ -59,10 +59,10 @@ Nadat het spel is afgelopen, brengt Enter je direct terug naar het verbindingssc
 
 ---
 
-## ⚙️ Geavanceerde spelopties
+## ⚙️ Geavanceerde spelinstellingen
 
 Wil je meer controle?  
-Kies **Geavanceerde spelopties** en selecteer **Conferentiemodus** in de moduskiezer.  
+Kies **Geavanceerde spelinstellingen** en selecteer **Conferentiemodus** in de moduskiezer.  
 Je krijgt een unieke link met al je gekozen opties.
 
 - **Vraag spelerse-mail:**  

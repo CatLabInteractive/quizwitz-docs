@@ -15,7 +15,7 @@ A [téma tesztelőnkkel](https://client.quizwitz.com/test.html?theme=emerald) me
 
 ## Válaszd ki az Emerald témát
 
-A **Kvízbeállításokban** válaszd ki a **Téma** opciót, és engedélyezd az **Emerald** témát.
+A kvízszerkesztőben kattints a **Beállítások** gombra, és a **Téma** résznél válaszd az **Emerald** témát.
 
 [Itt](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default) kipróbálhatsz egy kvízt az Emerald témával.
 
@@ -25,7 +25,7 @@ A **Kvízbeállításokban** válaszd ki a **Téma** opciót, és engedélyezd a
 
 ### Kvíz mellékletei
 
-A játék kinézetét és hangulatát messze a legegyszerűbben úgy változtathatod meg, ha képeket csatolsz a kvízedhez. Nyisd meg a **Kvízbeállításokat**, és görgess le a **Mellékletek** szakaszhoz. Itt olyan képeket tölthetsz fel, amelyeket háttérként, klienslogóként, csatlakozási és várakozási képernyőként (konferencia- és élő kvízekhez), valamint más célokra használhatsz.
+A játék kinézetét és hangulatát messze a legegyszerűbben úgy változtathatod meg, ha képeket csatolsz a kvízedhez. Nyisd meg a **Beállítások** panelt, és görgess le a **Branding és képernyők** szakaszhoz. Itt olyan képeket tölthetsz fel, amelyeket háttérként, klienslogóként, csatlakozási és várakozási képernyőként (konferencia- és élő kvízekhez), valamint más célokra használhatsz.
 
 ![Képernyőkép a kvíz mellékleteiről](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ A gombhoz mentett kvíz és Premium kell, és számítógépen működik: a tém
 
 ### A módosítók mentése a kvízbe
 
-Nem kell minden linkhez kézzel hozzáadnod a paramétereket. Nyisd meg a kvízszerkesztőben a **Megosztás vagy beágyazás** ablakot, bontsd ki a **Speciális játékbeállítások** részt, illeszd be a paramétereket (a kezdő kérdőjel nélkül, például `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) a **nyers lekérdezési karakterlánc** mezőbe, majd kattints a **Beállítások mentése a quizbe** gombra. Ettől kezdve a kvíz minden játék- és megosztási linkje tartalmazza őket.
+Nem kell minden linkhez kézzel hozzáadnod a paramétereket. Nyisd meg a kvízszerkesztőben a **Haladó játékbeállítások** (a **Játék** gomb melletti menüben) ablakot, bontsd ki a **Speciális játékbeállítások** részt, illeszd be a paramétereket (a kezdő kérdőjel nélkül, például `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) a **nyers lekérdezési karakterlánc** mezőbe, majd kattints a **Beállítások mentése a quizbe** gombra. Ettől kezdve a kvíz minden játék- és megosztási linkje tartalmazza őket.
 
 A QuizWitz AI-asszisztens ezt is megteheti helyetted: kérd meg, hogy változtassa meg a kvízed háttérszínét, és átállítja a kvízt az Emerald témára, majd elmenti a módosítókat.
 

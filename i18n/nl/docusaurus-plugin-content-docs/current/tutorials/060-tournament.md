@@ -31,13 +31,13 @@ Herhaal deze stappen voor elke ronde in de quiz.
 
 ## 🚀 Start het toernooi
 
-Toernooien kunnen alleen gestart worden vanuit het **Geavanceerde spelopties** menu.
+Toernooien kunnen alleen gestart worden vanuit **Geavanceerde spelinstellingen**.
 
-1. Selecteer **Speel quiz** en kies **Geavanceerde spelopties**.
+1. Klik in de quiz-editor op het pijltje naast **Spelen** en kies **Geavanceerde spelinstellingen**.
 
    ![Een screenshot van het 'Start quiz' menu](/images/tutorials/tournament/tournament-start.png)
 
-2. Selecteer in het popup venster de **Toernooi** spelmodus en klik op **Genereer speel-link**.
+2. Selecteer in het popup venster de **Toernooi** spelmodus en klik op **Speellink aanmaken met deze instellingen**.
 
    ![Een screenshot van het 'Geavanceerde spelopties' menu](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

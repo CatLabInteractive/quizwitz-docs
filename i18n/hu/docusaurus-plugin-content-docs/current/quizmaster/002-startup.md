@@ -13,7 +13,7 @@ title: Indulás
 
 QuizWitz Live játékot indíthatsz a kvízszerkesztőből vagy közvetlenül a kvízgyűjteményedből.
 
-- A kvízszerkesztőben kattints a **„QuizWitz Live indítása”** gombra  
+- A kvízszerkesztőben kattints az **Élő játék** gombra. Ha a gombon **Játék** áll, kattints a mellette lévő nyílra, és válaszd az **Élő játék** lehetőséget  
   ![QuizWitz PRO indítása](/images/start-quizwitz-pro.png)
 
 - A gyűjteményedből kattints a **Live ikonra** az indításhoz  

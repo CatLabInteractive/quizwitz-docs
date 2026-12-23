@@ -50,8 +50,8 @@ Hver gang quizzen køres, vælger QuizWitz 5 tilfældige spørgsmål fra hver ru
 
 Den hurtigste måde at starte din konferencequiz på:
 
-1. Klik på **Spil quiz**.
-2. Vælg **Start konferencetilstand**.
+1. Klik på pilen ved siden af **Spil** i quizeditoren.
+2. Vælg **Præsentation** (Konferencetilstand).
 
 I denne tilstand bruger spillerne deres telefoner til at gå ind på spillinket på spilskærmen.  
 Når alle er klar, trykker standens vært på Enter - og spillet kører automatisk.  

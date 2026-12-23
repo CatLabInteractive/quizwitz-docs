@@ -31,13 +31,13 @@ Powtórz te kroki dla każdej rundy w quizie.
 
 ## 🚀 Rozpocznij turniej
 
-Turnieje można rozpocząć tylko z menu **Zaawansowane opcje gry**.
+Turnieje można rozpocząć tylko przez **Zaawansowane ustawienia gry**.
 
-1. Wybierz **Zagraj w quiz**, a następnie **Zaawansowane opcje gry**.
+1. W edytorze quizów kliknij strzałkę obok przycisku **Graj** i wybierz **Zaawansowane ustawienia gry**.
 
    ![Zrzut ekranu menu „Rozpocznij quiz”](/images/tutorials/tournament/tournament-start.png)
 
-2. W okienku wybierz **Tryb turniejowy** i kliknij **Wygeneruj link do gry**.
+2. W okienku wybierz **Tryb turniejowy** i kliknij **Utwórz link do gry z tymi ustawieniami**.
 
    ![Zrzut ekranu menu „Zaawansowane opcje gry”](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

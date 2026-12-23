@@ -66,7 +66,11 @@ Kom ihåg att:
 - **Testa och spela** när som helst
 - **Publicera** ditt quiz när det är redo att delas
 
-> 📢 För att publicera ett quiz måste det innehålla **minst 14 frågor**. När det har publicerats blir det tillgängligt för communityn - men du kan avpublicera det senare om det behövs.
+Högst upp i redigeraren står det **Sparat** eller **Osparade ändringar**. Klicka på den statusen eller tryck på Ctrl+S för att spara. Du kan bara spela quizet när allt är sparat.
+
+Menyn med tre punkter längst ut i raden innehåller resten: vyerna **Bygg** och **Skriv**, teamaktiviteten och alternativen för att duplicera eller ta bort quizet.
+
+> 📢 För att publicera ett quiz måste det innehålla **minst 14 frågor**. När det har publicerats blir det tillgängligt för communityn - men du kan avpublicera det senare om det behövs. Efter publiceringen visar knappen **Publicera** texten **Publicerad**, eller att quizet granskas. Klicka på den för att hitta **Avpublicera**.
 
 > 📝 **Det är helt valfritt att publicera.** Du kan spela vilket quiz eller vilken Round-About som helst privat utan att publicera. Det är perfekt för personligt bruk, tester eller privata evenemang.
 
@@ -74,13 +78,13 @@ Kom ihåg att:
 
 ## ▶️ Testa och spela
 
-När du är redo att testa eller köra ditt quiz trycker du på knappen **Starta quizet**. Du ser följande alternativ:
+När du är redo att testa eller köra ditt quiz sparar du det och klickar på **Spela** högst upp i redigeraren. Om quizet har en quizmaster står det **Spela live** på knappen och den startar ett QuizWitz Live-spel. Klicka på pilen bredvid knappen för att se alla alternativ:
 
 ![Spellänkar för quiz](/images/quiz-playlinks.png)
 
-- **[Spela Partyspel](../players/001-playing-quizwitz.md)** - En avslappnad quizupplevelse att njuta av med vänner på samma skärm eller via skärmdelning. Spelet körs automatiskt; värden kan pausa det, men har ingen ytterligare kontroll över tempot.
-- **[Starta QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Starta ett professionellt livequizevenemang med Quizmaster-appen. Det här är det **enda läget där quizmastern styr tempot** i spelet.
-- **[Starta konferensläge (PRO)](../tutorials/050-conference-booth.md)** - Arrangera ett quiz i konferensstil för en större publik med tilldelade platser, lagkoder och produktionsverktyg. Precis som Partyspel körs konferensspel automatiskt.
+- **[Spela](../players/001-playing-quizwitz.md)** (Partyspel) - En avslappnad quizupplevelse att njuta av med vänner på samma skärm eller via skärmdelning. Spelet körs automatiskt; värden kan pausa det, men har ingen ytterligare kontroll över tempot.
+- **[Spela live (PRO)](../quizmaster/001-introduction.md)** - Starta ett professionellt livequizevenemang med Quizmaster-appen. Det här är det **enda läget där quizmastern styr tempot** i spelet.
+- **[Presentation (PRO)](../tutorials/050-conference-booth.md)** (Konferensläge) - Arrangera ett quiz i konferensstil för en större publik med tilldelade platser, lagkoder och produktionsverktyg. Precis som Partyspel körs konferensspel automatiskt.
 
 ---
 
@@ -89,7 +93,7 @@ När du är redo att testa eller köra ditt quiz trycker du på knappen **Starta
 Vill du simulera en fullständig genomkörning av quizet? Använd de avancerade testverktygen:
 
 - **Simulera** - Kör en testomgång med bottar (ingen presentation)
-- **Simulera Live** - Simulera ett fullständigt spel i [QuizWitz Live](../quizmaster/001-introduction.md) med bottar, inklusive vyerna för quizmaster, jury och spelare
+- **Simulera live** - Simulera ett fullständigt spel i [QuizWitz Live](../quizmaster/001-introduction.md) med bottar, inklusive vyerna för quizmaster, jury och spelare
 
 ---
 

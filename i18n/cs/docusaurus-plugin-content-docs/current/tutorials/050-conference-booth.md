@@ -50,8 +50,8 @@ Pokaždé, když se kvíz spustí, QuizWitz vybere z každého kola 5 náhodnýc
 
 Nejrychlejší způsob, jak spustit konferenční kvíz:
 
-1. Klikni na **Hrát kvíz**.
-2. Vyberte **Spustit režim Konference**.
+1. V editoru kvízu klikni na šipku vedle tlačítka **Hrát**.
+2. Vyber **Zobrazení** (Konferenční režim).
 
 V tomto režimu používají hráči své telefony k připojení k odkazu na hru na obrazovce hry.  
 Až budou všichni připravení, hostitel stánku stiskne Enter - a hra poběží automaticky.  
@@ -59,10 +59,10 @@ Po skončení hry tě stisknutí Enteru vrátí rovnou na obrazovku připojení 
 
 ---
 
-## ⚙️ Pokročilé možnosti hry
+## ⚙️ Pokročilé nastavení hry
 
 Chceš mít větší kontrolu?  
-Vyber **Pokročilé možnosti hry** a ve výběru režimu zvol **Konferenční režim**.  
+Vyber **Pokročilé nastavení hry** a ve výběru režimu zvol **Konferenční režim**.  
 Získáš jedinečný odkaz se všemi vybranými možnostmi.
 
 - **Zeptat se hráčů na e-mail:**  

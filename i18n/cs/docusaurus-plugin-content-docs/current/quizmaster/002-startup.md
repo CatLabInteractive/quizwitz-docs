@@ -13,7 +13,7 @@ Vítej v QuizWitz Live - profesionálním způsobu, jak hostovat kvízy pro tým
 
 Hru QuizWitz Live můžeš spustit z editoru kvízu nebo přímo ze své kolekce kvízů.
 
-- V editoru kvízů klikněte na **'Start QuizWitz Live'**  
+- V editoru kvízu klikni na **Hrát živě**. Pokud je na tlačítku **Hrát**, klikni na šipku vedle něj a vyber **Hrát živě**  
   ![Start QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Ze své kolekce ji spustíš kliknutím na **ikonu Live**  

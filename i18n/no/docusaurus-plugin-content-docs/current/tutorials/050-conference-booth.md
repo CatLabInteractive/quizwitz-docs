@@ -50,8 +50,8 @@ Hver gang quizen kjøres, velger QuizWitz 5 tilfeldige spørsmål fra hver runde
 
 Den raskeste måten å starte konferansequizen på:
 
-1. Klikk på **Spill quiz**.
-2. Velg **Start konferansemodus**.
+1. Klikk på pilen ved siden av **Spill** i quizeditoren.
+2. Velg **Presentasjon** (Konferansemodus).
 
 I denne modusen bruker spillerne telefonene sine til å koble til spillelenken på spillskjermen.  
 Når alle er klare, trykker verten på standen på Enter - og spillet kjører automatisk.  
@@ -59,10 +59,10 @@ Når spillet er ferdig, kommer du rett tilbake til tilkoblingsskjermen for neste
 
 ---
 
-## ⚙️ Avanserte spillalternativer
+## ⚙️ Avanserte spillinnstillinger
 
 Vil du ha mer kontroll?  
-Velg **Avanserte spillalternativer** og velg **Konferansemodus** i modusvelgeren.  
+Velg **Avanserte spillinnstillinger** og velg **Konferansemodus** i modusvelgeren.  
 Du får en unik lenke med alle alternativene du har valgt.
 
 - **Spør om spillernes e-post:**  

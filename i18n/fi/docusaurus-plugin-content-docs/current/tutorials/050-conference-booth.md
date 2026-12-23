@@ -50,8 +50,8 @@ Joka kerta kun visa pyörii, QuizWitz valitsee jokaisesta kierroksesta 5 satunna
 
 Nopein tapa käynnistää konferenssivisasi:
 
-1. Napsauta **Pelaa visaa**.
-2. Valitse **Aloita konferenssitila**.
+1. Napsauta visaeditorissa nuolta painikkeen **Pelaa** vieressä.
+2. Valitse **Esitys** (Konferenssitila).
 
 Tässä tilassa pelaajat yhdistävät puhelimillaan pelinäytöllä näkyvään pelilinkkiin.  
 Kun kaikki ovat valmiina, esittelypisteen isäntä painaa Enteriä - ja peli etenee automaattisesti.  

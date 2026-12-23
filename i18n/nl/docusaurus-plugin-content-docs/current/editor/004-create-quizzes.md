@@ -66,7 +66,11 @@ Vergeet niet om:
 - **Te testen en te spelen** wanneer je maar wilt
 - **Je quiz te publiceren** als hij klaar is om te delen
 
-> 📢 Om een quiz te publiceren, moet hij **minstens 14 vragen** bevatten. Eenmaal gepubliceerd is hij beschikbaar voor de community - maar je kunt hem later ook weer terugtrekken indien nodig.
+Bovenaan in de editor staat **Bewaard** of **Niet-opgeslagen wijzigingen**. Klik op die status of druk op Ctrl+S om op te slaan. Je kunt de quiz alleen spelen als alles is opgeslagen.
+
+Het menu met de drie puntjes aan het einde van de balk bevat de rest: de weergaven **Bouwen** en **Schrijven**, de teamactiviteit en de opties om de quiz te dupliceren of te verwijderen.
+
+> 📢 Om een quiz te publiceren, moet hij **minstens 14 vragen** bevatten. Eenmaal gepubliceerd is hij beschikbaar voor de community - maar je kunt hem later ook weer terugtrekken indien nodig. Na het publiceren staat op de knop **Publiceren** de tekst **Gepubliceerd**, of dat de quiz in beoordeling is. Klik erop om **Publicatie ongedaan maken** te vinden.
 
 > 📝 **Publiceren is geheel optioneel.** Je kunt elke quiz of Round-About privé spelen zonder deze te publiceren. Dit is ideaal voor persoonlijk gebruik, testen of privé-evenementen.
 
@@ -74,13 +78,13 @@ Vergeet niet om:
 
 ## ▶️ Testen & spelen
 
-Als je klaar bent om je quiz te testen of te starten, druk je op de knop **Start Quiz**. Je ziet dan de volgende opties:
+Als je klaar bent om je quiz te testen of te starten, sla je hem op en klik je op **Spelen** bovenaan in de editor. Heeft de quiz een quizmaster, dan staat er **Live spelen** op de knop en start die een QuizWitz Live-spel. Klik op het pijltje naast de knop om alle opties te zien:
 
 ![Quiz playlinks](/images/quiz-playlinks.png)
 
-- **[Speel een Party Game](../players/001-playing-quizwitz.md)** - Een ontspannen quizervaring om met vrienden te spelen op hetzelfde scherm of via schermdelen. Het spel verloopt automatisch; de host kan het pauzeren, maar heeft verder geen controle over het tempo.
-- **[Start QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Lanceer een professioneel live quizevenement met de Quizmaster App. Dit is de **enige modus waarin de quizmaster het tempo** van het spel bepaalt.
-- **[Start Conferentiemodus (PRO)](../tutorials/050-conference-booth.md)** - Host een quiz in conferentiestijl voor een groter publiek, met vaste plaatsen, teamcodes en productietools. Net als Party Games verlopen Conferentiespellen automatisch.
+- **[Spelen](../players/001-playing-quizwitz.md)** (Party Game) - Een ontspannen quizervaring om met vrienden te spelen op hetzelfde scherm of via schermdelen. Het spel verloopt automatisch; de host kan het pauzeren, maar heeft verder geen controle over het tempo.
+- **[Live spelen (PRO)](../quizmaster/001-introduction.md)** - Lanceer een professioneel live quizevenement met de Quizmaster App. Dit is de **enige modus waarin de quizmaster het tempo** van het spel bepaalt.
+- **[Presentatie (PRO)](../tutorials/050-conference-booth.md)** (Conferentiemodus) - Host een quiz in conferentiestijl voor een groter publiek, met vaste plaatsen, teamcodes en productietools. Net als Party Games verlopen Conferentiespellen automatisch.
 
 ---
 
@@ -88,8 +92,8 @@ Als je klaar bent om je quiz te testen of te starten, druk je op de knop **Start
 
 Wil je een volledige quizrun simuleren? Gebruik de geavanceerde testtools:
 
-- **Simuleren** - Doe een test-playthrough met bots (zonder presentatie)
-- **Simuleer Live** - Simuleer een volledig [QuizWitz Live](../quizmaster/001-introduction.md)-spel met bots, inclusief de weergaven van quizmaster, jury en spelers
+- **Simuleer** - Doe een test-playthrough met bots (zonder presentatie)
+- **Live simuleren** - Simuleer een volledig [QuizWitz Live](../quizmaster/001-introduction.md)-spel met bots, inclusief de weergaven van quizmaster, jury en spelers
 
 ---
 

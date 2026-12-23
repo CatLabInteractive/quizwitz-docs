@@ -5,7 +5,7 @@ title: Quiz opties
 
 # ⚙️ Quiz opties
 
-Bij het maken van een quiz kun je het **Quiz instellingen**-paneel openen om globale gedrags- en presentatieopties te configureren. Deze instellingen gelden voor de **hele quiz**.
+Klik bij het maken van een quiz op **Instellingen** (het tandwiel) bovenaan in de editor om het instellingenpaneel te openen. Daar configureer je de globale gedrags- en presentatieopties voor de **hele quiz**. Om het paneel te sluiten, klik je op de sluitknop, klik je naast het paneel of druk je op Escape.
 
 | ![Open quiz opties](/images/open-quiz-options.png) | ![Quiz opties](/images/quiz-options.png) |
 | :------------------------------------------------: | :--------------------------------------: |
@@ -50,31 +50,35 @@ Verfraai je quiz met beelden, audio of video in specifieke slots:
 
 - **Tijdens de outro van het spel** - (alleen audio) Wordt afgespeeld tijdens de onthulling van de winnaar
 
+De logo's, het wachtscherm, de achtergrond en het aanmeldscherm staan onder **Branding & schermen** in het instellingenpaneel. Bijlagen voor en na de quiz voeg je toe in de quiz zelf, aan het begin en aan het einde.
+
 📘 Voor technische details en aanbevelingen, zie de [attachments guide](../editor/attachments).
 
 ---
 
-## 🔧 Extra opties
+## 🔧 Gameplay-opties
 
 Optionele instellingen voor het aanpassen van gameplay en zichtbaarheid:
 
-- **Multiplayer inschakelen** - Standaard AAN. Maakt spelen met vrienden mogelijk
-- **Willekeurige rondevolgorde** - Schud de volgorde van rondes door elkaar
+- **Multiplayer** - Standaard AAN. Maakt spelen met vrienden mogelijk
+- **Rondes in willekeurige volgorde** - Schud de volgorde van rondes door elkaar
   > ⚠️ Niet aanbevolen bij de voorbereiding op [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Gebruikers vragen laten beoordelen** - Laat spelers iedere vraag na een ronde beoordelen
-- **Reacties inschakelen** - Sta feedback toe na publicatie
-- **Versnel wanneer iedereen antwoordt** - Indien ingeschakeld, slaat het spel vooruit wanneer alle spelers hebben geantwoord
+- **Beoordelingen toestaan** - Laat spelers iedere vraag na een ronde beoordelen
+- **Reacties toestaan** - Sta feedback toe na publicatie
+- **Eindig vroeg wanneer iedereen geantwoord heeft** - Indien ingeschakeld, slaat het spel vooruit wanneer alle spelers hebben geantwoord
   > ⏱️ Aanbevolen bij gebruik van **Tijd gebaseerde score**
 
 ---
 
-## 📤 Delen of embed
+## 🎛️ Geavanceerde spelinstellingen
 
-Genereert deelbare links of insluitcode met geavanceerde spelinstellingen.
+Maakt speellinks of insluitcode met je eigen spelmodus en spelopties. Sla je quiz op, klik op het pijltje naast **Spelen** en kies onderaan het menu **Geavanceerde spelinstellingen**.
 
 ---
 
 ## 📜 Quizmasterscript
+
+Zet eerst **Gepresenteerd door een quizmaster** aan in het instellingenpaneel. Zonder die instelling zijn de teksten voor de quizmaster verborgen.
 
 Voeg eigen quizmasterinstructies toe voor:
 

@@ -66,7 +66,11 @@ Lembra-te de:
 - **Testar e jogar** a qualquer momento
 - **Publicar** o teu quiz quando estiver pronto para partilhar
 
-> 📢 Para publicar um quiz, ele tem de conter **pelo menos 14 perguntas**. Depois de publicado, fica disponível para a comunidade - mas podes despublicá-lo mais tarde, se precisares.
+O cabeçalho mostra **Guardado** ou **Alterações não salvas**. Clica nesse estado ou prime Ctrl+S para guardar. Só podes jogar o quiz quando tudo estiver guardado.
+
+O menu de três pontos no fim do cabeçalho contém o resto: as vistas **Construir** e **Escrever**, a atividade da equipa e as opções para duplicar ou eliminar o quiz.
+
+> 📢 Para publicar um quiz, ele tem de conter **pelo menos 14 perguntas**. Depois de publicado, fica disponível para a comunidade - mas podes despublicá-lo mais tarde, se precisares. Depois de publicares, o botão **Publicar** mostra **Publicado**, ou que o quiz está em revisão. Clica nele para encontrar **Despublicar**.
 
 > 📝 **Publicar é totalmente opcional.** Podes jogar qualquer quiz ou Round-About em privado sem o publicar. Isto é ótimo para uso pessoal, testes ou eventos privados.
 
@@ -74,13 +78,13 @@ Lembra-te de:
 
 ## ▶️ Testar e jogar
 
-Quando estiveres pronto para testar ou executar o teu quiz, prime o botão **Iniciar quiz**. Vais ver as seguintes opções:
+Quando quiseres testar ou executar o teu quiz, guarda-o e clica em **Jogar** no cabeçalho do editor. Se o quiz tiver um quizmaster, o botão mostra **Reproduzir ao vivo** e inicia um jogo QuizWitz Live. Clica na seta ao lado do botão para veres todas as opções:
 
 ![Links para jogar o quiz](/images/quiz-playlinks.png)
 
-- **[Jogar um Jogo de grupo](../players/001-playing-quizwitz.md)** - Uma experiência de quiz descontraída para desfrutar com amigos no mesmo ecrã ou através da partilha de ecrã. O jogo é executado automaticamente; o anfitrião pode pausá-lo, mas não tem mais controlo sobre o ritmo.
-- **[Iniciar o QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Inicia um evento de quiz profissional ao vivo com a Quizmaster App. Este é o **único modo em que o quizmaster controla o ritmo** do jogo.
-- **[Iniciar o modo conferência (PRO)](../tutorials/050-conference-booth.md)** - Organiza um quiz em estilo de conferência para públicos maiores, com lugares atribuídos, códigos de equipa e ferramentas de produção. Como Party Games, jogos de conferência rodam automaticamente.
+- **[Jogar](../players/001-playing-quizwitz.md)** (Jogo de grupo) - Uma experiência de quiz descontraída para desfrutar com amigos no mesmo ecrã ou através da partilha de ecrã. O jogo é executado automaticamente; o anfitrião pode pausá-lo, mas não tem mais controlo sobre o ritmo.
+- **[Reproduzir ao vivo (PRO)](../quizmaster/001-introduction.md)** - Inicia um evento de quiz profissional ao vivo com a Quizmaster App. Este é o **único modo em que o quizmaster controla o ritmo** do jogo.
+- **[Apresentação (PRO)](../tutorials/050-conference-booth.md)** (Modo conferência) - Organiza um quiz em estilo de conferência para públicos maiores, com lugares atribuídos, códigos de equipa e ferramentas de produção. Como Party Games, jogos de conferência rodam automaticamente.
 
 ---
 
@@ -89,7 +93,7 @@ Quando estiveres pronto para testar ou executar o teu quiz, prime o botão **Ini
 Queres simular uma execução completa do quiz? Usa as ferramentas avançadas de teste:
 
 - **Simular** - Faz uma jogada de teste com bots (sem apresentação)
-- **Simular Live** - Simula um jogo completo de [QuizWitz Live](../quizmaster/001-introduction.md) com bots, incluindo as vistas de quizmaster, júri e jogador
+- **Simular ao vivo** - Simula um jogo completo de [QuizWitz Live](../quizmaster/001-introduction.md) com bots, incluindo as vistas de quizmaster, júri e jogador
 
 ---
 

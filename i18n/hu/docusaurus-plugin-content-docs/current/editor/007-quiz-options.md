@@ -5,7 +5,7 @@ title: Kvízbeállítások
 
 # ⚙️ Kvízbeállítások
 
-Kvíz létrehozásakor megnyithatod a **Kvízbeállítások** panelt, ahol beállíthatod az általános működést és a megjelenítési opciókat. Ezek a beállítások a **teljes kvízre** vonatkoznak.
+Kvíz létrehozásakor kattints a szerkesztő fejlécében a **Beállítások** gombra (a fogaskerékre) a beállítások panel megnyitásához. Itt állíthatod be az általános működést és a megjelenítési opciókat a **teljes kvízre**. A panel bezárásához kattints a bezárás gombra vagy a panelen kívülre, vagy nyomd meg az Escape billentyűt.
 
 | ![Kvízbeállítások megnyitása](/images/open-quiz-options.png) | ![Kvízbeállítások](/images/quiz-options.png) |
 | :----------------------------------------------------------: | :------------------------------------------: |
@@ -50,31 +50,35 @@ Dobd fel a kvízedet képekkel, hanggal vagy videóval meghatározott helyeken:
 
 - **Játék közbeni outro** - (Csak hang) A győztes felfedésének képernyője alatt játszódik le
 
+A logók, a várakozó képernyő, a háttér és a csatlakozási képernyő a beállítások panel **Branding és képernyők** részében találhatók. A kvíz előtti és utáni mellékleteket magában a kvízben adod hozzá, az elején és a végén.
+
 📘 Technikai részletekért és ajánlásokért nézd meg a [csatolmányok útmutatóját](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Extra opciók
+## 🔧 Játékmenet beállításai
 
 Opcionális beállítások a játékmenet és a láthatóság testreszabásához:
 
-- **Többjátékos mód engedélyezése** - Alapértelmezetten BE. Lehetővé teszi a közös játékot a barátokkal
-- **Véletlenszerű fordulósorrend** - Keveri a fordulók sorrendjét
+- **Többjátékos mód** - Alapértelmezetten BE. Lehetővé teszi a közös játékot a barátokkal
+- **Fordulók keverése** - Keveri a fordulók sorrendjét
   > ⚠️ Nem ajánlott, ha [QuizWitz Live](../quizmaster/001-introduction.md) használatára készülsz
-- **A felhasználók értékelhetik a kérdéseket** - A játékosok minden forduló után értékelhetik az egyes kérdéseket
+- **Értékelések engedélyezése** - A játékosok minden forduló után értékelhetik az egyes kérdéseket
 - **Hozzászólások engedélyezése** - Visszajelzések engedélyezése közzététel után
-- **Gyorsítás, amikor mindenki válaszolt** - Ha be van kapcsolva, a játék továbbugrik, amikor minden játékos válaszolt
+- **Korábbi befejezés, ha mindenki válaszolt** - Ha be van kapcsolva, a játék továbbugrik, amikor minden játékos válaszolt
   > ⏱️ Ajánlott **időalapú pontozás** használatakor
 
 ---
 
-## 📤 Megosztás vagy beágyazás
+## 🎛️ Haladó játékbeállítások
 
-Megosztási linkeket vagy beágyazási kódot hoz létre haladó játékbeállításokkal.
+Játéklinkeket vagy beágyazási kódot hoz létre a saját játékmódoddal és játékbeállításaiddal. Mentsd el a kvízt, kattints a **Játék** gomb melletti nyílra, és a menü alján válaszd a **Haladó játékbeállítások** lehetőséget.
 
 ---
 
 ## 📜 quizmaster szöveg
+
+Először kapcsold be a **Quizmaster vezeti** beállítást a beállítások panelen. Enélkül a quizmasternek szóló szövegek rejtve maradnak.
 
 Adj egyedi quizmaster utasításokat ehhez:
 

@@ -15,7 +15,7 @@ Du kannst unseren [Theme Tester](https://client.quizwitz.com/test.html?theme=eme
 
 ## Wähle das Emerald-Theme aus
 
-Wähle in deinen **Quiz-Einstellungen** **Theme** und aktiviere **Emerald**.
+Klicke im Quiz-Editor auf **Einstellungen** und wähle unter **Thema** **Emerald**.
 
 Du kannst ein Quiz mit dem Emerald-Theme [hier](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default) testen.
 
@@ -25,7 +25,7 @@ Du kannst ein Quiz mit dem Emerald-Theme [hier](https://play.quizwitz.com/11486:
 
 ### Quiz-Anhänge
 
-Bei weitem der einfachste Weg, das Aussehen und Gefühl des Spiels zu ändern, ist das Anhängen von Bildern an dein Quiz. Öffne die **Quiz-Einstellungen** und scrolle zum Abschnitt **Anhänge**. Hier kannst du Bilder hochladen, die als Hintergrund, Kundenlogo, Verbindungs- und Wartebildschirme (für Konferenz- und Live-Quizze) verwendet werden - und mehr.
+Bei weitem der einfachste Weg, das Aussehen und Gefühl des Spiels zu ändern, ist das Anhängen von Bildern an dein Quiz. Öffne die **Einstellungen** und scrolle zum Abschnitt **Branding & Bildschirme**. Hier kannst du Bilder hochladen, die als Hintergrund, Kundenlogo, Verbindungs- und Wartebildschirme (für Konferenz- und Live-Quizze) verwendet werden - und mehr.
 
 ![Ein Screenshot der Quiz-Anhänge](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Der Button setzt ein gespeichertes Quiz und Premium voraus und funktioniert am C
 
 ### Die Modifikatoren im Quiz speichern
 
-Du musst die Parameter nicht von Hand an jeden Link anhängen. Öffne im Quiz-Editor **Teilen oder einbetten**, klappe **Erweiterte Spieloptionen** auf, füge die Parameter (ohne das führende Fragezeichen, zum Beispiel `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) in das Feld **roher Abfragestring** ein und klicke auf **Einstellungen im Quiz speichern**. Ab dann enthält jeder Spiel- und Teilen-Link des Quiz diese Parameter.
+Du musst die Parameter nicht von Hand an jeden Link anhängen. Öffne im Quiz-Editor **Erweiterte Spieleinstellungen** (im Menü neben **Spielen**), klappe **Erweiterte Spieloptionen** auf, füge die Parameter (ohne das führende Fragezeichen, zum Beispiel `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) in das Feld **roher Abfragestring** ein und klicke auf **Einstellungen im Quiz speichern**. Ab dann enthält jeder Spiel- und Teilen-Link des Quiz diese Parameter.
 
 Der QuizWitz-KI-Assistent kann das auch für dich erledigen: Bitte ihn, die Hintergrundfarbe deines Quiz zu ändern, dann stellt er das Quiz auf das Emerald-Theme um und speichert die Modifikatoren.
 

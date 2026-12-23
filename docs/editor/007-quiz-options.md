@@ -5,7 +5,7 @@ title: Quiz options
 
 # ⚙️ Quiz options
 
-When creating a quiz, you can open the **Quiz settings** panel to configure global behavior and presentation options. These settings apply to the **entire quiz**.
+When creating a quiz, click **Settings** (the gear icon) in the editor header to open the **Game settings** panel. There you configure global behavior and presentation options for the **entire quiz**. To close the panel, click **Done** or the close button, click outside the panel or press Escape.
 
 | ![Open quiz options](/images/open-quiz-options.png) | ![Quiz options](/images/quiz-options.png) |
 |:--:|:--:|
@@ -49,31 +49,35 @@ Enhance your quiz with visuals, audio, or video in specific slots:
 
 - **During game outro** - (Audio only) Plays over the winner reveal screen
 
+The logos, wait screen, background and connect screen are under **Branding & screens** in the settings panel. You add attachments before and after the quiz in the quiz itself, at its beginning and end.
+
 📘 For technical details and recommendations, see the [attachments guide](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Extra options
+## 🔧 Gameplay options
 
 Optional settings for customizing gameplay and visibility:
 
-- **Enable multiplayer** - Default ON. Allows party play with friends
-- **Random round order** - Shuffle the order of rounds
+- **Multiplayer** - Default ON. Allows party play with friends
+- **Randomize rounds** - Shuffle the order of rounds
   > ⚠️ Not recommended when preparing for [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Allow users to rate questions** - Lets players rate each question after a round
-- **Enable comments** - Allow feedback after publishing
-- **Speed up when all answered** - If enabled, the game skips ahead when all players have answered
+- **Allow ratings** - Lets players rate each question after a round
+- **Allow comments** - Allow feedback after publishing
+- **End early when everyone answered** - If enabled, the game skips ahead when all players have answered
   > ⏱️ Recommended when using **Time-based scoring**
 
 ---
 
-## 📤 Share or embed
+## 🎛️ Advanced game settings
 
-Generates share links or embed code with advanced game settings.
+Generates play links or embed code with your own game mode and game options. Save your quiz, click the arrow next to **Play** and choose **Advanced game settings** at the bottom of the menu.
 
 ---
 
 ## 📜 Quizmaster copy
+
+First turn on **Presented by a quizmaster** in the settings panel. Without that setting, the quizmaster texts are hidden.
 
 Add custom quizmaster instructions for:
 

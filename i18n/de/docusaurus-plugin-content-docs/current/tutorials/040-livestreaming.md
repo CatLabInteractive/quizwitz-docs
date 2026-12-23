@@ -15,7 +15,7 @@ Mit QuizWitz Live ist es einfach, ein vollständig interaktives Livestream-Quiz 
 
 Der Quizmaster ist das Herzstück deines Events. Er steuert das Tempo, präsentiert die Fragen und hält dein Publikum bei Laune.
 
-Benutze die **Quizmaster-App** um das Spiel auszuführen. Starte QuizWitz Live aus dem Quiz-Editor, indem du auf **Start QuizWitz Live** klickst.
+Benutze die **Quizmaster-App** um das Spiel auszuführen. Starte QuizWitz Live aus dem Quiz-Editor, indem du auf **Live spielen** klickst.
 
 > 💡 Die Quizmaster-App ist eine **Web-App** - es gibt keine Installation. Gehe einfach zu [**quizwitz.tv**](https://quizwitz.tv) auf deinem Quizmaster-Gerät und gib den **Quizmaster-Code** ein.
 

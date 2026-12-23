@@ -66,7 +66,11 @@ Pamiętaj, aby:
 - W każdej chwili **testować i grać**
 - **Opublikować** quiz, gdy będzie gotowy do udostępnienia
 
-> 📢 Aby opublikować quiz, musi on zawierać **co najmniej 14 pytań**. Po opublikowaniu staje się dostępny dla społeczności - ale w razie potrzeby możesz później cofnąć publikację.
+Nagłówek pokazuje **Zapisano** lub **Niezapisane zmiany**. Kliknij ten status lub naciśnij Ctrl+S, aby zapisać. W quiz można zagrać tylko wtedy, gdy wszystko jest zapisane.
+
+Menu z trzema kropkami na końcu nagłówka zawiera całą resztę: widoki **Twórz** i **Pisz**, aktywność zespołu oraz opcje duplikowania i usuwania quizu.
+
+> 📢 Aby opublikować quiz, musi on zawierać **co najmniej 14 pytań**. Po opublikowaniu staje się dostępny dla społeczności - ale w razie potrzeby możesz później cofnąć publikację. Po opublikowaniu przycisk **Opublikuj** pokazuje **Opublikowane** lub informację, że quiz czeka na sprawdzenie. Kliknij go, aby znaleźć opcję **Cofnij publikację**.
 
 > 📝 **Publikowanie jest całkowicie opcjonalne.** W każdy quiz lub Round-About możesz grać prywatnie bez publikowania. To świetne rozwiązanie do użytku osobistego, testów lub prywatnych wydarzeń.
 
@@ -74,13 +78,13 @@ Pamiętaj, aby:
 
 ## ▶️ Testowanie i granie
 
-Gdy chcesz przetestować lub uruchomić quiz, naciśnij przycisk **Rozpocznij quiz**. Zobaczysz następujące opcje:
+Gdy chcesz przetestować lub uruchomić quiz, zapisz go i kliknij **Graj** w nagłówku edytora. Jeśli quiz ma quizmastera, na przycisku widnieje **Graj na żywo** i uruchamia on grę QuizWitz Live. Kliknij strzałkę obok przycisku, aby zobaczyć wszystkie opcje:
 
 ![Linki do gry w quiz](/images/quiz-playlinks.png)
 
-- **[Zagraj w grę imprezową](../players/001-playing-quizwitz.md)** - Swobodny quiz do wspólnej zabawy ze znajomymi przy jednym ekranie lub przez udostępnianie ekranu. Gra przebiega automatycznie; gospodarz może ją wstrzymać, ale nie ma dalszej kontroli nad tempem.
-- **[Rozpocznij QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Uruchom profesjonalne wydarzenie quizowe na żywo za pomocą Quizmaster App. To **jedyny tryb, w którym quizmaster kontroluje tempo** gry.
-- **[Rozpocznij tryb konferencyjny (PRO)](../tutorials/050-conference-booth.md)** - Zorganizuj quiz w stylu konferencyjnym dla większej publiczności, z przydzielonymi miejscami, kodami drużyn i narzędziami produkcyjnymi. Podobnie jak gry imprezowe, gry konferencyjne przebiegają automatycznie.
+- **[Graj](../players/001-playing-quizwitz.md)** (Gra imprezowa) - Swobodny quiz do wspólnej zabawy ze znajomymi przy jednym ekranie lub przez udostępnianie ekranu. Gra przebiega automatycznie; gospodarz może ją wstrzymać, ale nie ma dalszej kontroli nad tempem.
+- **[Graj na żywo (PRO)](../quizmaster/001-introduction.md)** - Uruchom profesjonalne wydarzenie quizowe na żywo za pomocą Quizmaster App. To **jedyny tryb, w którym quizmaster kontroluje tempo** gry.
+- **[Prezentacja (PRO)](../tutorials/050-conference-booth.md)** (Tryb konferencyjny) - Zorganizuj quiz w stylu konferencyjnym dla większej publiczności, z przydzielonymi miejscami, kodami drużyn i narzędziami produkcyjnymi. Podobnie jak gry imprezowe, gry konferencyjne przebiegają automatycznie.
 
 ---
 

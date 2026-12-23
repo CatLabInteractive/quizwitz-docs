@@ -5,7 +5,7 @@ title: Quiz-Optionen
 
 # ⚙️ Quiz-Optionen
 
-Wenn du ein Quiz erstellst, kannst du das **Quiz-Einstellungen**-Panel öffnen, um globale Verhaltens- und Darstellungsoptionen zu konfigurieren. Diese Einstellungen gelten für das **gesamte Quiz**.
+Wenn du ein Quiz erstellst, klicke oben im Editor auf **Einstellungen** (das Zahnrad), um das Einstellungspanel zu öffnen. Dort konfigurierst du globale Verhaltens- und Darstellungsoptionen für das **gesamte Quiz**. Zum Schließen klicke auf die Schließen-Schaltfläche oder neben das Panel, oder drücke Escape.
 
 | ![Quiz-Optionen öffnen](/images/open-quiz-options.png) | ![Quiz-Optionen](/images/quiz-options.png) |
 | :----------------------------------------------------: | :----------------------------------------: |
@@ -50,31 +50,35 @@ Verleihe deinem Quiz mit Bildern, Audio oder Video in bestimmten Slots mehr Ausd
 
 - **Outro während des Spiels** - (nur Audio) Wird über dem Gewinnerbildschirm abgespielt
 
+Die Logos, den Wartebildschirm, den Hintergrund und den Verbindungsbildschirm findest du im Einstellungspanel unter **Branding & Bildschirme**. Anhänge vor und nach dem Quiz fügst du im Quiz selbst hinzu, am Anfang und am Ende.
+
 📘 Für technische Details und Empfehlungen sieh die [Anhänge-Anleitung](../editor/006-attachments.md) an.
 
 ---
 
-## 🔧 Zusätzliche Optionen
+## 🔧 Spieloptionen
 
 Optionale Einstellungen zur Anpassung des Spielablaufs und der Sichtbarkeit:
 
-- **Mehrspieler aktivieren** - Standardmäßig AN. Ermöglicht Spielen als Gruppe mit Freunden
-- **Zufällige Rundenreihenfolge** - Mischt die Reihenfolge der Runden
+- **Multiplayer** - Standardmäßig AN. Ermöglicht Spielen als Gruppe mit Freunden
+- **Runden zufällig** - Mischt die Reihenfolge der Runden
   > ⚠️ Nicht empfohlen bei Vorbereitung auf [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Benutzern erlauben, Fragen zu bewerten** - Spieler können nach einer Runde jede Frage bewerten
-- **Kommentare aktivieren** - Ermöglicht Feedback nach der Veröffentlichung
-- **Beschleunigen, wenn alle geantwortet haben** - Ist diese Option aktiviert, springt das Spiel vor, wenn alle Spieler geantwortet haben
+- **Bewertungen erlauben** - Spieler können nach einer Runde jede Frage bewerten
+- **Kommentare erlauben** - Ermöglicht Feedback nach der Veröffentlichung
+- **Früh beenden, sobald alle geantwortet haben** - Ist diese Option aktiviert, springt das Spiel vor, wenn alle Spieler geantwortet haben
   > ⏱️ Empfohlen bei Verwendung von **zeitbasierter Wertung**
 
 ---
 
-## 📤 Teilen oder Einbetten
+## 🎛️ Erweiterte Spieleinstellungen
 
-Erzeugt Teilen-Links oder Einbettungscode mit erweiterten Spieleinstellungen.
+Erstellt Spiellinks oder Einbettungscode mit deinem eigenen Spielmodus und deinen eigenen Spieloptionen. Speichere dein Quiz, klicke auf den Pfeil neben **Spielen** und wähle unten im Menü **Erweiterte Spieleinstellungen**.
 
 ---
 
 ## 📜 Quizmaster-Kopie
+
+Aktiviere zuerst **Von einem Quizmaster moderiert** im Einstellungspanel. Ohne diese Einstellung sind die Quizmaster-Texte ausgeblendet.
 
 Eigene Quizmaster-Anweisungen hinzufügen für:
 

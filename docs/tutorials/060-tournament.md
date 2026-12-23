@@ -30,13 +30,13 @@ Repeat these steps for every round in the quiz.
 
 ## 🚀 Start the tournament
 
-Tournaments can only be started from the **Advanced game options** menu.
+Tournaments can only be started from **Advanced game settings**.
 
-1. Select **Play quiz** and choose **Advanced game options**.
+1. In the quiz editor, click the arrow next to **Play** and choose **Advanced game settings**.
 
    ![A screenshot of the 'Start quiz' menu](/images/tutorials/tournament/tournament-start.png)
 
-2. In the popup, select the **Tournament** game mode and click **Generate play link**.
+2. In the popup, select **Tournament mode** and click **Create play link with these settings**.
 
    ![A screenshot of the 'Advanced game options' menu](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

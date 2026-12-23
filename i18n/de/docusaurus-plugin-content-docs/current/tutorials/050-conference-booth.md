@@ -50,8 +50,8 @@ Jedes Mal, wenn das Quiz läuft, wählt QuizWitz 5 zufällige Fragen aus jeder R
 
 Der schnellste Weg, dein Messestand-Quiz zu starten:
 
-1. Klicke auf **Quiz starten**.
-2. Wähle **Konferenzmodus starten**.
+1. Klicke im Quiz-Editor auf den Pfeil neben **Spielen**.
+2. Wähle **Präsentation** (Konferenzmodus).
 
 In diesem Modus verwenden Spieler ihre Handys, um sich mit dem Spiellink auf dem Spielbildschirm zu verbinden.  
 Wenn alle bereit sind, drückt der Standbetreiber Enter - und das Spiel läuft automatisch.  
@@ -59,10 +59,10 @@ Nach Spielende bringt dich ein weiterer Enter-Druck zurück zum Verbindungsbilds
 
 ---
 
-## ⚙️ Erweiterte Spieloptionen
+## ⚙️ Erweiterte Spieleinstellungen
 
 Möchtest du mehr Kontrolle?  
-Wähle **Erweiterte Spieloptionen** und wähle **Konferenzmodus** im Modus-Auswahlmenü.  
+Wähle **Erweiterte Spieleinstellungen** und wähle **Konferenzmodus** im Modus-Auswahlmenü.  
 Du erhältst einen einzigartigen Link mit all deinen gewählten Optionen.
 
 - **Frage nach der E-Mail der Spieler:**  

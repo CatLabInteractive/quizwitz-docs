@@ -13,7 +13,7 @@ Bienvenido a QuizWitz Live - la forma profesional de organizar quizzes para equi
 
 Puedes comenzar un juego QuizWitz Live desde el editor de quiz o directamente desde tu colección de quizzes.
 
-- En el editor de quiz, haz clic en **'Iniciar QuizWitz Live'**  
+- En el editor de quiz, haz clic en **Jugar en vivo**. Si el botón dice **Jugar**, haz clic en la flecha de al lado y elige **Jugar en vivo**  
   ![Iniciar QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Desde tu colección, haz clic en el **icono en vivo** para iniciar  

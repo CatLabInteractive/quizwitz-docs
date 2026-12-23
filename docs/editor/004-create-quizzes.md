@@ -66,7 +66,11 @@ Remember to:
 - **Test and play** at any time
 - **Publish** your quiz when it’s ready to share
 
-> 📢 To publish a quiz, it must contain **at least 14 questions**. Once published, it becomes available to the community - but you can unpublish it later if needed.
+The editor header shows **Saved** or **Unsaved changes**. Click that status or press Ctrl+S to save. You can only play the quiz when everything is saved.
+
+The three-dot menu at the end of the header holds the rest: the **Build** and **Write** views, the team activity, and the options to duplicate or delete the quiz.
+
+> 📢 To publish a quiz, it must contain **at least 14 questions**. Once published, it becomes available to the community - but you can unpublish it later if needed. After you publish, the **Publish** button reads **Published**, or **In review** while the quiz waits for review. Click it to find **Unpublish**.
 
 > 📝 **Publishing is entirely optional.** You can play any quiz or Round-About privately without publishing it. This is great for personal use, testing, or private events.
 
@@ -74,13 +78,13 @@ Remember to:
 
 ## ▶️ Testing & playing
 
-When you're ready to test or run your quiz, press the **Start Quiz** button. You’ll see the following options:
+When you're ready to test or run your quiz, save it and click **Play** in the editor header. If the quiz has a quizmaster, the button reads **Play live** and starts a QuizWitz Live game. Click the arrow next to the button to see all options:
 
 ![Quiz playlinks](/images/quiz-playlinks.png)
 
-- **[Play Party Game](../players/001-playing-quizwitz.md)** - A casual quiz experience to enjoy with friends on the same screen or via screenshare. The game runs automatically; the host can pause it, but has no further control over the pacing.
-- **[Start QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Launch a professional live quiz event using the Quizmaster App. This is the **only mode where the quizmaster controls the pacing** of the game.
-- **[Start Conference mode (PRO)](../tutorials/050-conference-booth.md)** - Host a conference-style quiz for larger audiences with assigned seating, team codes, and production tools. Like Party Games, conference games run automatically.
+- **[Play](../players/001-playing-quizwitz.md)** (Party Game) - A casual quiz experience to enjoy with friends on the same screen or via screenshare. The game runs automatically; the host can pause it, but has no further control over the pacing.
+- **[Play live (PRO)](../quizmaster/001-introduction.md)** - Launch a professional live quiz event using the Quizmaster App. This is the **only mode where the quizmaster controls the pacing** of the game.
+- **[Presentation (PRO)](../tutorials/050-conference-booth.md)** (Conference mode) - Host a conference-style quiz for larger audiences with assigned seating, team codes, and production tools. Like Party Games, conference games run automatically.
 
 ---
 
@@ -89,7 +93,7 @@ When you're ready to test or run your quiz, press the **Start Quiz** button. You
 Want to simulate a full quiz run-through? Use the advanced testing tools:
 
 - **Simulate** - Run a test playthrough with bots (no presentation)
-- **Simulate Live** - Simulate a full [QuizWitz Live](../quizmaster/001-introduction.md) game with bots, including quizmaster, jury, and player views
+- **Simulate live** - Simulate a full [QuizWitz Live](../quizmaster/001-introduction.md) game with bots, including quizmaster, jury, and player views
 
 ---
 
