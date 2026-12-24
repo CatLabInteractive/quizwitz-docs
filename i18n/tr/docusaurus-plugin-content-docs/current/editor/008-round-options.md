@@ -25,13 +25,13 @@ Bir turun seçeneklerini yapılandırmak için tur panelinde **+ Ayar** düğmes
 
 Aşağıdaki seçenekler çoğu tur türü için kullanılabilir:
 
-- **Yalnızca _X_ soru göster** - Turu belirli sayıda soruyla sınırlar
+- **Soruları sınırla** - Turu belirli sayıda soruyla sınırlar
 - **Rastgele soru sırası** - Tur içindeki soruların sırasını karıştır
 - **Tur girişini göster** - Tur başlamadan önce animasyonlu bir başlık göster
-- **Tur kapanışını göster (ara skor)** - Turun sonunda sıralamayı açıkla
-- **Tüm geri bildirimleri tek ekranda grupla** - Tur bittikten sonra soru geri bildirimlerini tek blokta topla
-- **Tüm soru geri bildirimlerini tur sonunda göster** - Soru geri bildirimini tur bitene kadar ertele
-- **Her sorudan sonra geri bildirimi zorla** - Anında geri bildirim sağla
+- **Tur kapanışını ve ara skorları göster** - Turun sonunda sıralamayı açıkla
+- **Tüm geri bildirimleri grupla** - Tur bittikten sonra soru geri bildirimlerini tek blokta topla
+- **Tüm geri bildirimleri sonda göster** - Soru geri bildirimini tur bitene kadar ertele
+- **Anında geri bildirimi zorla** - Anında geri bildirim sağla
   > ⚠️ Bu yalnızca açık uçlu sorular veya şimşek turları gibi, geri bildirimin normalde erteleneceği tur ve soru türlerinde etkili olur.
 
 📘 Geri bildirimin zamanlaması ve davranışı hakkında daha fazla bilgi için [soru türlerine](../question-types/000-question-types.md) göz at.

@@ -48,7 +48,7 @@ Arricchisci il tuo quiz con immagini, audio o video in slot specifici:
 
 🎥 Puoi usare i nostri [video didattici già pronti](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC) per aiutare i giocatori a connettersi.
 
-- **Outro durante la partita** - (Solo audio) Riprodotto sopra la schermata di rivelazione del vincitore
+- **Durante l'outro della partita** - (Solo audio) Riprodotto sopra la schermata di rivelazione del vincitore
 
 I loghi, la schermata di attesa, lo sfondo e la schermata di connessione si trovano in **Branding & schermi** nel pannello delle impostazioni. Gli allegati prima e dopo il quiz si aggiungono nel quiz stesso, all'inizio e alla fine.
 
@@ -83,6 +83,6 @@ Prima attiva **Presentato da un quizmaster** nel pannello delle impostazioni. Se
 Aggiungi istruzioni quizmaster personalizzate per:
 
 - **Introduzione del quiz**
-- **Outro del quiz**
+- **Outro quiz**
 
 Questi sono visibili sulla [Quizmaster App](../quizmaster/001-introduction.md) quando si usa QuizWitz Live.

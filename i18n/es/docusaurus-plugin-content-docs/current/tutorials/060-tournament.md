@@ -37,7 +37,7 @@ Los torneos solo pueden iniciarse desde **Ajustes avanzados del juego**.
 
    ![Una captura del menú "Iniciar quiz"](/images/tutorials/tournament/tournament-start.png)
 
-2. En la ventana emergente, selecciona el modo de juego **Torneo** y haz clic en **Crear enlace de juego con estos ajustes**.
+2. En la ventana emergente, selecciona el modo de juego **Modo torneo** y haz clic en **Crear enlace de juego con estos ajustes**.
 
    ![Una captura del menú "Opciones avanzadas del juego"](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

@@ -13,7 +13,7 @@ Wil je een complete quizervaring bouwen voor spelers of evenementen? Deze gids b
 
 Vanaf het hoofdmenu:
 
-1. Klik op **Create**
+1. Klik op **Aanmaken**
 2. Kies **Quiz** uit de keuzelijst
 
 ![QuizWitz create quiz](/images/create-quiz.png)
@@ -45,7 +45,7 @@ In de hoofdeditor kun je:
 - Ronden of vragen herschikken met de **pijltjestoetsen**
 - Ronden of vragen verwijderen met het **prullenbak-icoon**
 
-> 💡 Gebruik de **Import questions** tool om snel meerdere vragen tegelijk toe te voegen. Volg de instructies op het scherm en [controleer of alles correct is geïmporteerd](../editor/015-importing-questions.md).
+> 💡 Gebruik de **Importeer vragen** tool om snel meerdere vragen tegelijk toe te voegen. Volg de instructies op het scherm en [controleer of alles correct is geïmporteerd](../editor/015-importing-questions.md).
 
 ---
 

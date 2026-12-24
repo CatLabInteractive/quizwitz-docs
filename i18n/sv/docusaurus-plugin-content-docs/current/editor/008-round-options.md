@@ -25,13 +25,13 @@ Klicka på **+ Inställning** i rundpanelen för att konfigurera rundans alterna
 
 Följande alternativ finns för de flesta rundtyper:
 
-- **Visa bara _X_ frågor** - Begränsar rundan till ett visst antal frågor
+- **Begränsa antal frågor** - Begränsar rundan till ett visst antal frågor
 - **Slumpmässig frågeordning** - Blanda frågornas ordning inom rundan
 - **Visa rundans intro** - Visa en animerad titel innan rundan börjar
-- **Visa rundans avslutning (mellanställning)** - Visa rankningen i slutet av rundan
-- **Gruppera all feedback på en skärm** - Samla feedbacken för frågorna i ett block när rundan är slut
-- **Visa all feedback för frågorna i slutet av rundan** - Fördröj feedbacken för frågorna tills rundan är slut
-- **Tvinga feedback efter varje enskild fråga** - Säkerställ omedelbar feedback
+- **Visa rundans avslutning och mellanställning** - Visa rankningen i slutet av rundan
+- **Gruppera all feedback** - Samla feedbacken för frågorna i ett block när rundan är slut
+- **Visa all feedback i slutet** - Fördröj feedbacken för frågorna tills rundan är slut
+- **Tvinga omedelbar feedback** - Säkerställ omedelbar feedback
   > ⚠️ Det här gäller bara i rund- och frågetyper där feedbacken annars skulle fördröjas, till exempel öppna frågor eller blixtrundor.
 
 📘 Se [frågetyper](../question-types/000-question-types.md) för mer information om när och hur feedback visas.

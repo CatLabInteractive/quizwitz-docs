@@ -48,7 +48,7 @@ Verfraai je quiz met beelden, audio of video in specifieke slots:
 
 🎥 Je kunt onze [kant-en-klare instructievideo's](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC) gebruiken om spelers te helpen verbinding maken.
 
-- **Tijdens de outro van het spel** - (alleen audio) Wordt afgespeeld tijdens de onthulling van de winnaar
+- **Tijdens de speloutro** - (alleen audio) Wordt afgespeeld tijdens de onthulling van de winnaar
 
 De logo's, het wachtscherm, de achtergrond en het aanmeldscherm staan onder **Branding & schermen** in het instellingenpaneel. Bijlagen voor en na de quiz voeg je toe in de quiz zelf, aan het begin en aan het einde.
 
@@ -66,7 +66,7 @@ Optionele instellingen voor het aanpassen van gameplay en zichtbaarheid:
 - **Beoordelingen toestaan** - Laat spelers iedere vraag na een ronde beoordelen
 - **Reacties toestaan** - Sta feedback toe na publicatie
 - **Eindig vroeg wanneer iedereen geantwoord heeft** - Indien ingeschakeld, slaat het spel vooruit wanneer alle spelers hebben geantwoord
-  > ⏱️ Aanbevolen bij gebruik van **Tijd gebaseerde score**
+  > ⏱️ Aanbevolen bij gebruik van **Tijdgebaseerde punten**
 
 ---
 
@@ -83,6 +83,6 @@ Zet eerst **Gepresenteerd door een quizmaster** aan in het instellingenpaneel. Z
 Voeg eigen quizmasterinstructies toe voor:
 
 - **Quiz introductie**
-- **Quiz afsluiting**
+- **Quizafsluiting**
 
 Deze zijn zichtbaar in de [Quizmaster App](../quizmaster/001-introduction.md) wanneer je QuizWitz Live gebruikt.
