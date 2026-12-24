@@ -29,7 +29,7 @@ Dej svému kvízu název a vyber hlavní jazyk.
 
 ## ➕ Přidání kol a otázek
 
-Kliknutím na **Přidat nové kolo** začneš svůj kvíz tvořit. Každé kolo může mít vlastní nastavení a strukturu.
+Kliknutím na **Přidat kolo** začneš svůj kvíz tvořit. Každé kolo může mít vlastní nastavení a strukturu.
 
 V levém postranním panelu budeš moct:
 

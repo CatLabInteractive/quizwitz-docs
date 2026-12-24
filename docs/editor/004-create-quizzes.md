@@ -29,7 +29,7 @@ You can add **translations** later if needed - no need to decide everything upfr
 
 ## ➕ Add rounds and questions
 
-Click **Add new round** to begin building your quiz. Each round can include its own settings and structure.
+Click **Add round** to begin building your quiz. Each round can include its own settings and structure.
 
 On the left sidebar, you’ll be able to:
 

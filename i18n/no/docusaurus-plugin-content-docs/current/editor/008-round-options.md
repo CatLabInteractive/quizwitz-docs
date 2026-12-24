@@ -13,7 +13,7 @@ Hver runde har en bestemt **type**. Standard er **Trivia**, men vi oppfordrer de
 
 ## 🔧 Konfigurere en runde
 
-For å konfigurere alternativene for en runde klikker du på tannhjulikonet i rundepanelet:
+For å konfigurere alternativene for en runde klikker du på **+ Innstilling** i rundepanelet:
 
 | ![Åpne rundealternativene](/images/open-round-options.png) | ![Rundealternativer](/images/round-options.png) |
 | :--------------------------------------------------------: | :---------------------------------------------: |

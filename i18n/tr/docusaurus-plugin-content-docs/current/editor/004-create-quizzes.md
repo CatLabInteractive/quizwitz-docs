@@ -29,7 +29,7 @@ Gerekirse **çevirileri** daha sonra ekleyebilirsin - her şeye en baştan karar
 
 ## ➕ Tur ve soru ekle
 
-Quizini oluşturmaya başlamak için **Yeni tur ekle**'ye tıkla. Her turun kendi ayarları ve yapısı olabilir.
+Quizini oluşturmaya başlamak için **Tur ekle**'ye tıkla. Her turun kendi ayarları ve yapısı olabilir.
 
 Sol kenar çubuğunda şunları yapabilirsin:
 

@@ -13,7 +13,7 @@ Jokaisella kierroksella on tietty **tyyppi**. Oletus on **Trivia**, mutta kannus
 
 ## 🔧 Kierroksen määrittäminen
 
-Määritä kierroksen asetukset napsauttamalla kierrospaneelin rataskuvaketta:
+Määritä kierroksen asetukset napsauttamalla kierrospaneelissa **+ Asetus**:
 
 | ![Kierroksen asetusten avaaminen](/images/open-round-options.png) | ![Kierroksen asetukset](/images/round-options.png) |
 | :---------------------------------------------------------------: | :------------------------------------------------: |

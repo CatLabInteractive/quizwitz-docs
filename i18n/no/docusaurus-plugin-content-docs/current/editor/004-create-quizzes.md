@@ -29,7 +29,7 @@ Du kan legge til **oversettelser** senere om nødvendig - du trenger ikke bestem
 
 ## ➕ Legg til runder og spørsmål
 
-Klikk på **Legg til ny runde** for å begynne å bygge quizen din. Hver runde kan ha sine egne innstillinger og sin egen struktur.
+Klikk på **Legg til runde** for å begynne å bygge quizen din. Hver runde kan ha sine egne innstillinger og sin egen struktur.
 
 I sidepanelet til venstre kan du:
 

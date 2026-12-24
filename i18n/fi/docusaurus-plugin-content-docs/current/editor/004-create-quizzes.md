@@ -29,7 +29,7 @@ Voit lisätä **käännöksiä** myöhemmin tarvittaessa - kaikkea ei tarvitse p
 
 ## ➕ Lisää kierroksia ja kysymyksiä
 
-Aloita visasi rakentaminen napsauttamalla **Lisää uusi kierros**. Jokaisella kierroksella voi olla omat asetuksensa ja rakenteensa.
+Aloita visasi rakentaminen napsauttamalla **Lisää kierros**. Jokaisella kierroksella voi olla omat asetuksensa ja rakenteensa.
 
 Vasemmassa sivupalkissa voit:
 

@@ -29,7 +29,7 @@ Je kunt later **vertalingen** toevoegen indien nodig - je hoeft niet alles voora
 
 ## ➕ Ronden en vragen toevoegen
 
-Klik op **Nieuwe ronde toevoegen** om te beginnen met het bouwen van je quiz. Elke ronde kan zijn eigen instellingen en structuur hebben.
+Klik op **Ronde toevoegen** om te beginnen met het bouwen van je quiz. Elke ronde kan zijn eigen instellingen en structuur hebben.
 
 Aan de linkerzijbalk kun je:
 

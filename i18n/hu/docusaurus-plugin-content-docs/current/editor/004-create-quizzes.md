@@ -29,7 +29,7 @@ Később hozzáadhatsz **fordításokat**, ha szükséges - nem kell mindent el�
 
 ## ➕ Fordulók és kérdések hozzáadása
 
-Kattints az **Új forduló hozzáadása** gombra a kvíz építésének elkezdéséhez. Minden fordulónak lehetnek saját beállításai és felépítése.
+Kattints a **Forduló hozzáadása** gombra a kvíz építésének elkezdéséhez. Minden fordulónak lehetnek saját beállításai és felépítése.
 
 A bal oldali oldalsávon ezeket tudod megtenni:
 

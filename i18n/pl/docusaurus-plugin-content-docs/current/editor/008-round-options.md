@@ -13,7 +13,7 @@ Każda runda ma określony **typ**. Domyślny typ to **Trivia**, ale zachęcamy 
 
 ## 🔧 Konfigurowanie rundy
 
-Aby skonfigurować opcje rundy, kliknij ikonę koła zębatego w panelu rundy:
+Aby skonfigurować opcje rundy, kliknij **+ Ustawienie** w panelu rundy:
 
 | ![Otwieranie opcji rundy](/images/open-round-options.png) | ![Opcje rundy](/images/round-options.png) |
 | :-------------------------------------------------------: | :---------------------------------------: |

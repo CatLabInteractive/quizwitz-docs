@@ -29,7 +29,7 @@ Neskôr môžeš v prípade potreby pridať **preklady** - nemusíš o všetkom 
 
 ## ➕ Pridaj kolá a otázky
 
-Klikni na **Pridať nové kolo** a začni tvoriť svoj kvíz. Každé kolo môže mať vlastné nastavenia a štruktúru.
+Klikni na **Pridať kolo** a začni tvoriť svoj kvíz. Každé kolo môže mať vlastné nastavenia a štruktúru.
 
 V ľavom bočnom paneli budeš môcť:
 

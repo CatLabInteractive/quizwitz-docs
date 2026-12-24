@@ -29,7 +29,7 @@ Puoi aggiungere **traduzioni** più tardi, se serve: non devi decidere tutto sub
 
 ## ➕ Aggiungi round e domande
 
-Fai clic su **Aggiungi nuovo round** per iniziare a costruire il tuo quiz. Ogni round può includere impostazioni e struttura proprie.
+Fai clic su **Aggiungi round** per iniziare a costruire il tuo quiz. Ogni round può includere impostazioni e struttura proprie.
 
 Nella barra laterale sinistra potrai:
 

@@ -29,7 +29,7 @@ Podes adicionar **traduções** mais tarde, se precisares - não tens de decidir
 
 ## ➕ Adicionar rondas e perguntas
 
-Clica em **Adicionar nova ronda** para começar a criar o teu quiz. Cada ronda pode incluir as suas próprias definições e estrutura.
+Clica em **Adicionar ronda** para começar a criar o teu quiz. Cada ronda pode incluir as suas próprias definições e estrutura.
 
 Na barra lateral esquerda, vais poder:
 

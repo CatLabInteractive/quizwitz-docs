@@ -29,7 +29,7 @@ Vous pouvez ajouter des **traductions** plus tard si besoin - pas besoin de tout
 
 ## ➕ Ajoutez des manches et des questions
 
-Cliquez sur **Ajouter une nouvelle manche** pour commencer la création de votre quiz. Chaque manche peut avoir ses propres réglages et sa propre structure.
+Cliquez sur **Ajouter une manche** pour commencer la création de votre quiz. Chaque manche peut avoir ses propres réglages et sa propre structure.
 
 Dans la barre latérale gauche, vous pouvez :
 

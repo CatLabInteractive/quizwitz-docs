@@ -29,7 +29,7 @@ W razie potrzeby możesz później dodać **tłumaczenia** - nie trzeba decydowa
 
 ## ➕ Dodawanie rund i pytań
 
-Kliknij **Dodaj nową rundę**, aby zacząć budować quiz. Każda runda może mieć własne ustawienia i strukturę.
+Kliknij **Dodaj rundę**, aby zacząć budować quiz. Każda runda może mieć własne ustawienia i strukturę.
 
 Na lewym pasku bocznym możesz:
 

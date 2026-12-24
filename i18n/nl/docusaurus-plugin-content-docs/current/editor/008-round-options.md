@@ -13,7 +13,7 @@ Elke ronde heeft een specifiek **type**. De standaard is **Multiple Choice (Triv
 
 ## 🔧 Een ronde configureren
 
-Om de opties van een ronde te configureren, klik je op het tandwielpictogram in het ronde-paneel:
+Om de opties van een ronde te configureren, klik je op **+ Instelling** in het ronde-paneel:
 
 | ![Open ronde-opties](/images/open-round-options.png) | ![Ronde-opties](/images/round-options.png) |
 | :--------------------------------------------------: | :----------------------------------------: |

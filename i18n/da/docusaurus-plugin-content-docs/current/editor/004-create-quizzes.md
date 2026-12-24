@@ -29,7 +29,7 @@ Du kan tilføje **oversættelser** senere, hvis det bliver nødvendigt - du beh�
 
 ## ➕ Tilføj runder og spørgsmål
 
-Klik på **Tilføj ny runde** for at begynde at bygge din quiz. Hver runde kan have sine egne indstillinger og sin egen struktur.
+Klik på **Tilføj runde** for at begynde at bygge din quiz. Hver runde kan have sine egne indstillinger og sin egen struktur.
 
 I sidepanelet til venstre kan du:
 

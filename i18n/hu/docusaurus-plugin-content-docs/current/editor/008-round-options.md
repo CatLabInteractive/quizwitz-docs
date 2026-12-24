@@ -13,7 +13,7 @@ Minden körnek van egy adott **típusa**. Az alapértelmezett típus a **Trivia*
 
 ## 🔧 Kör konfigurálása
 
-Egy kör beállításainak konfigurálásához kattints a fogaskerék ikonra a kör paneljén:
+Egy kör beállításainak konfigurálásához kattints a **+ Beállítás** gombra a kör paneljén:
 
 | ![Körbeállítások megnyitása](/images/open-round-options.png) | ![Körbeállítások](/images/round-options.png) |
 | :----------------------------------------------------------: | :------------------------------------------: |

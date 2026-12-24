@@ -29,7 +29,7 @@ Du kannst später **Übersetzungen** hinzufügen - du musst nicht alles sofort f
 
 ## ➕ Runden und Fragen hinzufügen
 
-Klicke auf **Add new round**, um mit dem Aufbau deines Quiz zu beginnen. Jede Runde kann ihre eigenen Einstellungen und Strukturen enthalten.
+Klicke auf **Runde hinzufügen**, um mit dem Aufbau deines Quiz zu beginnen. Jede Runde kann ihre eigenen Einstellungen und Strukturen enthalten.
 
 In der linken Seitenleiste kannst du:
 

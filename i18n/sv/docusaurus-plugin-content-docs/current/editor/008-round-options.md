@@ -13,7 +13,7 @@ Varje runda har en specifik **typ**. Standard är **Trivia**, men vi uppmuntrar 
 
 ## 🔧 Konfigurera en runda
 
-Klicka på kugghjulsikonen i rundpanelen för att konfigurera rundans alternativ:
+Klicka på **+ Inställning** i rundpanelen för att konfigurera rundans alternativ:
 
 | ![Öppna rundalternativ](/images/open-round-options.png) | ![Rundalternativ](/images/round-options.png) |
 | :-----------------------------------------------------: | :------------------------------------------: |

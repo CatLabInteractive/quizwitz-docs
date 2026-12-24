@@ -13,7 +13,7 @@ Chaque manche a un **type** spécifique. La valeur par défaut est **Trivia**, m
 
 ## 🔧 Configuration d'une manche
 
-Pour configurer les options d'une manche, cliquez sur l'icône d'engrenage dans le panneau de la manche :
+Pour configurer les options d'une manche, cliquez sur **+ Réglage** dans le panneau de la manche :
 
 | ![Ouvrir les options de la manche](/images/open-round-options.png) | ![Options de la manche](/images/round-options.png) |
 | :----------------------------------------------------------------: | :------------------------------------------------: |

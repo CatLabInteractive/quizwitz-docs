@@ -13,7 +13,7 @@ Jede Runde hat einen spezifischen **Typ**. Standardmäßig ist **Trivia** einges
 
 ## 🔧 Eine Runde konfigurieren
 
-Um die Optionen einer Runde zu konfigurieren, klicke auf das Zahnrad-Symbol im Rundenpanel:
+Um die Optionen einer Runde zu konfigurieren, klicke auf **+ Einstellung** im Rundenpanel:
 
 | ![Rundenoptionen öffnen](/images/open-round-options.png) | ![Rundenoptionen](/images/round-options.png) |
 | :------------------------------------------------------: | :------------------------------------------: |
