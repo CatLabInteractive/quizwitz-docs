@@ -66,7 +66,7 @@ Scegli **Impostazioni di gioco avanzate** e seleziona **Modalità conferenza** n
 Otterrai un link unico con tutte le opzioni che hai scelto.
 
 - **Chiedi l’email ai giocatori:**  
-  Raccogli le email dei visitatori per il tuo stand! Se abiliti questa opzione, assicurati di impostare anche l’**URL dell’informativa sulla privacy**.
+  Raccogli le email dei visitatori per il tuo stand! Se abiliti questa opzione, assicurati di impostare anche l’**URL informativa sulla privacy**.
 - Quando avvii un gioco tramite il link delle opzioni avanzate, potrebbe esserti richiesto di accedere prima di iniziare - serve a controllare i tuoi contenuti e le licenze.
 
 ![Screenshot delle impostazioni avanzate del gioco](/images/tutorials/conference/advanced_game_settings.png)

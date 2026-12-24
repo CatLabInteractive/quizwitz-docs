@@ -31,7 +31,7 @@ Il modo di gran lunga più semplice per cambiare l'aspetto e l'atmosfera del gio
 
 ### Allegati del round
 
-Puoi anche caricare immagini o video che verranno riprodotti prima e dopo il gioco. Questo vale anche per i round: trova un'immagine che vuoi usare come introduzione del round, vai alle **impostazioni del round**, disabilita **Mostra introduzione round** per nascondere l'introduzione predefinita del round, e carica la tua immagine o il tuo video come **Mostra prima del round**. Quando il round inizia, l'immagine o il video verrà mostrato al posto dell'introduzione predefinita.
+Puoi anche caricare immagini o video che verranno riprodotti prima e dopo il gioco. Questo vale anche per i round: trova un'immagine che vuoi usare come introduzione del round, vai alle **impostazioni del round**, disabilita **Mostra l'intro del round** per nascondere l'introduzione predefinita del round, e carica la tua immagine o il tuo video come **Mostra prima del round**. Quando il round inizia, l'immagine o il video verrà mostrato al posto dell'introduzione predefinita.
 
 ![Uno screenshot degli allegati del round](/images/emerald/round-settings.png)
 

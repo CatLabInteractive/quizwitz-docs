@@ -25,13 +25,13 @@ Egy kör beállításainak konfigurálásához kattints a **+ Beállítás** gom
 
 A legtöbb körtípusnál a következő beállítások érhetők el:
 
-- **Csak _X_ kérdés megjelenítése** - A fordulót egy adott számú kérdésre korlátozza
-- **Véletlenszerű kérdéssorrend** - Összekeveri a kérdések sorrendjét a fordulón belül
-- **Fordulóbevezető megjelenítése** - Animált címet jelenít meg a forduló kezdete előtt
-- **Fordulólezáró megjelenítése (részeredmény)** - Felfedi a rangsort a forduló végén
-- **Minden visszajelzés csoportosítása egyetlen képernyőn** - A kérdések visszajelzéseit egy blokkban gyűjti össze a forduló vége után
-- **Minden kérdés-visszajelzés megjelenítése a forduló végén** - A kérdések visszajelzését a forduló végéig késlelteti
-- **Visszajelzés kényszerítése minden egyes kérdés után** - Azonnali visszajelzést biztosít
+- **Kérdések korlátozása** - A fordulót egy adott számú kérdésre korlátozza
+- **Véletlenszerű kérdésrend** - Összekeveri a kérdések sorrendjét a fordulón belül
+- **Kör bevezetőjének megjelenítése** - Animált címet jelenít meg a forduló kezdete előtt
+- **Forduló záró és részeredmények megjelenítése** - Felfedi a rangsort a forduló végén
+- **Minden visszajelzés csoportosítása** - A kérdések visszajelzéseit egy blokkban gyűjti össze a forduló vége után
+- **Minden visszajelzés megjelenítése a végén** - A kérdések visszajelzését a forduló végéig késlelteti
+- **Azonnali visszajelzés kényszerítése** - Azonnali visszajelzést biztosít
   > ⚠️ Ez csak azoknál a kör- és kérdéstípusoknál lép érvénybe, ahol a visszajelzés egyébként késleltetve lenne, például nyílt kérdéseknél vagy villámköröknél.
 
 📘 A visszajelzések időzítéséről és működéséről további információt a [kérdéstípusoknál](../question-types/000-question-types.md) találsz.

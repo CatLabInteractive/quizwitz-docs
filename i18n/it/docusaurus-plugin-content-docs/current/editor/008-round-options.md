@@ -25,13 +25,13 @@ Per configurare le opzioni di un round, clicca su **+ Impostazione** nel pannell
 
 Le seguenti opzioni sono disponibili per la maggior parte dei tipi di round:
 
-- **Mostra solo _X_ domande** - Limita il round a un numero specifico di domande
+- **Limita le domande** - Limita il round a un numero specifico di domande
 - **Ordine casuale delle domande** - Mescola l’ordine delle domande all’interno del round
-- **Mostra intro del round** - Mostra un titolo animato prima dell’inizio del round
-- **Mostra outro del round (punteggio intermedio)** - Rivela le classifiche alla fine del round
-- **Raggruppa tutti i feedback in un’unica schermata** - Raccoglie i feedback delle domande in un unico blocco al termine del round
-- **Mostra tutti i feedback delle domande alla fine del round** - Rimanda i feedback delle domande fino al termine del round
-- **Forza il feedback dopo ogni singola domanda** - Assicura un feedback immediato
+- **Mostra l'intro del round** - Mostra un titolo animato prima dell’inizio del round
+- **Mostra l'outro del round e i punteggi intermedi** - Rivela le classifiche alla fine del round
+- **Raggruppa tutti i feedback** - Raccoglie i feedback delle domande in un unico blocco al termine del round
+- **Mostra tutti i feedback alla fine** - Rimanda i feedback delle domande fino al termine del round
+- **Forza feedback immediato** - Assicura un feedback immediato
   > ⚠️ Questo ha effetto solo nei tipi di round e di domanda in cui il feedback altrimenti verrebbe rimandato, come le domande aperte o i round lampo.
 
 📘 Consulta [tipi di domanda](../question-types/000-question-types.md) per maggiori informazioni su tempi e comportamento del feedback.
@@ -69,7 +69,7 @@ Alcuni tipi di round e opzioni di punteggio mostrano una breve spiegazione sullo
 
 ## 📜 Istruzioni per il quizmaster
 
-Puoi aggiungere un **testo di introduzione del round** personalizzato (lo **script del quizmaster**) che apparirà solo nella [Quizmaster App](../quizmaster/001-introduction.md) all'inizio del round. Usalo per dare indicazioni al quizmaster o per aggiungere un tocco personale.
+Puoi aggiungere un **testo di introduzione del round** personalizzato (la **Copia per il quizmaster**) che apparirà solo nella [Quizmaster App](../quizmaster/001-introduction.md) all'inizio del round. Usalo per dare indicazioni al quizmaster o per aggiungere un tocco personale.
 
 ---
 

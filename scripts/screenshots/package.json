@@ -1,0 +1,13 @@
+{
+  "name": "quizwitz-docs-screenshots",
+  "private": true,
+  "type": "module",
+  "description": "Renders the app screenshots of the docs in every language. Not part of the site build.",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "sharp": "^0.35.6"
+  }
+}

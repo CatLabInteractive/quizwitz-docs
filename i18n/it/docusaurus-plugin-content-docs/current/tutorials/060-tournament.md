@@ -22,7 +22,7 @@ Fai selezionare al gioco un set casuale di domande dal tuo gruppo, così ogni pa
 
 - Scegli **Quiz** nel menu Crea e dai un nome al tuo quiz. Imposta la lingua corretta.
 - Crea 3 round, dando loro un nome (ad es. Round 1, Round 2, Round 3).
-- In ogni **Impostazioni round** (icona a forma di ingranaggio), abilita **Mostra solo x domande** e impostalo su 5.
+- In ogni round, nelle **Impostazioni del round** (icona a forma di ingranaggio), abilita **Mostra solo x domande** e impostalo su 5.
 - Abilita **Ordine casuale delle domande** così il gioco non sceglie sempre per prime le stesse domande.
 
 Ripeti questi passaggi per ogni round del quiz.

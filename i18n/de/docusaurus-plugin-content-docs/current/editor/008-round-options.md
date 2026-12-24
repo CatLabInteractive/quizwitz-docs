@@ -25,13 +25,13 @@ Um die Optionen einer Runde zu konfigurieren, klicke auf **+ Einstellung** im Ru
 
 Die folgenden Optionen sind für die meisten Rundentypen verfügbar:
 
-- **Nur _X_ Fragen anzeigen** - Beschränkt die Runde auf eine bestimmte Anzahl von Fragen
-- **Fragen zufällig anordnen** - Mische die Reihenfolge der Fragen innerhalb der Runde
-- **Rundeneinführung anzeigen** - Zeige einen animierten Titel vor Beginn der Runde an
-- **Rundenausklang anzeigen (Zwischenstand)** - Zeige Ranglisten am Ende der Runde an
-- **Alle Rückmeldungen auf einer einzigen Seite gruppieren** - Sammle das Feedback zu den Fragen in einem Block nach Ende der Runde
-- **Alle Feedbacks zu Fragen erst am Ende der Runde anzeigen** - Verzögere das Feedback zu den Fragen bis zum Ende der Runde
-- **Feedback nach jeder einzelnen Frage erzwingen** - Sofortiges Feedback sicherstellen
+- **Fragen begrenzen** - Beschränkt die Runde auf eine bestimmte Anzahl von Fragen
+- **Zufällige Fragenreihenfolge** - Mische die Reihenfolge der Fragen innerhalb der Runde
+- **Runden-Intro anzeigen** - Zeige einen animierten Titel vor Beginn der Runde an
+- **Runden-Outro und Zwischenstände anzeigen** - Zeige Ranglisten am Ende der Runde an
+- **Alle Feedback gruppieren** - Sammle das Feedback zu den Fragen in einem Block nach Ende der Runde
+- **Alle Rückmeldungen am Ende anzeigen** - Verzögere das Feedback zu den Fragen bis zum Ende der Runde
+- **Sofortiges Feedback erzwingen** - Sofortiges Feedback sicherstellen
   > ⚠️ Dies gilt nur für Rundentypen und Fragearten, bei denen das Feedback sonst verzögert wäre, wie zum Beispiel bei offenen Fragen oder Blitzrunden.
 
 📘 Siehe [Fragetypen](../question-types/000-question-types.md) für weitere Infos zu Feedback-Timing und Verhalten.

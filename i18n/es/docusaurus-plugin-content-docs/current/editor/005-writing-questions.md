@@ -34,8 +34,8 @@ Haz clic en el **icono de engranaje** en la esquina superior izquierda de una pr
 
 Personaliza cómo se comporta la pregunta durante el juego:
 
-- **Puntuación basada en tiempo** - Premia a los jugadores que responden más rápido
-- **Múltiples respuestas correctas** - Permite más de una opción válida
+- **Puntuación basada en el tiempo** - Premia a los jugadores que responden más rápido
+- **Varias respuestas correctas** - Permite más de una opción válida
 - **Orden aleatorio de respuestas** - Mezcla las opciones en pantalla
 - **Detener temporizador cuando todos responden** - Continuar tan pronto como todas las respuestas se hayan recibido
 - **Mostrar resultados de la pregunta** - Muestra el feedback después de la pregunta (o desactívalo)

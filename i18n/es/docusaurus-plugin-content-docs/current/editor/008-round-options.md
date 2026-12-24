@@ -25,13 +25,13 @@ Para configurar las opciones de una ronda, haz clic en **+ Ajustes** en el panel
 
 Las siguientes opciones están disponibles para la mayoría de los tipos de ronda:
 
-- **Mostrar solo _X_ preguntas** - Limita la ronda a un número específico de preguntas
+- **Limitar preguntas** - Limita la ronda a un número específico de preguntas
 - **Orden aleatorio de preguntas** - Mezcla el orden de las preguntas dentro de la ronda
-- **Mostrar introducción de ronda** - Muestra un título animado antes de que comience la ronda
-- **Mostrar final de ronda (puntuación provisional)** - Revela las clasificaciones al final de la ronda
-- **Agrupar todo el feedback en una única pantalla** - Recoge el feedback de las preguntas en un solo bloque después de que termine la ronda
-- **Mostrar todo el feedback de las preguntas al final de la ronda** - Retrasa el feedback hasta que termine la ronda
-- **Forzar feedback después de cada pregunta individual** - Garantiza feedback inmediato
+- **Mostrar intro de la ronda** - Muestra un título animado antes de que comience la ronda
+- **Mostrar el outro de la ronda y las puntuaciones provisionales** - Revela las clasificaciones al final de la ronda
+- **Agrupar todos los comentarios** - Recoge el feedback de las preguntas en un solo bloque después de que termine la ronda
+- **Mostrar todos los comentarios al final** - Retrasa el feedback hasta que termine la ronda
+- **Forzar retroalimentación inmediata** - Garantiza feedback inmediato
   > ⚠️ Esto solo tiene efecto en tipos de ronda y pregunta donde el feedback normalmente se retrasaría, como preguntas abiertas o rondas relámpago.
 
 📘 Consulta los [tipos de pregunta](../question-types/000-question-types.md) para más información sobre los tiempos y el comportamiento del feedback.
@@ -42,7 +42,7 @@ Las siguientes opciones están disponibles para la mayoría de los tipos de rond
 
 QuizWitz ofrece puntuación flexible para mantener todo justo y entretenido para todos los jugadores.
 
-- **Puntuación basada en tiempo** - Los jugadores obtienen más puntos por respuestas más rápidas.
+- **Puntuación basada en el tiempo** - Los jugadores obtienen más puntos por respuestas más rápidas.
   - Para la mayoría de los tipos de pregunta, los puntos basados en tiempo disminuyen **continuamente por microsegundo**: cuanto más rápido respondas, más puntos obtienes.
   - Para **preguntas abiertas**, los puntos basados en tiempo se dividen en bloques. Por ejemplo: respuestas en el primer bloque (por ejemplo, primeros segundos) obtienen **100%** de la porción basada en tiempo, el siguiente bloque obtiene **80%**, y así sucesivamente. Esto ayuda a nivelar el terreno para quienes escriben más despacio.
 

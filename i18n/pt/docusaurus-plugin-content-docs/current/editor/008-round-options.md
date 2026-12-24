@@ -25,13 +25,13 @@ Para configurar as opções de uma ronda, clica em **+ Configuração** no paine
 
 As seguintes opções estão disponíveis para a maioria dos tipos de ronda:
 
-- **Mostrar apenas _X_ perguntas** - Limita a ronda a um número específico de perguntas
+- **Limitar perguntas** - Limita a ronda a um número específico de perguntas
 - **Ordem aleatória das perguntas** - Baralha a ordem das perguntas dentro da ronda
 - **Mostrar introdução da ronda** - Apresenta um título animado antes de a ronda começar
-- **Mostrar encerramento da ronda (pontuação provisória)** - Revela as classificações no fim da ronda
-- **Agrupar todo o feedback num único ecrã** - Reúne o feedback das perguntas num só bloco depois de a ronda terminar
-- **Mostrar todo o feedback das perguntas no fim da ronda** - Adia o feedback das perguntas até a ronda terminar
-- **Forçar feedback depois de cada pergunta individual** - Garante feedback imediato
+- **Mostrar o encerramento da ronda e as pontuações parciais** - Revela as classificações no fim da ronda
+- **Agrupar todos os comentários** - Reúne o feedback das perguntas num só bloco depois de a ronda terminar
+- **Mostrar todos os comentários no final** - Adia o feedback das perguntas até a ronda terminar
+- **Forçar feedback imediato** - Garante feedback imediato
   > ⚠️ Isto só tem efeito em tipos de ronda e de pergunta em que o feedback normalmente seria adiado, como perguntas abertas ou rondas relâmpago.
 
 📘 Consulta os [tipos de pergunta](../question-types/000-question-types.md) para mais informações sobre o momento e o comportamento do feedback.
@@ -42,7 +42,7 @@ As seguintes opções estão disponíveis para a maioria dos tipos de ronda:
 
 O QuizWitz oferece pontuação flexível para manter tudo justo e envolvente para todos os jogadores.
 
-- **Pontuação baseada no tempo** - Os jogadores ganham mais pontos por respostas mais rápidas.
+- **Pontuação baseada em tempo** - Os jogadores ganham mais pontos por respostas mais rápidas.
   - Para a maioria dos tipos de pergunta, os pontos baseados no tempo diminuem **continuamente por microssegundo**: quanto mais rápido responderes, mais pontos ganhas.
   - Para **perguntas abertas**, os pontos baseados no tempo são divididos em blocos. Por exemplo: as respostas no primeiro bloco (por exemplo, nos primeiros segundos) ganham **100%** da parte baseada no tempo, o bloco seguinte ganha **80%**, e assim por diante. Isto ajuda a equilibrar as coisas para quem escreve mais devagar.
 
@@ -61,7 +61,7 @@ Estas opções de pontuação encontram-se no painel de opções da ronda ao edi
 Alguns tipos de ronda e opções de pontuação mostram uma breve explicação no ecrã de jogo antes da primeira pergunta, por exemplo *"Responda perguntas consecutivas corretamente para subir de nível e ganhar pontos bônus."* quando uma ronda usa a pontuação Strike. Clica em **+ Explicação da ronda** na abertura da ronda para substituir esse texto pelo teu. Também a podes usar para explicar uma ronda de trivia normal, que por predefinição não tem explicação.
 
 - Deixa o campo vazio para manter a explicação predefinida do tipo de ronda.
-- Para esconder a explicação predefinida, desmarca **Mostrar explicação da ronda** na abertura da ronda. A opção só aparece quando o tipo de ronda ou a opção de pontuação tem uma explicação predefinida. A tua própria explicação da ronda é sempre mostrada.
+- Para esconder a explicação predefinida, desmarca **Mostrar a explicação da ronda** na abertura da ronda. A opção só aparece quando o tipo de ronda ou a opção de pontuação tem uma explicação predefinida. A tua própria explicação da ronda é sempre mostrada.
 - A explicação da ronda é traduzida como qualquer outro texto: adiciona-a em cada idioma do teu quiz.
 - Quando um quizmaster apresenta o quiz, o ecrã de jogo salta a explicação da ronda. Nesse caso, usa o guião do quizmaster descrito abaixo.
 
@@ -69,7 +69,7 @@ Alguns tipos de ronda e opções de pontuação mostram uma breve explicação n
 
 ## 📜 Instruções do Quizmaster
 
-Podes adicionar um **texto de introdução da ronda** personalizado (o **guião do quizmaster**) que aparece apenas na [App Quizmaster](../quizmaster/001-introduction.md) no início da ronda. Usa-o para dar instruções ao quizmaster ou para acrescentar um toque pessoal.
+Podes adicionar um **texto de introdução da ronda** personalizado (a **Cópia do quizmaster**) que aparece apenas na [App Quizmaster](../quizmaster/001-introduction.md) no início da ronda. Usa-o para dar instruções ao quizmaster ou para acrescentar um toque pessoal.
 
 ---
 

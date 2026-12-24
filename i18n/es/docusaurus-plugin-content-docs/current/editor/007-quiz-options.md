@@ -48,7 +48,7 @@ Mejora tu quiz con contenido visual, audio o vídeo en espacios específicos:
 
 🎥 Puedes usar nuestros [videos instructivos preparados](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC) para ayudar a los jugadores a conectarse.
 
-- **Durante el final del juego** - (Solo audio) Se reproduce sobre la pantalla de revelación del ganador
+- **Durante el outro del juego** - (Solo audio) Se reproduce sobre la pantalla de revelación del ganador
 
 Los logotipos, la pantalla de espera, el fondo y la pantalla de conexión están en **Marca y pantallas**, en el panel de ajustes. Los adjuntos de antes y después del quiz se añaden en el propio quiz, al principio y al final.
 
@@ -66,7 +66,7 @@ Configuraciones opcionales para personalizar la jugabilidad y visibilidad:
 - **Permitir valoraciones** - Permite a los jugadores calificar cada pregunta después de una ronda
 - **Permitir comentarios** - Permitir feedback después de publicar
 - **Terminar temprano cuando todos respondieron** - Si se activa, el juego avanza cuando todos los jugadores han respondido
-  > ⏱️ Recomendado al usar **Puntuación basada en tiempo**
+  > ⏱️ Recomendado al usar **Puntuación basada en el tiempo**
 
 ---
 
@@ -83,6 +83,6 @@ Primero activa **Presentado por un quizmaster** en el panel de ajustes. Sin ese 
 Añade instrucciones personalizadas del quizmaster para:
 
 - **Introducción del quiz**
-- **Final del quiz**
+- **Outro del quiz**
 
 Estas instrucciones son visibles en la [Quizmaster App](../quizmaster/001-introduction.md) cuando se usa QuizWitz Live.

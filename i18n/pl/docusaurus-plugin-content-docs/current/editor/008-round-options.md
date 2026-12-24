@@ -25,13 +25,13 @@ Aby skonfigurować opcje rundy, kliknij **+ Ustawienie** w panelu rundy:
 
 Następujące opcje są dostępne dla większości typów rund:
 
-- **Pokaż tylko _X_ pytań** - Ogranicza rundę do określonej liczby pytań
+- **Ogranicz pytania** - Ogranicza rundę do określonej liczby pytań
 - **Losowa kolejność pytań** - Przetasuj kolejność pytań w rundzie
 - **Pokaż wstęp rundy** - Wyświetl animowany tytuł przed rozpoczęciem rundy
-- **Pokaż zakończenie rundy (wynik pośredni)** - Pokaż ranking na koniec rundy
-- **Grupuj całą informację zwrotną na jednym ekranie** - Zbierz informację zwrotną do pytań w jednym bloku po zakończeniu rundy
-- **Pokaż całą informację zwrotną do pytań na końcu rundy** - Opóźnij informację zwrotną do pytań do końca rundy
-- **Wymuś informację zwrotną po każdym pytaniu** - Zapewnij natychmiastową informację zwrotną
+- **Pokaż zakończenie rundy i wyniki pośrednie** - Pokaż ranking na koniec rundy
+- **Grupuj całą informację zwrotną** - Zbierz informację zwrotną do pytań w jednym bloku po zakończeniu rundy
+- **Pokaż całą informację zwrotną na końcu** - Opóźnij informację zwrotną do pytań do końca rundy
+- **Wymuś natychmiastową informację zwrotną** - Zapewnij natychmiastową informację zwrotną
   > ⚠️ Działa to tylko w typach rund i pytań, w których informacja zwrotna byłaby w przeciwnym razie opóźniona, np. w pytaniach otwartych lub rundach błyskawicznych.
 
 📘 Więcej informacji o czasie i sposobie wyświetlania informacji zwrotnej znajdziesz w sekcji [typy pytań](../question-types/000-question-types.md).

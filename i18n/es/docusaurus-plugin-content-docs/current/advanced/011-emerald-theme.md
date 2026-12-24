@@ -31,7 +31,7 @@ Sin duda, la forma más fácil de cambiar la apariencia y sensación del juego e
 
 ### Adjuntos de ronda
 
-También puedes subir imágenes o videos que se reproducirán antes y después del juego. Esto también aplica para las rondas: encuentra una imagen que quieras usar como introducción de la ronda, ve a las **configuraciones de ronda**, desactiva **Mostrar introducción de ronda** para ocultar la introducción por defecto, y sube tu imagen o video como **Mostrar antes de la ronda**. Cuando comience la ronda, la imagen o video se mostrará en lugar de la introducción predeterminada.
+También puedes subir imágenes o videos que se reproducirán antes y después del juego. Esto también aplica para las rondas: encuentra una imagen que quieras usar como introducción de la ronda, ve a los **Ajustes de la ronda**, desactiva **Mostrar intro de la ronda** para ocultar la introducción por defecto, y sube tu imagen o video como **Mostrar antes de la ronda**. Cuando comience la ronda, la imagen o video se mostrará en lugar de la introducción predeterminada.
 
 ![Una captura de pantalla de los adjuntos de ronda](/images/emerald/round-settings.png)
 
@@ -51,7 +51,7 @@ Toda la música en el juego también puede ser reemplazada con adjuntos. Cualqui
 
 ## Modificadores del tema Emerald
 
-Además de los adjuntos, también puedes manipular el tema Emerald con **parámetros de consulta**. Estos son parámetros que puedes añadir a la URL de las **opciones avanzadas del juego** - y cambian la apariencia del tema.
+Además de los adjuntos, también puedes manipular el tema Emerald con **parámetros de consulta**. Estos son parámetros que puedes añadir a la URL de las **Opciones avanzadas de juego** - y cambian la apariencia del tema.
 
 Para esto, empezaremos con un quiz de ejemplo (sin adjuntos):  
 https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default

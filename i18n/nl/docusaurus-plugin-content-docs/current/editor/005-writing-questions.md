@@ -34,11 +34,11 @@ Klik op het **tandwielicoon** linksboven in een vraag om het volledige instellin
 
 Pas aan hoe de vraag zich gedraagt tijdens het spel:
 
-- **Tijdgebaseerde scoring** - Beloon spelers die sneller antwoorden
+- **Tijdgebaseerde punten** - Beloon spelers die sneller antwoorden
 - **Meerdere juiste antwoorden** - Sta meer dan één geldig antwoord toe
 - **Willekeurige antwoordvolgorde** - Schud de opties op het scherm door elkaar
 - **Timer stoppen als iedereen heeft geantwoord** - Ga verder zodra alle antwoorden binnen zijn
-- **Resultaten van de vraag tonen** - Laat feedback zien na de vraag (of schakel het uit)
+- **Vraagresultaten tonen** - Laat feedback zien na de vraag (of schakel het uit)
 - **Resultaten forceren na de vraag** - Geldt alleen wanneer feedback normaal gesproken wordt uitgesteld (bijv. in bliksemrondes of bij open vragen). Voor standaardvragen zonder jury-interactie wordt de feedback automatisch na elke vraag getoond.
 
 ---

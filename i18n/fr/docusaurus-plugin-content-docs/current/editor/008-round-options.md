@@ -25,13 +25,13 @@ Pour configurer les options d'une manche, cliquez sur **+ Réglage** dans le pan
 
 Les options suivantes sont disponibles pour la plupart des types de manches :
 
-- **Afficher seulement _X_ questions** - Limite la manche à un nombre spécifique de questions
+- **Limiter les questions** - Limite la manche à un nombre spécifique de questions
 - **Ordre aléatoire des questions** - Mélange l'ordre des questions dans la manche
-- **Afficher l’intro de la manche** - Affiche un titre animé avant le début de la manche
-- **Afficher l’outro de la manche (score intermédiaire)** - Révèle les classements à la fin de la manche
-- **Regrouper tout le feedback sur un seul écran** - Rassemble le feedback des questions en un bloc à la fin de la manche
-- **Afficher tout le feedback des questions à la fin de la manche** - Retarde le feedback jusqu'à la fin de la manche
-- **Forcer le feedback après chaque question individuelle** - Garantit un feedback immédiat
+- **Afficher l'intro de la manche** - Affiche un titre animé avant le début de la manche
+- **Afficher l'outro de la manche et les scores intermédiaires** - Révèle les classements à la fin de la manche
+- **Grouper tous les commentaires** - Rassemble le feedback des questions en un bloc à la fin de la manche
+- **Afficher tous les commentaires à la fin** - Retarde le feedback jusqu'à la fin de la manche
+- **Forcer la rétroaction immédiate** - Garantit un feedback immédiat
   > ⚠️ Cela ne prend effet que pour les types de manches et de questions où le feedback serait normalement retardé, comme les questions ouvertes ou les manches éclair.
 
 📘 Consultez les [types de questions](../question-types/000-question-types.md) pour plus d'informations sur le timing et le comportement du feedback.
@@ -42,7 +42,7 @@ Les options suivantes sont disponibles pour la plupart des types de manches :
 
 QuizWitz offre un système de scoring flexible pour que le jeu reste équitable et captivant pour tous les joueurs.
 
-- **Scoring basé sur le temps** - Les joueurs gagnent plus de points s’ils répondent plus vite.
+- **Score basé sur le temps** - Les joueurs gagnent plus de points s’ils répondent plus vite.
   - Pour la plupart des types de questions, les points basés sur le temps diminuent **en continu par microseconde** : plus vous répondez vite, plus vous marquez.
   - Pour les **questions ouvertes**, les points basés sur le temps sont divisés en blocs. Par exemple : les réponses dans le premier bloc (par ex., les premières secondes) gagnent **100%** de la part basée sur le temps, le bloc suivant gagne **80%**, et ainsi de suite. Cela aide à niveler le terrain pour les personnes qui tapent plus lentement.
 
@@ -69,7 +69,7 @@ Certains types de manche et options de score affichent une courte explication su
 
 ## 📜 Instructions pour le quizmaster
 
-Vous pouvez ajouter un **texte d'introduction de manche** personnalisé (le **script du quizmaster**) qui n'apparaîtra que sur la [Quizmaster App](../quizmaster/001-introduction.md) au début de la manche. Utilisez ceci pour informer le quizmaster ou ajouter une touche personnelle.
+Vous pouvez ajouter un **texte d'introduction de manche** personnalisé (le **Script Quizmaster**) qui n'apparaîtra que sur la [Quizmaster App](../quizmaster/001-introduction.md) au début de la manche. Utilisez ceci pour informer le quizmaster ou ajouter une touche personnelle.
 
 ---
 

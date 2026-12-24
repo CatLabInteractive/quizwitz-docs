@@ -48,7 +48,7 @@ Améliorez votre quiz avec des visuels, de l'audio ou de la vidéo dans des empl
 
 🎥 Vous pouvez utiliser nos [vidéos d'instruction prêtes à l'emploi](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC) pour aider les joueurs à se connecter.
 
-- **Outro de la partie** - (Audio uniquement) Diffusé sur l'écran de révélation du gagnant
+- **Pendant l'outro du jeu** - (Audio uniquement) Diffusé sur l'écran de révélation du gagnant
 
 Les logos, l'écran d'attente, l'arrière-plan et l'écran de connexion se trouvent sous **Branding & écrans** dans le panneau des réglages. Les pièces jointes avant et après le quiz s'ajoutent dans le quiz lui-même, au début et à la fin.
 
