@@ -15,7 +15,7 @@ Vous pouvez utiliser notre [testeur de thème](https://client.quizwitz.com/test.
 
 ## Sélectionnez le thème Emerald
 
-Dans vos **Paramètres du Quiz**, sélectionnez **Thème** et activez **Emerald**.
+Dans l'éditeur de quiz, cliquez sur **Réglages** et sélectionnez **Emerald** sous **Thème**.
 
 Vous pouvez tester un quiz utilisant le thème Emerald [ici](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Vous pouvez tester un quiz utilisant le thème Emerald [ici](https://play.quizwi
 
 ### Pièces jointes du quiz
 
-De loin, la façon la plus simple de changer l'aspect et l'ambiance du jeu est d'ajouter des images à votre quiz. Ouvrez les **Paramètres du Quiz** et faites défiler jusqu'à la section **Pièces jointes**. Ici, vous pouvez télécharger des images qui seront utilisées comme arrière-plan, logo client, écrans de connexion et d'attente (pour les quiz en conférence et en direct), et plus encore.
+De loin, la façon la plus simple de changer l'aspect et l'ambiance du jeu est d'ajouter des images à votre quiz. Ouvrez les **Réglages** et faites défiler jusqu'à la section **Branding & écrans**. Ici, vous pouvez télécharger des images qui seront utilisées comme arrière-plan, logo client, écrans de connexion et d'attente (pour les quiz en conférence et en direct), et plus encore.
 
 ![Une capture d'écran des pièces jointes du quiz](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Le bouton nécessite un quiz enregistré et Premium, et fonctionne sur ordinateu
 
 ### Enregistrer les modificateurs dans votre quiz
 
-Vous n'avez pas besoin d'ajouter les paramètres à la main à chaque lien. Ouvrez **Partager ou intégrer** dans l'éditeur de quiz, dépliez **Options de jeu avancées**, collez les paramètres (sans le point d'interrogation initial, par exemple `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) dans le champ **requête brute** et cliquez sur **Enregistrer les paramètres dans le quiz**. Dès lors, chaque lien de jeu et chaque lien de partage du quiz les contient.
+Vous n'avez pas besoin d'ajouter les paramètres à la main à chaque lien. Ouvrez **Paramètres avancés du jeu** (dans le menu à côté de **Jouer**) dans l'éditeur de quiz, dépliez **Options de jeu avancées**, collez les paramètres (sans le point d'interrogation initial, par exemple `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) dans le champ **requête brute** et cliquez sur **Enregistrer les paramètres dans le quiz**. Dès lors, chaque lien de jeu et chaque lien de partage du quiz les contient.
 
 L'assistant IA de QuizWitz peut aussi le faire pour vous : demandez-lui de changer la couleur d'arrière-plan de votre quiz, et il passera le quiz au thème Emerald et enregistrera les modificateurs.
 

@@ -29,7 +29,7 @@ Vous pouvez ajouter des **traductions** plus tard si besoin - pas besoin de tout
 
 ## ➕ Ajoutez des manches et des questions
 
-Cliquez sur **Ajouter une nouvelle manche** pour commencer la création de votre quiz. Chaque manche peut avoir ses propres réglages et sa propre structure.
+Cliquez sur **Ajouter une manche** pour commencer la création de votre quiz. Chaque manche peut avoir ses propres réglages et sa propre structure.
 
 Dans la barre latérale gauche, vous pouvez :
 
@@ -66,7 +66,11 @@ N’oubliez pas de :
 - **Tester et jouer** à tout moment
 - **Publier** votre quiz quand il est prêt à être partagé
 
-> 📢 Pour publier un quiz, il doit contenir **au moins 14 questions**. Une fois publié, il devient disponible pour la communauté - mais vous pouvez le dépublier plus tard si besoin.
+L'en-tête affiche **Enregistré** ou **Modifications non enregistrées**. Cliquez sur ce statut ou appuyez sur Ctrl+S pour enregistrer. Vous ne pouvez jouer au quiz que lorsque tout est enregistré.
+
+Le menu à trois points à la fin de l'en-tête contient le reste : les vues **Construire** et **Écrire**, l'activité de l'équipe et les options pour dupliquer ou supprimer le quiz.
+
+> 📢 Pour publier un quiz, il doit contenir **au moins 14 questions**. Une fois publié, il devient disponible pour la communauté - mais vous pouvez le dépublier plus tard si besoin. Après la publication, le bouton **Publier** affiche **Publié**, ou indique que le quiz est en révision. Cliquez dessus pour trouver **Dépublier**.
 
 > 📝 **La publication est entièrement optionnelle.** Vous pouvez jouer à n’importe quel quiz ou Round-About en privé sans le publier. C’est parfait pour un usage personnel, des tests ou des événements privés.
 
@@ -74,13 +78,13 @@ N’oubliez pas de :
 
 ## ▶️ Tester et jouer
 
-Quand vous êtes prêt à tester ou lancer votre quiz, appuyez sur le bouton **Démarrer le Quiz**. Vous verrez alors les options suivantes :
+Quand vous êtes prêt à tester ou lancer votre quiz, enregistrez-le et cliquez sur **Jouer** dans l'en-tête de l'éditeur. Si le quiz a un quizmaster, le bouton affiche **Jouer en direct** et lance un jeu QuizWitz Live. Cliquez sur la flèche à côté du bouton pour voir toutes les options :
 
 ![Liens de lancement du quiz](/images/quiz-playlinks.png)
 
-- **[Jouer à un Jeu de groupe](../players/001-playing-quizwitz.md)** - Une expérience de quiz décontractée à vivre entre amis sur le même écran ou via le partage d'écran. Le jeu se déroule automatiquement ; l'hôte peut le mettre en pause, mais n'a aucun autre contrôle sur le rythme.
-- **[Démarrer QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Lancez un quiz professionnel en direct à l'aide de la Quizmaster App. C'est le **seul mode où le quizmaster contrôle le rythme** du jeu.
-- **[Démarrer le mode conférence (PRO)](../tutorials/050-conference-booth.md)** - Organisez un quiz de style conférence pour un plus grand public avec des places assises, des codes d'équipe et des outils de production. Comme les Jeux de groupe, les jeux de conférence se déroulent automatiquement.
+- **[Jouer](../players/001-playing-quizwitz.md)** (Jeu de groupe) - Une expérience de quiz décontractée à vivre entre amis sur le même écran ou via le partage d'écran. Le jeu se déroule automatiquement ; l'hôte peut le mettre en pause, mais n'a aucun autre contrôle sur le rythme.
+- **[Jouer en direct (PRO)](../quizmaster/001-introduction.md)** - Lancez un quiz professionnel en direct à l'aide de la Quizmaster App. C'est le **seul mode où le quizmaster contrôle le rythme** du jeu.
+- **[Présentation (PRO)](../tutorials/050-conference-booth.md)** (Mode Conférence) - Organisez un quiz de style conférence pour un plus grand public avec des places assises, des codes d'équipe et des outils de production. Comme les Jeux de groupe, les jeux de conférence se déroulent automatiquement.
 
 ---
 
@@ -89,7 +93,7 @@ Quand vous êtes prêt à tester ou lancer votre quiz, appuyez sur le bouton **D
 Vous voulez simuler un déroulement complet du quiz ? Utilisez les outils de test avancés :
 
 - **Simuler** - Lancez une partie test avec des bots (pas de présentation)
-- **Simuler Live** - Simulez une partie complète de [QuizWitz Live](../quizmaster/001-introduction.md) avec des bots, incluant les vues du quizmaster, du jury et des joueurs
+- **Simuler en direct** - Simulez une partie complète de [QuizWitz Live](../quizmaster/001-introduction.md) avec des bots, incluant les vues du quizmaster, du jury et des joueurs
 
 ---
 

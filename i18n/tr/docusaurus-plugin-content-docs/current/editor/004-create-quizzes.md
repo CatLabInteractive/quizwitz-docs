@@ -29,7 +29,7 @@ Gerekirse **çevirileri** daha sonra ekleyebilirsin - her şeye en baştan karar
 
 ## ➕ Tur ve soru ekle
 
-Quizini oluşturmaya başlamak için **Yeni tur ekle**'ye tıkla. Her turun kendi ayarları ve yapısı olabilir.
+Quizini oluşturmaya başlamak için **Tur ekle**'ye tıkla. Her turun kendi ayarları ve yapısı olabilir.
 
 Sol kenar çubuğunda şunları yapabilirsin:
 
@@ -66,7 +66,11 @@ Her turun kendi kuralları ve biçimi olabilir. Gelişmiş kılavuzlarda daha fa
 - İstediğin zaman **test et ve oyna**
 - Paylaşmaya hazır olduğunda quizini **yayınla**
 
-> 📢 Bir quizi yayınlamak için quizin **en az 14 soru** içermesi gerekir. Yayınlandığında toplulukta kullanılabilir hale gelir - ancak gerekirse daha sonra yayından kaldırabilirsin.
+Editörün üst kısmında **Kaydedildi** veya **Kaydedilmemiş değişiklikler** yazar. Kaydetmek için bu duruma tıkla veya Ctrl+S tuşlarına bas. Quizi yalnızca her şey kaydedildiğinde oynayabilirsin.
+
+Üst çubuğun sonundaki üç nokta menüsünde geri kalan her şey bulunur: **Oluştur** ve **Yaz** görünümleri, ekip etkinliği ve quizi çoğaltma veya silme seçenekleri.
+
+> 📢 Bir quizi yayınlamak için quizin **en az 14 soru** içermesi gerekir. Yayınlandığında toplulukta kullanılabilir hale gelir - ancak gerekirse daha sonra yayından kaldırabilirsin. Yayınladıktan sonra **Yayınla** düğmesinde **Yayınlandı** yazar veya quizin incelemede olduğu gösterilir. **Yayından kaldır** seçeneğini bulmak için düğmeye tıkla.
 
 > 📝 **Yayınlamak tamamen isteğe bağlıdır.** Herhangi bir quizi veya Round-About'u yayınlamadan gizli olarak oynayabilirsin. Bu, kişisel kullanım, test veya özel etkinlikler için idealdir.
 
@@ -74,13 +78,13 @@ Her turun kendi kuralları ve biçimi olabilir. Gelişmiş kılavuzlarda daha fa
 
 ## ▶️ Test etme ve oynama
 
-Quizini test etmeye veya oynatmaya hazır olduğunda **Quizi başlat** düğmesine bas. Şu seçenekleri göreceksin:
+Quizini test etmeye veya oynatmaya hazır olduğunda quizi kaydet ve editörün üst kısmındaki **Oyna** düğmesine tıkla. Quizin bir quizmaster'ı varsa düğmede **Canlı oyna** yazar ve bir QuizWitz Live oyunu başlatır. Tüm seçenekleri görmek için düğmenin yanındaki oka tıkla:
 
 ![Quiz oynatma bağlantıları](/images/quiz-playlinks.png)
 
-- **[Parti Oyunu oyna](../players/001-playing-quizwitz.md)** - Arkadaşlarınla aynı ekranda veya ekran paylaşımıyla oynayabileceğin rahat bir quiz deneyimi. Oyun otomatik olarak ilerler; ev sahibi oyunu duraklatabilir, ancak tempo üzerinde başka bir kontrolü yoktur.
-- **[QuizWitz Live'ı başlat (PRO)](../quizmaster/001-introduction.md)** - Quizmaster Uygulamasını kullanarak profesyonel bir canlı quiz etkinliği başlat. Bu, oyunun **temposunu quizmasterın kontrol ettiği tek moddur**.
-- **[Konferans modunu başlat (PRO)](../tutorials/050-conference-booth.md)** - Atanmış yerler, takım kodları ve prodüksiyon araçlarıyla daha büyük kitleler için konferans tarzı bir quiz düzenle. Parti Oyunları gibi konferans oyunları da otomatik olarak ilerler.
+- **[Oyna](../players/001-playing-quizwitz.md)** (Parti Oyunu) - Arkadaşlarınla aynı ekranda veya ekran paylaşımıyla oynayabileceğin rahat bir quiz deneyimi. Oyun otomatik olarak ilerler; ev sahibi oyunu duraklatabilir, ancak tempo üzerinde başka bir kontrolü yoktur.
+- **[Canlı oyna (PRO)](../quizmaster/001-introduction.md)** - Quizmaster Uygulamasını kullanarak profesyonel bir canlı quiz etkinliği başlat. Bu, oyunun **temposunu quizmasterın kontrol ettiği tek moddur**.
+- **[Sunum (PRO)](../tutorials/050-conference-booth.md)** (Konferans modu) - Atanmış yerler, takım kodları ve prodüksiyon araçlarıyla daha büyük kitleler için konferans tarzı bir quiz düzenle. Parti Oyunları gibi konferans oyunları da otomatik olarak ilerler.
 
 ---
 

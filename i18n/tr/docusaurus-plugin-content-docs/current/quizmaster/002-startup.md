@@ -13,7 +13,7 @@ QuizWitz Live'a hoş geldin - takımlar, canlı yayınlar ve yüz yüze etkinlik
 
 Bir QuizWitz Live oyununu quiz editöründen veya doğrudan quiz koleksiyonundan başlatabilirsin.
 
-- Quiz editöründe **‘QuizWitz Live'ı başlat’** düğmesine tıkla  
+- Quiz editöründe **Canlı oyna** düğmesine tıkla. Düğmede **Oyna** yazıyorsa yanındaki oka tıkla ve **Canlı oyna** seçeneğini seç  
   ![QuizWitz PRO'yu başlat](/images/start-quizwitz-pro.png)
 
 - Koleksiyonunda başlatmak için **Live simgesine** tıkla  

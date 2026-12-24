@@ -15,7 +15,7 @@ QuizWitz Live ile **Twitch**, **YouTube Live** veya **Facebook Live** gibi platf
 
 Quizmaster etkinliğinin kalbidir. Tempoyu kontrol eder, soruları sunar ve seyircinin ilgisini canlı tutar.
 
-Oyunu yönetmek için **Quizmaster Uygulaması**'nı kullan. QuizWitz Live'ı quiz editöründen **QuizWitz Live başlat** düğmesine tıklayarak başlat.
+Oyunu yönetmek için **Quizmaster Uygulaması**'nı kullan. QuizWitz Live'ı quiz editöründen **Canlı oyna** düğmesine tıklayarak başlat.
 
 > 💡 Quizmaster Uygulaması bir **web uygulamasıdır** - kurulum gerekmez. Quizmaster cihazında [**quizwitz.tv**](https://quizwitz.tv) adresine git ve **quizmaster kodunu** gir.
 

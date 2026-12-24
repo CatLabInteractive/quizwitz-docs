@@ -31,13 +31,13 @@ Wiederhole diese Schritte für jede Runde im Quiz.
 
 ## 🚀 Starte das Turnier
 
-Turniere können nur über das Menü **Erweiterte Spieloptionen** gestartet werden.
+Turniere können nur über **Erweiterte Spieleinstellungen** gestartet werden.
 
-1. Wähle **Quiz spielen** und dann **Erweiterte Spieloptionen**.
+1. Klicke im Quiz-Editor auf den Pfeil neben **Spielen** und wähle **Erweiterte Spieleinstellungen**.
 
    ![Ein Screenshot des "Quiz starten"-Menüs](/images/tutorials/tournament/tournament-start.png)
 
-2. Wähle im Popup den Spielmodus **Turnier** und klicke auf **Spiel-Link generieren**.
+2. Wähle im Popup den Spielmodus **Turnier** und klicke auf **Spiellink mit diesen Einstellungen erstellen**.
 
    ![Ein Screenshot des Menüs "Erweiterte Spieloptionen"](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

@@ -5,7 +5,7 @@ title: Options du quiz
 
 # ⚙️ Options du quiz
 
-Lors de la création d'un quiz, vous pouvez ouvrir le panneau **Paramètres du quiz** pour configurer le comportement global et les options de présentation. Ces paramètres s'appliquent à **l'ensemble du quiz**.
+Lors de la création d'un quiz, cliquez sur **Réglages** (la roue dentée) dans l'en-tête de l'éditeur pour ouvrir le panneau des réglages. Vous y configurez le comportement global et les options de présentation de **l'ensemble du quiz**. Pour fermer le panneau, cliquez sur le bouton de fermeture, cliquez en dehors du panneau ou appuyez sur Échap.
 
 | ![Ouvrir les options du quiz](/images/open-quiz-options.png) | ![Options du quiz](/images/quiz-options.png) |
 | :----------------------------------------------------------: | :------------------------------------------: |
@@ -50,31 +50,35 @@ Améliorez votre quiz avec des visuels, de l'audio ou de la vidéo dans des empl
 
 - **Outro de la partie** - (Audio uniquement) Diffusé sur l'écran de révélation du gagnant
 
+Les logos, l'écran d'attente, l'arrière-plan et l'écran de connexion se trouvent sous **Branding & écrans** dans le panneau des réglages. Les pièces jointes avant et après le quiz s'ajoutent dans le quiz lui-même, au début et à la fin.
+
 📘 Pour les détails techniques et recommandations, consultez le [guide des pièces jointes](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Options supplémentaires
+## 🔧 Options de jeu
 
 Paramètres optionnels pour personnaliser le gameplay et la visibilité :
 
-- **Activer le multijoueur** - Activé par défaut. Permet de jouer en groupe avec des amis
-- **Ordre aléatoire des manches** - Mélange l'ordre des manches
+- **Multijoueur** - Activé par défaut. Permet de jouer en groupe avec des amis
+- **Aléatoire des manches** - Mélange l'ordre des manches
   > ⚠️ Non recommandé lors de la préparation pour [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Permettre aux utilisateurs de noter les questions** - Autorise les joueurs à évaluer chaque question après une manche
-- **Activer les commentaires** - Permet les retours après publication
-- **Accélérer quand tous ont répondu** - Si activé, le jeu passe à la suite dès que tous les joueurs ont répondu
+- **Autoriser les évaluations** - Autorise les joueurs à évaluer chaque question après une manche
+- **Autoriser les commentaires** - Permet les retours après publication
+- **Terminer tôt quand tout le monde a répondu** - Si activé, le jeu passe à la suite dès que tous les joueurs ont répondu
   > ⏱️ Recommandé lors de l'utilisation du **score basé sur le temps**
 
 ---
 
-## 📤 Partager ou intégrer
+## 🎛️ Paramètres avancés du jeu
 
-Génère des liens de partage ou un code d’intégration avec des paramètres avancés du jeu.
+Génère des liens de jeu ou un code d'intégration avec votre propre mode de jeu et vos propres options. Enregistrez le quiz, cliquez sur la flèche à côté de **Jouer** et choisissez **Paramètres avancés du jeu** en bas du menu.
 
 ---
 
 ## 📜 Script du quizmaster
+
+Activez d'abord **Présenté par un quizmaster** dans le panneau des réglages. Sans ce réglage, les textes du quizmaster sont masqués.
 
 Ajoutez des instructions personnalisées pour le quizmaster :
 

@@ -15,7 +15,7 @@ With QuizWitz Live, it’s easy to host a fully interactive livestream quiz on p
 
 The quizmaster is the heart of your event. They control the pacing, present the questions, and keep your audience engaged.
 
-Use the **Quizmaster App** to run the game. Launch QuizWitz Live from the quiz editor by clicking **Start QuizWitz Live**.
+Use the **Quizmaster App** to run the game. Launch QuizWitz Live from the quiz editor by clicking **Play live**.
 
 > 💡 The Quizmaster App is a **web app** - there’s no installation. Just go to [**quizwitz.tv**](https://quizwitz.tv) on your quizmaster device and enter the **quizmaster code**.
 

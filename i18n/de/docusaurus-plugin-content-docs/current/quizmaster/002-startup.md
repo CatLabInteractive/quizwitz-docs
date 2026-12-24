@@ -13,7 +13,7 @@ Willkommen bei QuizWitz Live - die professionelle Art, Quizze für Teams, Livest
 
 Du kannst ein QuizWitz Live-Spiel aus dem Quiz-Editor oder direkt aus deiner Quizsammlung starten.
 
-- Klicke im Quiz-Editor auf **‘Start QuizWitz Live’**  
+- Klicke im Quiz-Editor auf **Live spielen**. Steht auf der Schaltfläche **Spielen**, klicke auf den Pfeil daneben und wähle **Live spielen**  
   ![QuizWitz PRO starten](/images/start-quizwitz-pro.png)
 
 - Aus deiner Sammlung klicke auf das **Live-Symbol**, um zu starten  

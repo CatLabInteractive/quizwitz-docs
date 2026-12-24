@@ -13,7 +13,7 @@ Každé kolo má konkrétní **typ**. Výchozí typ je **Trivia**, ale doporuču
 
 ## 🔧 Konfigurace kola
 
-Možnosti kola nastavíš kliknutím na ikonu ozubeného kola v panelu kola:
+Možnosti kola nastavíš kliknutím na **+ Nastavení** v panelu kola:
 
 | ![Otevřít možnosti kola](/images/open-round-options.png) | ![Možnosti kola](/images/round-options.png) |
 | :------------------------------------------------------: | :-----------------------------------------: |

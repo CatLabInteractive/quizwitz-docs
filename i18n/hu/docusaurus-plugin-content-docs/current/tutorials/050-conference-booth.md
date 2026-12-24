@@ -50,8 +50,8 @@ Minden alkalommal, amikor a kvíz elindul, a QuizWitz minden körből 5 véletle
 
 A konferenciakvíz elindításának leggyorsabb módja:
 
-1. Kattints a **Kvíz lejátszása** gombra.
-2. Válaszd a **Konferencia mód indítása** lehetőséget.
+1. A kvízszerkesztőben kattints a **Játék** gomb melletti nyílra.
+2. Válaszd a **Prezentáció** (Konferencia mód) lehetőséget.
 
 Ebben a módban a játékosok a telefonjukkal csatlakoznak a játékképernyőn megjelenő játéklinkre.  
 Amikor mindenki készen áll, a stand házigazdája megnyomja az Entert - és a játék automatikusan lefut.  
@@ -59,10 +59,10 @@ A játék vége után az Enter megnyomásával rögtön visszajutsz a csatlakoz�
 
 ---
 
-## ⚙️ Speciális játékbeállítások
+## ⚙️ Haladó játékbeállítások
 
 Több irányítást szeretnél?  
-Válaszd a **Speciális játékbeállítások** lehetőséget, majd a módválasztóban a **Konferenciamódot**.  
+Válaszd a **Haladó játékbeállítások** lehetőséget, majd a módválasztóban a **Konferenciamódot**.  
 Egy egyedi linket kapsz az összes kiválasztott beállításoddal.
 
 - **Játékosok e-mail-címének kérése:**  

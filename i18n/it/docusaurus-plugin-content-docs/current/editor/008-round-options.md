@@ -13,7 +13,7 @@ Ogni round ha un **tipo** specifico. L’impostazione predefinita è **Trivia**,
 
 ## 🔧 Configurare un round
 
-Per configurare le opzioni di un round, clicca sull’icona a forma di ingranaggio nel pannello del round:
+Per configurare le opzioni di un round, clicca su **+ Impostazione** nel pannello del round:
 
 | ![Apri opzioni del round](/images/open-round-options.png) | ![Opzioni del round](/images/round-options.png) |
 | :-------------------------------------------------------: | :---------------------------------------------: |

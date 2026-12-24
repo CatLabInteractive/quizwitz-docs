@@ -50,8 +50,8 @@ Quiz her çalıştığında QuizWitz her turdan rastgele 5 soru seçer. Sistem, 
 
 Konferans quizini başlatmanın en hızlı yolu:
 
-1. **Quizi oyna** düğmesine tıkla.
-2. **Konferans modunu başlat**'ı seç.
+1. Quiz editöründe **Oyna** düğmesinin yanındaki oka tıkla.
+2. **Sunum** (Konferans modu) seçeneğini seç.
 
 Bu modda oyuncular, oyun ekranındaki oyun bağlantısına bağlanmak için telefonlarını kullanır.  
 Herkes hazır olduğunda stand sorumlusu Enter'a basar - ve oyun otomatik olarak ilerler.  
@@ -59,10 +59,10 @@ Oyun bittikten sonra Enter'a basmak seni bir sonraki grup için doğrudan bağla
 
 ---
 
-## ⚙️ Gelişmiş oyun seçenekleri
+## ⚙️ Gelişmiş oyun ayarları
 
 Daha fazla kontrol mü istiyorsun?  
-**Gelişmiş oyun seçenekleri**'ni seç ve mod seçicide **Konferans modu**'nu seç.  
+**Gelişmiş oyun ayarları**'ni seç ve mod seçicide **Konferans modu**'nu seç.  
 Seçtiğin tüm seçenekleri içeren benzersiz bir bağlantı alırsın.
 
 - **Oyuncuların e-postasını iste:**  

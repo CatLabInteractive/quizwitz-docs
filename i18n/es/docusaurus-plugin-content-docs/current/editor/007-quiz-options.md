@@ -5,7 +5,7 @@ title: Opciones del quiz
 
 # ⚙️ Opciones del quiz
 
-Al crear un quiz, puedes abrir el panel de **Configuración del quiz** para configurar el comportamiento global y las opciones de presentación. Estas configuraciones se aplican a **todo el quiz**.
+Al crear un quiz, haz clic en **Ajustes** (el engranaje) en la cabecera del editor para abrir el panel de ajustes. Allí configuras el comportamiento global y las opciones de presentación de **todo el quiz**. Para cerrar el panel, haz clic en el botón de cerrar, haz clic fuera del panel o pulsa Escape.
 
 | ![Abrir opciones del quiz](/images/open-quiz-options.png) | ![Opciones del quiz](/images/quiz-options.png) |
 | :-------------------------------------------------------: | :--------------------------------------------: |
@@ -50,31 +50,35 @@ Mejora tu quiz con contenido visual, audio o vídeo en espacios específicos:
 
 - **Durante el final del juego** - (Solo audio) Se reproduce sobre la pantalla de revelación del ganador
 
+Los logotipos, la pantalla de espera, el fondo y la pantalla de conexión están en **Marca y pantallas**, en el panel de ajustes. Los adjuntos de antes y después del quiz se añaden en el propio quiz, al principio y al final.
+
 📘 Para detalles técnicos y recomendaciones, consulta la [guía de archivos adjuntos](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Opciones extra
+## 🔧 Opciones de juego
 
 Configuraciones opcionales para personalizar la jugabilidad y visibilidad:
 
-- **Habilitar multijugador** - Predeterminado ACTIVADO. Permite jugar en grupo con amigos
-- **Orden aleatorio de las rondas** - Baraja el orden de las rondas
+- **Multijugador** - Predeterminado ACTIVADO. Permite jugar en grupo con amigos
+- **Aleatorizar rondas** - Baraja el orden de las rondas
   > ⚠️ No recomendado al preparar para [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Permitir a los usuarios calificar las preguntas** - Permite a los jugadores calificar cada pregunta después de una ronda
-- **Habilitar comentarios** - Permitir feedback después de publicar
-- **Acelerar cuando todos respondan** - Si se activa, el juego avanza cuando todos los jugadores han respondido
+- **Permitir valoraciones** - Permite a los jugadores calificar cada pregunta después de una ronda
+- **Permitir comentarios** - Permitir feedback después de publicar
+- **Terminar temprano cuando todos respondieron** - Si se activa, el juego avanza cuando todos los jugadores han respondido
   > ⏱️ Recomendado al usar **Puntuación basada en tiempo**
 
 ---
 
-## 📤 Compartir o incrustar
+## 🎛️ Ajustes avanzados del juego
 
-Genera enlaces para compartir o código para incrustar con configuraciones avanzadas del juego.
+Genera enlaces de juego o código para insertar con tu propio modo de juego y tus propias opciones. Guarda el quiz, haz clic en la flecha junto a **Jugar** y elige **Ajustes avanzados del juego** en la parte inferior del menú.
 
 ---
 
 ## 📜 Guion del quizmaster
+
+Primero activa **Presentado por un quizmaster** en el panel de ajustes. Sin ese ajuste, los textos del quizmaster están ocultos.
 
 Añade instrucciones personalizadas del quizmaster para:
 

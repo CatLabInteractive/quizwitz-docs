@@ -31,13 +31,13 @@ Ismételd meg ezeket a lépéseket a kvíz minden körénél.
 
 ## 🚀 Indítsd el a versenyt
 
-A versenyeket csak a **Speciális játékbeállítások** menüből lehet elindítani.
+Versenyeket csak a **Haladó játékbeállítások** ablakból lehet elindítani.
 
-1. Válaszd a **Kvíz lejátszása** lehetőséget, majd a **Speciális játékbeállítások** opciót.
+1. A kvízszerkesztőben kattints a **Játék** gomb melletti nyílra, és válaszd a **Haladó játékbeállítások** lehetőséget.
 
    ![Képernyőkép a 'Kvíz indítása' menüről](/images/tutorials/tournament/tournament-start.png)
 
-2. A felugró ablakban válaszd a **Verseny** játékmódot, majd kattints a **Játéklink generálása** gombra.
+2. A felugró ablakban válaszd a **Verseny** játékmódot, majd kattints a **Játék link létrehozása ezekkel a beállításokkal** gombra.
 
    ![Képernyőkép a 'Speciális játékbeállítások' menüről](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

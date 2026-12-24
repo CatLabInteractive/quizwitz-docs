@@ -5,7 +5,7 @@ title: Opzioni del quiz
 
 # ⚙️ Opzioni del quiz
 
-Quando crei un quiz, puoi aprire il pannello **Impostazioni del quiz** per configurare il comportamento globale e le opzioni di presentazione. Queste impostazioni si applicano all'**intero quiz**.
+Quando crei un quiz, clicca su **Impostazioni** (l'ingranaggio) nell'intestazione dell'editor per aprire il pannello delle impostazioni. Lì configuri il comportamento globale e le opzioni di presentazione dell'**intero quiz**. Per chiudere il pannello, clicca sul pulsante di chiusura, clicca fuori dal pannello o premi Esc.
 
 | ![Apri le opzioni del quiz](/images/open-quiz-options.png) | ![Opzioni del quiz](/images/quiz-options.png) |
 | :--------------------------------------------------------: | :-------------------------------------------: |
@@ -50,31 +50,35 @@ Arricchisci il tuo quiz con immagini, audio o video in slot specifici:
 
 - **Outro durante la partita** - (Solo audio) Riprodotto sopra la schermata di rivelazione del vincitore
 
+I loghi, la schermata di attesa, lo sfondo e la schermata di connessione si trovano in **Branding & schermi** nel pannello delle impostazioni. Gli allegati prima e dopo il quiz si aggiungono nel quiz stesso, all'inizio e alla fine.
+
 📘 Per dettagli tecnici e consigli, consulta la [guida agli allegati](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Opzioni extra
+## 🔧 Opzioni di gioco
 
 Impostazioni opzionali per personalizzare gameplay e visibilità:
 
-- **Abilita multiplayer** - Attivo di default. Permette di giocare in gruppo con gli amici
-- **Ordine casuale dei round** - Mescola l'ordine dei round
+- **Multigiocatore** - Attivo di default. Permette di giocare in gruppo con gli amici
+- **Randomizza round** - Mescola l'ordine dei round
   > ⚠️ Non consigliato quando prepari [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Consenti agli utenti di valutare le domande** - Permette ai giocatori di valutare ogni domanda dopo un round
-- **Abilita commenti** - Consenti feedback dopo la pubblicazione
-- **Accelera quando tutti hanno risposto** - Se abilitato, la partita va avanti automaticamente quando tutti i giocatori hanno risposto
+- **Consenti valutazioni** - Permette ai giocatori di valutare ogni domanda dopo un round
+- **Consenti commenti** - Consenti feedback dopo la pubblicazione
+- **Termina presto quando tutti hanno risposto** - Se abilitato, la partita va avanti automaticamente quando tutti i giocatori hanno risposto
   > ⏱️ Consigliato quando usi il **punteggio basato sul tempo**
 
 ---
 
-## 📤 Condividi o incorpora
+## 🎛️ Impostazioni di gioco avanzate
 
-Genera link di condivisione o codice di incorporamento con impostazioni di gioco avanzate.
+Genera link di gioco o codice da incorporare con la tua modalità di gioco e le tue opzioni. Salva il quiz, clicca sulla freccia accanto a **Gioca** e scegli **Impostazioni di gioco avanzate** in fondo al menu.
 
 ---
 
 ## 📜 Testo per il quizmaster
+
+Prima attiva **Presentato da un quizmaster** nel pannello delle impostazioni. Senza questa impostazione i testi per il quizmaster sono nascosti.
 
 Aggiungi istruzioni quizmaster personalizzate per:
 

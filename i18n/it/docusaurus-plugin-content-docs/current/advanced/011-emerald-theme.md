@@ -15,7 +15,7 @@ Puoi usare il nostro [tester del tema](https://client.quizwitz.com/test.html?the
 
 ## Seleziona il tema Emerald
 
-Nelle tue **impostazioni del quiz**, seleziona **Tema** e abilita **Emerald**.
+Nell'editor del quiz, clicca su **Impostazioni** e seleziona **Emerald** in **Tema**.
 
 Puoi provare un quiz usando il tema Emerald [qui](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Puoi provare un quiz usando il tema Emerald [qui](https://play.quizwitz.com/1148
 
 ### Allegati del quiz
 
-Il modo di gran lunga più semplice per cambiare l'aspetto e l'atmosfera del gioco è allegare immagini al tuo quiz. Apri le **impostazioni del quiz** e scorri verso il basso fino alla sezione **Allegati**. Qui puoi caricare immagini che verranno usate come sfondo, logo del cliente, schermate di connessione e di attesa (per conferenze e quiz live), e altro ancora.
+Il modo di gran lunga più semplice per cambiare l'aspetto e l'atmosfera del gioco è allegare immagini al tuo quiz. Apri le **Impostazioni** e scorri verso il basso fino alla sezione **Branding & schermi**. Qui puoi caricare immagini che verranno usate come sfondo, logo del cliente, schermate di connessione e di attesa (per conferenze e quiz live), e altro ancora.
 
 ![Uno screenshot degli allegati del quiz](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Il pulsante richiede un quiz salvato e Premium, e funziona su un computer: il te
 
 ### Salvare i modificatori nel tuo quiz
 
-Non devi aggiungere i parametri a mano a ogni link. Apri **Condividi o incorpora** nell'editor del quiz, espandi **Opzioni di gioco avanzate**, incolla i parametri (senza il punto interrogativo iniziale, per esempio `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) nel campo **stringa di query grezza** e fai clic su **Salva impostazioni nel quiz**. Da quel momento ogni link di gioco e di condivisione del quiz li include.
+Non devi aggiungere i parametri a mano a ogni link. Apri **Impostazioni di gioco avanzate** (nel menu accanto a **Gioca**) nell'editor del quiz, espandi **Opzioni di gioco avanzate**, incolla i parametri (senza il punto interrogativo iniziale, per esempio `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) nel campo **stringa di query grezza** e fai clic su **Salva impostazioni nel quiz**. Da quel momento ogni link di gioco e di condivisione del quiz li include.
 
 Anche l'assistente IA di QuizWitz può farlo per te: chiedigli di cambiare il colore di sfondo del tuo quiz e passerà il quiz al tema Emerald salvando i modificatori.
 

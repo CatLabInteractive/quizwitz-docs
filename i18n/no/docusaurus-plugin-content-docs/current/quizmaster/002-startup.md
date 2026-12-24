@@ -13,7 +13,7 @@ Velkommen til QuizWitz Live - den profesjonelle måten å arrangere quizer for l
 
 Du kan starte et QuizWitz Live-spill fra quizeditoren eller direkte fra quizsamlingen din.
 
-- Klikk på **«Start QuizWitz Live»** i quizeditoren  
+- Klikk på **Spill live** i quizeditoren. Hvis det står **Spill** på knappen, klikker du på pilen ved siden av og velger **Spill live**  
   ![Start QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Fra samlingen din klikker du på **Live-ikonet** for å starte  

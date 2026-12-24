@@ -29,7 +29,7 @@ Később hozzáadhatsz **fordításokat**, ha szükséges - nem kell mindent el�
 
 ## ➕ Fordulók és kérdések hozzáadása
 
-Kattints az **Új forduló hozzáadása** gombra a kvíz építésének elkezdéséhez. Minden fordulónak lehetnek saját beállításai és felépítése.
+Kattints a **Forduló hozzáadása** gombra a kvíz építésének elkezdéséhez. Minden fordulónak lehetnek saját beállításai és felépítése.
 
 A bal oldali oldalsávon ezeket tudod megtenni:
 
@@ -66,7 +66,11 @@ Ne feledd:
 - Bármikor **tesztelheted és játszhatsz vele**
 - **Tedd közzé** a kvízedet, amikor készen áll a megosztásra
 
-> 📢 Egy kvíz közzétételéhez **legalább 14 kérdést** kell tartalmaznia. Miután közzétetted, elérhetővé válik a közösség számára - de később visszavonhatod a közzétételt, ha szükséges.
+A fejlécben **Mentve** vagy **Nem mentett változtatások** látható. A mentéshez kattints erre az állapotra, vagy nyomd meg a Ctrl+S billentyűket. A kvízt csak akkor játszhatod, ha minden el van mentve.
+
+A fejléc végén lévő hárompontos menüben van minden más: a **Felépítés** és **Írás** nézet, a csapattevékenység, valamint a kvíz duplikálása és törlése.
+
+> 📢 Egy kvíz közzétételéhez **legalább 14 kérdést** kell tartalmaznia. Miután közzétetted, elérhetővé válik a közösség számára - de később visszavonhatod a közzétételt, ha szükséges. Közzététel után a **Közzététel** gombon **Közzétéve** látható, vagy az, hogy a kvíz ellenőrzés alatt áll. Kattints rá, és megtalálod a **Közzététel visszavonása** lehetőséget.
 
 > 📝 **A közzététel teljesen opcionális.** Bármelyik kvízt vagy Round-About elemet játszhatod privátban, közzététel nélkül. Ez nagyszerű személyes használatra, teszteléshez vagy privát eseményekhez.
 
@@ -74,13 +78,13 @@ Ne feledd:
 
 ## ▶️ Tesztelés és játék
 
-Amikor készen állsz tesztelni vagy elindítani a kvízedet, nyomd meg a **Kvíz indítása** gombot. A következő lehetőségeket fogod látni:
+Amikor készen állsz tesztelni vagy elindítani a kvízedet, mentsd el, és kattints a szerkesztő fejlécében a **Játék** gombra. Ha a kvíznek van quizmastere, a gombon **Élő játék** áll, és QuizWitz Live játékot indít. Kattints a gomb melletti nyílra az összes lehetőség megtekintéséhez:
 
 ![Kvíz játéklinkek](/images/quiz-playlinks.png)
 
-- **[Party játék indítása](../players/001-playing-quizwitz.md)** - kötetlen kvízélmény barátokkal, egy képernyőn vagy képernyőmegosztással. A játék automatikusan fut; a házigazda szüneteltetheti, de a tempóra egyébként nincs ráhatása.
-- **[QuizWitz Live indítása (PRO)](../quizmaster/001-introduction.md)** - profi élő kvízesemény a Quizmaster appal. Ez az **egyetlen mód, ahol a játék tempóját a quizmaster irányítja**.
-- **[Konferencia mód indítása (PRO)](../tutorials/050-conference-booth.md)** - konferencia jellegű kvíz nagyobb közönségnek, kiosztott ülésrenddel, csapatkódokkal és produkciós eszközökkel. A Party játékokhoz hasonlóan a konferencia játékok is automatikusan futnak.
+- **[Játék](../players/001-playing-quizwitz.md)** (Party játék) - kötetlen kvízélmény barátokkal, egy képernyőn vagy képernyőmegosztással. A játék automatikusan fut; a házigazda szüneteltetheti, de a tempóra egyébként nincs ráhatása.
+- **[Élő játék (PRO)](../quizmaster/001-introduction.md)** - profi élő kvízesemény a Quizmaster appal. Ez az **egyetlen mód, ahol a játék tempóját a quizmaster irányítja**.
+- **[Prezentáció (PRO)](../tutorials/050-conference-booth.md)** (Konferencia mód) - konferencia jellegű kvíz nagyobb közönségnek, kiosztott ülésrenddel, csapatkódokkal és produkciós eszközökkel. A Party játékokhoz hasonlóan a konferencia játékok is automatikusan futnak.
 
 ---
 
@@ -89,7 +93,7 @@ Amikor készen állsz tesztelni vagy elindítani a kvízedet, nyomd meg a **Kví
 Szeretnél egy teljes kvízmenetet szimulálni? Használd a haladó tesztelési eszközöket:
 
 - **Szimuláció** - Futtass egy teszt játékot botokkal (prezentáció nélkül)
-- **Élő szimuláció** - Szimulálj egy teljes [QuizWitz Live](../quizmaster/001-introduction.md) játékot botokkal, beleértve a quizmaster, a zsűri és a játékos nézeteket
+- **Live szimulálása** - Szimulálj egy teljes [QuizWitz Live](../quizmaster/001-introduction.md) játékot botokkal, beleértve a quizmaster, a zsűri és a játékos nézeteket
 
 ---
 

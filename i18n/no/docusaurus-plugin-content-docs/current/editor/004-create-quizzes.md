@@ -29,7 +29,7 @@ Du kan legge til **oversettelser** senere om nødvendig - du trenger ikke bestem
 
 ## ➕ Legg til runder og spørsmål
 
-Klikk på **Legg til ny runde** for å begynne å bygge quizen din. Hver runde kan ha sine egne innstillinger og sin egen struktur.
+Klikk på **Legg til runde** for å begynne å bygge quizen din. Hver runde kan ha sine egne innstillinger og sin egen struktur.
 
 I sidepanelet til venstre kan du:
 
@@ -66,7 +66,11 @@ Husk å:
 - **Teste og spille** når som helst
 - **Publisere** quizen din når den er klar til å deles
 
-> 📢 For å kunne publisere en quiz må den inneholde **minst 14 spørsmål**. Når den er publisert, blir den tilgjengelig for fellesskapet - men du kan avpublisere den senere om nødvendig.
+Øverst i editoren står det **Lagret** eller **Ulagrede endringer**. Klikk på denne statusen eller trykk på Ctrl+S for å lagre. Du kan bare spille quizen når alt er lagret.
+
+Menyen med tre prikker ytterst i linjen inneholder resten: visningene **Bygg** og **Skriv**, teamaktiviteten og alternativene for å duplisere eller slette quizen.
+
+> 📢 For å kunne publisere en quiz må den inneholde **minst 14 spørsmål**. Når den er publisert, blir den tilgjengelig for fellesskapet - men du kan avpublisere den senere om nødvendig. Etter publisering viser knappen **Publiser** teksten **Publisert**, eller at quizen er til gjennomgang. Klikk på den for å finne **Avpubliser**.
 
 > 📝 **Publisering er helt valgfritt.** Du kan spille alle quizer og Round-Abouts privat uten å publisere dem. Dette er fint til personlig bruk, testing eller private arrangementer.
 
@@ -74,13 +78,13 @@ Husk å:
 
 ## ▶️ Teste og spille
 
-Når du er klar til å teste eller kjøre quizen din, trykker du på knappen **Start quizen**. Du ser da følgende alternativer:
+Når du er klar til å teste eller kjøre quizen din, lagrer du den og klikker på **Spill** øverst i editoren. Hvis quizen har en quizmaster, står det **Spill live** på knappen, og den starter et QuizWitz Live-spill. Klikk på pilen ved siden av knappen for å se alle alternativene:
 
 ![Spillenker for quizen](/images/quiz-playlinks.png)
 
-- **[Spill partyspill](../players/001-playing-quizwitz.md)** - En uformell quizopplevelse du kan kose deg med sammen med venner på samme skjerm eller via skjermdeling. Spillet går automatisk; verten kan sette det på pause, men har ellers ingen kontroll over tempoet.
-- **[Start QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Start et profesjonelt direktesendt quizarrangement med Quizmaster-appen. Dette er den **eneste modusen der quizmasteren styrer tempoet** i spillet.
-- **[Start konferansemodus (PRO)](../tutorials/050-conference-booth.md)** - Arranger en quiz i konferansestil for større publikum med faste plasser, lagkoder og produksjonsverktøy. Konferansespill går automatisk, akkurat som partyspill.
+- **[Spill](../players/001-playing-quizwitz.md)** (Partyspill) - En uformell quizopplevelse du kan kose deg med sammen med venner på samme skjerm eller via skjermdeling. Spillet går automatisk; verten kan sette det på pause, men har ellers ingen kontroll over tempoet.
+- **[Spill live (PRO)](../quizmaster/001-introduction.md)** - Start et profesjonelt direktesendt quizarrangement med Quizmaster-appen. Dette er den **eneste modusen der quizmasteren styrer tempoet** i spillet.
+- **[Presentasjon (PRO)](../tutorials/050-conference-booth.md)** (Konferansemodus) - Arranger en quiz i konferansestil for større publikum med faste plasser, lagkoder og produksjonsverktøy. Konferansespill går automatisk, akkurat som partyspill.
 
 ---
 

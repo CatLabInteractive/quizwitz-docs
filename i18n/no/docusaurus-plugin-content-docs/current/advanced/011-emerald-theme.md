@@ -15,7 +15,7 @@ Du kan bruke [tematesteren](https://client.quizwitz.com/test.html?theme=emerald)
 
 ## Velg Emerald-temaet
 
-I **Quizinnstillinger** velger du **Tema** og aktiverer **Emerald**.
+Klikk på **Innstillinger** i quizeditoren og velg **Emerald** under **Tema**.
 
 Du kan teste en quiz med Emerald-temaet [her](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Du kan teste en quiz med Emerald-temaet [her](https://play.quizwitz.com/11486:gF
 
 ### Quizvedlegg
 
-Den desidert enkleste måten å endre utseendet og følelsen i spillet på, er å legge ved bilder i quizen din. Åpne **Quizinnstillinger** og bla ned til seksjonen **Vedlegg**. Her kan du laste opp bilder som brukes som bakgrunn, kundelogo, tilkoblings- og venteskjermer (for konferanse- og Live-quizer) og mer.
+Den desidert enkleste måten å endre utseendet og følelsen i spillet på, er å legge ved bilder i quizen din. Åpne **Innstillinger** og bla ned til seksjonen **Merkevare og skjermer**. Her kan du laste opp bilder som brukes som bakgrunn, kundelogo, tilkoblings- og venteskjermer (for konferanse- og Live-quizer) og mer.
 
 ![Et skjermbilde av quizvedleggene](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Knappen krever en lagret quiz og Premium, og fungerer på en datamaskin: temates
 
 ### Lagre modifikatorene i quizen
 
-Du trenger ikke å legge parameterne til hver lenke for hånd. Åpne **Del eller bygg inn** i quizeditoren, utvid **Avanserte spillalternativer**, lim inn parameterne (uten spørsmålstegnet først, for eksempel `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) i feltet **rå spørrestreng** og klikk på **Lagre innstillingene i quizen**. Fra da av har alle spillelenker og delingslenker til quizen dem med.
+Du trenger ikke å legge parameterne til hver lenke for hånd. Åpne **Avanserte spillinnstillinger** (i menyen ved siden av **Spill**) i quizeditoren, utvid **Avanserte spillalternativer**, lim inn parameterne (uten spørsmålstegnet først, for eksempel `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) i feltet **rå spørrestreng** og klikk på **Lagre innstillingene i quizen**. Fra da av har alle spillelenker og delingslenker til quizen dem med.
 
 AI-assistenten i QuizWitz kan også gjøre dette for deg: be den endre bakgrunnsfargen på quizen din, så bytter den quizen til Emerald-temaet og lagrer modifikatorene.
 

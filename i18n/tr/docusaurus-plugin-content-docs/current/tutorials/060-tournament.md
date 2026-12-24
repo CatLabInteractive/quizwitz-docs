@@ -31,13 +31,13 @@ Bu adımları quizdeki her tur için tekrarla.
 
 ## 🚀 Turnuvayı başlat
 
-Turnuvalar yalnızca **Gelişmiş oyun seçenekleri** menüsünden başlatılabilir.
+Turnuvalar yalnızca **Gelişmiş oyun ayarları** üzerinden başlatılabilir.
 
-1. **Quizi oyna**'yı seç ve **Gelişmiş oyun seçenekleri**'ni seç.
+1. Quiz editöründe **Oyna** düğmesinin yanındaki oka tıkla ve **Gelişmiş oyun ayarları** seçeneğini seç.
 
    ![‘Quizi başlat’ menüsünün ekran görüntüsü](/images/tutorials/tournament/tournament-start.png)
 
-2. Açılır pencerede **Turnuva** oyun modunu seç ve **Oynatma bağlantısı oluştur** düğmesine tıkla.
+2. Açılır pencerede **Turnuva** oyun modunu seç ve **Bu ayarlarla oynatma bağlantısı oluştur** düğmesine tıkla.
 
    ![‘Gelişmiş oyun seçenekleri’ menüsünün ekran görüntüsü](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

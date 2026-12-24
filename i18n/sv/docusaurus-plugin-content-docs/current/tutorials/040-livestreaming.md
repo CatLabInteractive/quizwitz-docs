@@ -15,7 +15,7 @@ Med QuizWitz Live är det enkelt att arrangera ett helt interaktivt livestreamqu
 
 Quizmastern är hjärtat i ditt evenemang. Quizmastern styr tempot, presenterar frågorna och håller publiken engagerad.
 
-Använd **Quizmaster-appen** för att köra spelet. Starta QuizWitz Live från quizredigeraren genom att klicka på **Starta QuizWitz Live**.
+Använd **Quizmaster-appen** för att köra spelet. Starta QuizWitz Live från quizredigeraren genom att klicka på **Spela live**.
 
 > 💡 Quizmaster-appen är en **webbapp** - det krävs ingen installation. Gå bara till [**quizwitz.tv**](https://quizwitz.tv) på quizmasterns enhet och ange **quizmasterkoden**.
 

@@ -5,7 +5,7 @@ title: Visan asetukset
 
 # ⚙️ Visan asetukset
 
-Kun luot visaa, voit avata **Visan asetukset** -paneelin ja määrittää koko visaa koskevan toiminnan ja esitystavan. Nämä asetukset koskevat **koko visaa**.
+Kun luot visaa, avaa asetuspaneeli napsauttamalla editorin yläpalkissa **Asetukset** (hammasratas). Siellä määrität toiminnan ja esitystavan **koko visalle**. Sulje paneeli napsauttamalla sulkemispainiketta tai paneelin ulkopuolelta, tai paina Escape.
 
 | ![Visan asetusten avaaminen](/images/open-quiz-options.png) | ![Visan asetukset](/images/quiz-options.png) |
 | :---------------------------------------------------------: | :------------------------------------------: |
@@ -50,31 +50,35 @@ Rikasta visaasi kuvilla, äänellä tai videolla tietyissä paikoissa:
 
 - **Pelin outron aikana** - (Vain ääni) Toistetaan voittajan paljastusnäytön aikana
 
+Logot, odotusnäyttö, tausta ja liittymisnäyttö ovat asetuspaneelin kohdassa **Brändäys ja näytöt**. Ennen visaa ja visan jälkeen näytettävät liitteet lisäät itse visaan, sen alkuun ja loppuun.
+
 📘 Teknisiä tietoja ja suosituksia löydät [liiteoppaasta](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Lisäasetukset
+## 🔧 Pelattavuuden valinnat
 
 Valinnaisia asetuksia pelin ja näkyvyyden mukauttamiseen:
 
-- **Ota moninpeli käyttöön** - Oletuksena PÄÄLLÄ. Mahdollistaa seurapelaamisen ystävien kanssa
-- **Satunnainen kierrosjärjestys** - Sekoita kierrosten järjestys
+- **Moninpeli** - Oletuksena PÄÄLLÄ. Mahdollistaa seurapelaamisen ystävien kanssa
+- **Sekoita kierrokset** - Sekoita kierrosten järjestys
   > ⚠️ Ei suositella, kun valmistaudut [QuizWitz Live](../quizmaster/001-introduction.md) -peliin
-- **Salli käyttäjien arvioida kysymyksiä** - Pelaajat voivat arvioida jokaisen kysymyksen kierroksen jälkeen
-- **Ota kommentit käyttöön** - Salli palaute julkaisun jälkeen
-- **Nopeuta, kun kaikki ovat vastanneet** - Jos tämä on käytössä, peli siirtyy eteenpäin, kun kaikki pelaajat ovat vastanneet
+- **Salli arviot** - Pelaajat voivat arvioida jokaisen kysymyksen kierroksen jälkeen
+- **Salli kommentit** - Salli palaute julkaisun jälkeen
+- **Lopeta aikaisemmin, kun kaikki ovat vastanneet** - Jos tämä on käytössä, peli siirtyy eteenpäin, kun kaikki pelaajat ovat vastanneet
   > ⏱️ Suositellaan, kun käytössä on **Aikaan perustuva pisteytys**
 
 ---
 
-## 📤 Jaa tai upota
+## 🎛️ Pelin lisäasetukset
 
-Luo jakolinkkejä tai upotuskoodin pelin lisäasetuksilla.
+Luo pelilinkkejä tai upotuskoodin valitsemallasi pelitilalla ja peliasetuksilla. Tallenna visa, napsauta nuolta painikkeen **Pelaa** vieressä ja valitse valikon alareunasta **Pelin lisäasetukset**.
 
 ---
 
 ## 📜 Visamestarin tekstit
+
+Ota ensin asetuspaneelissa käyttöön **Visamestarin juontama**. Ilman tätä asetusta visamestarin tekstit ovat piilossa.
 
 Lisää omia ohjeita visamestarille:
 

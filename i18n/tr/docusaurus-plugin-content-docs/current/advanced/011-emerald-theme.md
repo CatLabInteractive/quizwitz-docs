@@ -15,7 +15,7 @@ Ayarlarının nasıl görüneceğini görmek için [tema test aracımızı](http
 
 ## Emerald temasını seç
 
-**Quiz ayarları** bölümünde **Tema**'yı seç ve **Emerald**'ı etkinleştir.
+Quiz editöründe **Ayarlar** düğmesine tıkla ve **Tema** bölümünde **Emerald** temasını seç.
 
 Emerald temasını kullanan bir quizi [burada](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default) test edebilirsin.
 
@@ -25,7 +25,7 @@ Emerald temasını kullanan bir quizi [burada](https://play.quizwitz.com/11486:g
 
 ### Quiz ekleri
 
-Oyunun görünümünü ve havasını değiştirmenin açık ara en kolay yolu, quizine görseller eklemektir. **Quiz ayarları**nı aç ve **Ekler** bölümüne kadar aşağı kaydır. Burada arka plan, müşteri logosu, bağlantı ve bekleme ekranları (konferans ve canlı quizler için) ve daha fazlası için kullanılacak görseller yükleyebilirsin.
+Oyunun görünümünü ve havasını değiştirmenin açık ara en kolay yolu, quizine görseller eklemektir. **Ayarlar** panelini aç ve **Marka ve ekranlar** bölümüne kadar aşağı kaydır. Burada arka plan, müşteri logosu, bağlantı ve bekleme ekranları (konferans ve canlı quizler için) ve daha fazlası için kullanılacak görseller yükleyebilirsin.
 
 ![Quiz eklerinin ekran görüntüsü](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Düğme için kaydedilmiş bir quiz ve Premium gerekir ve bilgisayarda çalış�
 
 ### Değiştiricileri quizine kaydetme
 
-Parametreleri her bağlantıya elle eklemen gerekmez. Quiz editöründe **Paylaş veya yerleştir** penceresini aç, **Gelişmiş oyun seçenekleri** bölümünü genişlet, parametreleri (baştaki soru işareti olmadan, örneğin `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) **ham sorgu dizesi** alanına yapıştır ve **Ayarları quize kaydet** düğmesine tıkla. Bundan sonra quizin her oynatma bağlantısı ve paylaşım bağlantısı bu parametreleri taşır.
+Parametreleri her bağlantıya elle eklemen gerekmez. Quiz editöründe **Gelişmiş oyun ayarları** (**Oyna** düğmesinin yanındaki menüde) penceresini aç, **Gelişmiş oyun seçenekleri** bölümünü genişlet, parametreleri (baştaki soru işareti olmadan, örneğin `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) **ham sorgu dizesi** alanına yapıştır ve **Ayarları quize kaydet** düğmesine tıkla. Bundan sonra quizin her oynatma bağlantısı ve paylaşım bağlantısı bu parametreleri taşır.
 
 QuizWitz yapay zekâ asistanı da bunu senin için yapabilir: ondan quizinin arka plan rengini değiştirmesini iste; quizi Emerald temasına geçirir ve değiştiricileri kaydeder.
 

@@ -10,7 +10,7 @@ title: Giriş
 Başarılı bir QuizWitz Live etkinliğinin ilk malzemesi ilgi çekici bir quizmasterdır - oyunu kontrol eden ve enerjiyi yüksek tutan biri. Quizmaster quizin akışını yönetir, soruları yüksek sesle okur ve seyirciyi eğlendirmek için o ekstra kıvılcımı katar.
 
 Etkinliğinin tam kontrolünü ele almak için özellikle QuizWitz Live için tasarlanmış **Quizmaster Uygulaması**'nı kullan.  
-QuizWitz Live'ı doğrudan quiz editöründen **‘QuizWitz Live'ı başlat’** düğmesine tıklayarak başlatabilirsin.
+QuizWitz Live'ı doğrudan quiz editöründen **Canlı oyna** düğmesine tıklayarak başlatabilirsin.
 
 > 💡 **Not:** Quizmaster Uygulaması bir **web uygulamasıdır** - yüklenecek hiçbir şey yok. Akıllı cihazından erişmek için tarayıcında [**quizwitz.tv**](https://quizwitz.tv) adresine gitmen yeterli.
 

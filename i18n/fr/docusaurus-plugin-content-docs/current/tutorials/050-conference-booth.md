@@ -50,8 +50,8 @@ Utilisez beaucoup d'images et de clips vidéo - ils rendent le jeu bien plus div
 
 Le moyen le plus rapide de lancer votre quiz de conférence :
 
-1. Cliquez sur **Jouer au quiz**.
-2. Sélectionnez **Démarrer le mode conférence**.
+1. Dans l'éditeur de quiz, cliquez sur la flèche à côté de **Jouer**.
+2. Sélectionnez **Présentation** (Mode Conférence).
 
 Dans ce mode, les joueurs utilisent leur téléphone pour se connecter au lien de jeu sur l'écran de jeu.  
 Quand tout le monde est prêt, l'hôte du stand appuie sur Entrée - et le jeu démarre automatiquement.  
@@ -59,10 +59,10 @@ Quand tout le monde est prêt, l'hôte du stand appuie sur Entrée - et le jeu d
 
 ---
 
-## ⚙️ Options avancées de jeu
+## ⚙️ Paramètres avancés du jeu
 
 Vous voulez plus de contrôle ?  
-Choisissez **Options avancées de jeu** et sélectionnez le **mode conférence** dans le sélecteur de mode.  
+Choisissez **Paramètres avancés du jeu** et sélectionnez le **mode conférence** dans le sélecteur de mode.  
 Vous recevrez un lien unique avec toutes vos options choisies.
 
 - **Demander l'email des joueurs :**  

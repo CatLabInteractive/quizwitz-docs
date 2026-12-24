@@ -13,7 +13,7 @@ Her turun belirli bir **türü** vardır. Varsayılan **Genel Kültür**'dür, a
 
 ## 🔧 Bir turu yapılandırma
 
-Bir turun seçeneklerini yapılandırmak için tur panelindeki dişli simgesine tıkla:
+Bir turun seçeneklerini yapılandırmak için tur panelinde **+ Ayar** düğmesine tıkla:
 
 | ![Tur seçeneklerini açma](/images/open-round-options.png) | ![Tur seçenekleri](/images/round-options.png) |
 | :-------------------------------------------------------: | :-------------------------------------------: |

@@ -15,7 +15,7 @@ Je kunt onze [thematester](https://client.quizwitz.com/test.html?theme=emerald) 
 
 ## Selecteer het Emerald-thema
 
-Kies in je **Quizinstellingen** bij **Thema** voor **Emerald**.
+Klik in de quiz-editor op **Instellingen** en kies bij **Thema** voor **Emerald**.
 
 Je kunt een quiz testen met het Emerald-thema [hier](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Je kunt een quiz testen met het Emerald-thema [hier](https://play.quizwitz.com/1
 
 ### Quizbijlagen
 
-De simpelste manier om het uiterlijk en het gevoel van de game te veranderen is door afbeeldingen toe te voegen aan je quiz. Open de **Quizinstellingen** en scroll naar het onderdeel **Bijlagen**. Hier kun je afbeeldingen uploaden die gebruikt worden als achtergrond, klantlogo, aanmeld- en wachtschermen (voor conferentie- en live-quizzen), en meer.
+De simpelste manier om het uiterlijk en het gevoel van de game te veranderen is door afbeeldingen toe te voegen aan je quiz. Open de **Instellingen** en scroll naar het onderdeel **Branding & schermen**. Hier kun je afbeeldingen uploaden die gebruikt worden als achtergrond, klantlogo, aanmeld- en wachtschermen (voor conferentie- en live-quizzen), en meer.
 
 ![Een screenshot van de quizbijlagen](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ De knop vraagt een opgeslagen quiz en Premium, en werkt op een computer: de them
 
 ### De aanpassers opslaan in je quiz
 
-Je hoeft de parameters niet bij elke link met de hand toe te voegen. Open **Delen of insluiten** in de quiz-editor, klap **Geavanceerde spelopties** open, plak de parameters (zonder het vraagteken vooraan, bijvoorbeeld `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) in het veld **onbewerkte query string** en klik op **Instellingen opslaan voor quiz**. Vanaf dan bevat elke speellink en deellink van de quiz ze.
+Je hoeft de parameters niet bij elke link met de hand toe te voegen. Open **Geavanceerde spelinstellingen** (in het menu naast **Spelen**) in de quiz-editor, klap **Geavanceerde spelopties** open, plak de parameters (zonder het vraagteken vooraan, bijvoorbeeld `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) in het veld **onbewerkte query string** en klik op **Instellingen opslaan voor quiz**. Vanaf dan bevat elke speellink en deellink van de quiz ze.
 
 De QuizWitz AI-assistent kan dit ook voor je doen: vraag hem om de achtergrondkleur van je quiz te wijzigen, dan zet hij de quiz over naar het Emerald-thema en slaat hij de aanpassers op.
 

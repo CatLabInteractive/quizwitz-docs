@@ -13,7 +13,7 @@ Cada ronda tiene un **tipo** específico. El valor predeterminado es **Trivia**,
 
 ## 🔧 Configurar una ronda
 
-Para configurar las opciones de una ronda, haz clic en el icono de engranaje en el panel de la ronda:
+Para configurar las opciones de una ronda, haz clic en **+ Ajustes** en el panel de la ronda:
 
 | ![Abrir opciones de ronda](/images/open-round-options.png) | ![Opciones de ronda](/images/round-options.png) |
 | :--------------------------------------------------------: | :---------------------------------------------: |

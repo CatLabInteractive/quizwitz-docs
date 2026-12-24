@@ -10,7 +10,7 @@ title: Introduktion
 Den första ingrediensen för ett lyckat QuizWitz Live-evenemang är en engagerande quizmaster - någon som styr spelet och håller energin uppe. Quizmastern leder quizets flöde, läser upp frågorna och tillför den där extra gnistan som underhåller publiken.
 
 För att ta full kontroll över ditt evenemang använder du **Quizmaster-appen**, som är utformad särskilt för QuizWitz Live.  
-Du kan starta QuizWitz Live direkt från quizredigeraren genom att klicka på **’Starta QuizWitz Live’**.
+Du kan starta QuizWitz Live direkt från quizredigeraren genom att klicka på **Spela live**.
 
 > 💡 **Obs:** Quizmaster-appen är en **webbapp** - det finns inget att installera. Gå bara till [**quizwitz.tv**](https://quizwitz.tv) i webbläsaren för att öppna den på din smarta enhet.
 

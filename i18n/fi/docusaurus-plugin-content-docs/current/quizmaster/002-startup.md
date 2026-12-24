@@ -13,7 +13,7 @@ Tervetuloa QuizWitz Liveen - ammattimaiseen tapaan isännöidä visoja joukkueil
 
 Voit aloittaa QuizWitz Live -pelin visaeditorista tai suoraan visakokoelmastasi.
 
-- Napsauta visaeditorissa **”Käynnistä QuizWitz Live”**  
+- Napsauta visaeditorissa **Pelaa livenä**. Jos painikkeessa lukee **Pelaa**, napsauta sen vieressä olevaa nuolta ja valitse **Pelaa livenä**  
   ![Käynnistä QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Napsauta kokoelmassasi **Live-kuvaketta** käynnistääksesi  

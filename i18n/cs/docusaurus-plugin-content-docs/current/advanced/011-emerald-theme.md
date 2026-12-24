@@ -15,7 +15,7 @@ Můžeš použít náš [tester motivu](https://client.quizwitz.com/test.html?th
 
 ## Vyber motiv Emerald
 
-V **Nastavení kvízu** vyber **Motiv** a zapni **Emerald**.
+V editoru kvízu klikni na **Nastavení** a v části **Téma** vyber **Emerald**.
 
 Kvíz s motivem Emerald si můžeš vyzkoušet [tady](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Kvíz s motivem Emerald si můžeš vyzkoušet [tady](https://play.quizwitz.com/
 
 ### Přílohy kvízu
 
-Zdaleka nejjednodušší způsob, jak změnit vzhled a dojem ze hry, je připojit ke kvízu obrázky. Otevři **Nastavení kvízu** a sjeď dolů do sekce **Přílohy**. Tady můžeš nahrát obrázky, které se použijí jako pozadí, logo klienta, obrazovky připojení a čekací obrazovky (pro konferenční a živé kvízy) a další.
+Zdaleka nejjednodušší způsob, jak změnit vzhled a dojem ze hry, je připojit ke kvízu obrázky. Otevři **Nastavení** a sjeď dolů do sekce **Značka & obrazovky**. Tady můžeš nahrát obrázky, které se použijí jako pozadí, logo klienta, obrazovky připojení a čekací obrazovky (pro konferenční a živé kvízy) a další.
 
 ![Snímek obrazovky příloh kvízu](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Tlačítko vyžaduje uložený kvíz a Premium a funguje na počítači: tester 
 
 ### Uložení úprav do kvízu
 
-Parametry nemusíš ručně přidávat ke každému odkazu. V editoru kvízu otevři **Sdílet nebo vložit**, rozbal **Pokročilé možnosti hry**, vlož parametry (bez úvodního otazníku, například `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) do pole **surový dotaz** a klikni na **Uložit nastavení do kvízu**. Od té doby je obsahuje každý herní i sdílecí odkaz kvízu.
+Parametry nemusíš ručně přidávat ke každému odkazu. V editoru kvízu otevři **Pokročilé nastavení hry** (v nabídce vedle tlačítka **Hrát**), rozbal **Pokročilé možnosti hry**, vlož parametry (bez úvodního otazníku, například `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) do pole **surový dotaz** a klikni na **Uložit nastavení do kvízu**. Od té doby je obsahuje každý herní i sdílecí odkaz kvízu.
 
 Asistent QuizWitz AI to může udělat i za tebe: požádej ho, aby změnil barvu pozadí kvízu, a on přepne kvíz na motiv Emerald a úpravy uloží.
 

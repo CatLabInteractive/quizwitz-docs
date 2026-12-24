@@ -13,7 +13,7 @@ Welkom bij QuizWitz Live - de professionele manier om quizzen te organiseren voo
 
 Je kunt een QuizWitz Live-spel starten vanuit de quiz-editor of rechtstreeks vanuit je quizcollectie.
 
-- In the quiz editor, click **‘Start QuizWitz Live’**\
+- Klik in de quiz-editor op **Live spelen**. Staat er **Spelen** op de knop, klik dan op het pijltje ernaast en kies **Live spelen**\
   ![Start QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - From your collection, click the **Live icon** to launch\

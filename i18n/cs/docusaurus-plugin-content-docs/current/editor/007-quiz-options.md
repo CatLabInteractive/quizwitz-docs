@@ -5,7 +5,7 @@ title: Možnosti kvízu
 
 # ⚙️ Možnosti kvízu
 
-Při vytváření kvízu můžeš otevřít panel **Nastavení kvízu** a nastavit globální chování a možnosti prezentace. Tato nastavení platí pro **celý kvíz**.
+Při vytváření kvízu klikni v záhlaví editoru na **Nastavení** (ozubené kolo) a otevře se panel nastavení. Tam nastavíš globální chování a možnosti prezentace pro **celý kvíz**. Panel zavřeš tlačítkem pro zavření, kliknutím mimo panel nebo klávesou Escape.
 
 | ![Otevřít možnosti kvízu](/images/open-quiz-options.png) | ![Možnosti kvízu](/images/quiz-options.png) |
 | :------------------------------------------------------: | :-----------------------------------------: |
@@ -50,31 +50,35 @@ Vylepši svůj kvíz o vizuály, audio nebo video v konkrétních místech:
 
 - **Outro během hry** - (Pouze audio) Přehrává se přes obrazovku odhalení vítěze
 
+Loga, čekací obrazovku, pozadí a obrazovku připojení najdeš v panelu nastavení v části **Značka & obrazovky**. Přílohy před kvízem a po kvízu přidáš přímo v kvízu, na jeho začátku a konci.
+
 📘 Technické podrobnosti a doporučení najdeš v [průvodci přílohami](../editor/006-attachments.md).
 
 ---
 
-## 🔧 Další možnosti
+## 🔧 Možnosti hry
 
 Volitelná nastavení pro přizpůsobení hry a viditelnosti:
 
-- **Povolit multiplayer** - Výchozí: ZAPNUTO. Umožňuje hraní ve skupině s přáteli
-- **Náhodné pořadí kol** - Zamíchat pořadí kol
+- **Multiplayer** - Výchozí: ZAPNUTO. Umožňuje hraní ve skupině s přáteli
+- **Náhodná kola** - Zamíchat pořadí kol
   > ⚠️ Nedoporučuje se při přípravě na [QuizWitz Live](../quizmaster/001-introduction.md)
-- **Povolit uživatelům hodnotit otázky** - Umožní hráčům ohodnotit každou otázku po kole
+- **Povolit hodnocení** - Umožní hráčům ohodnotit každou otázku po kole
 - **Povolit komentáře** - Povolit zpětnou vazbu po zveřejnění
-- **Zrychlit, když všichni odpověděli** - Pokud je zapnuto, hra přeskočí dál, jakmile odpověděli všichni hráči
+- **Konec začátku, když všichni odpověděli** - Pokud je zapnuto, hra přeskočí dál, jakmile odpověděli všichni hráči
   > ⏱️ Doporučeno při použití **bodování podle času**
 
 ---
 
-## 📤 Sdílet nebo vložit
+## 🎛️ Pokročilé nastavení hry
 
-Vygeneruje odkazy pro sdílení nebo kód pro vložení s pokročilými nastaveními hry.
+Vytvoří herní odkazy nebo kód pro vložení s tvým vlastním herním režimem a možnostmi hry. Ulož kvíz, klikni na šipku vedle tlačítka **Hrát** a dole v nabídce vyber **Pokročilé nastavení hry**.
 
 ---
 
 ## 📜 Text pro quizmaster
+
+Nejdřív v panelu nastavení zapni **Moderuje quizmaster**. Bez této volby jsou texty pro quizmastera skryté.
 
 Přidat vlastní instrukce kvízu pro:
 

@@ -31,13 +31,13 @@ Répétez ces étapes pour chaque manche du quiz.
 
 ## 🚀 Lancez le tournoi
 
-Les tournois ne peuvent être lancés qu’à partir du menu **Options de jeu avancées**.
+Les tournois ne peuvent être lancés qu’à partir de **Paramètres avancés du jeu**.
 
-1. Sélectionnez **Jouer au quiz** et choisissez **Options de jeu avancées**.
+1. Dans l'éditeur de quiz, cliquez sur la flèche à côté de **Jouer** et choisissez **Paramètres avancés du jeu**.
 
    ![Une capture d’écran du menu « Démarrer le quiz »](/images/tutorials/tournament/tournament-start.png)
 
-2. Dans la fenêtre popup, sélectionnez le mode de jeu **Tournoi** et cliquez sur **Générer un lien de jeu**.
+2. Dans la fenêtre popup, sélectionnez le mode de jeu **Tournoi** et cliquez sur **Créer un lien de jeu avec ces paramètres**.
 
    ![Une capture d’écran du menu « Options de jeu avancées »](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

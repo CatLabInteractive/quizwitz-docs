@@ -13,7 +13,7 @@ Each round has a specific **type**. The default is **Trivia**, but we invite you
 
 ## 🔧 Configuring a round
 
-To configure a round’s options, click the gear icon in the round panel:
+To configure a round’s options, click **+ Setting** in the round panel:
 
 | ![Open round options](/images/open-round-options.png) | ![Round options](/images/round-options.png) |
 |:--:|:--:|

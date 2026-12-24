@@ -48,8 +48,8 @@ Each time the quiz runs, QuizWitz will select 5 random questions from each round
 ## 🚀 Launch the quiz
 
 The fastest way to launch your conference quiz:
-1. Click **Play quiz**.
-2. Select **Start Conference mode**.
+1. In the quiz editor, click the arrow next to **Play**.
+2. Select **Presentation** (Conference mode).
 
 In this mode, players use their phones to connect to the game link on the game screen.  
 When everyone is ready, the booth host presses Enter - and the game runs automatically.  
@@ -57,10 +57,10 @@ After the game ends, pressing Enter brings you right back to the connection scre
 
 ---
 
-## ⚙️ Advanced game options
+## ⚙️ Advanced game settings
 
 Want more control?  
-Choose **Advanced game options** and select **Conference mode** in the mode selector.  
+Choose **Advanced game settings** and select **Conference mode** in the mode selector.  
 You’ll get a unique link with all your chosen options.
 
 - **Ask players’ email:**  

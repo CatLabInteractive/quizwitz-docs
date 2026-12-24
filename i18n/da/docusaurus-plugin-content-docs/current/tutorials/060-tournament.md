@@ -31,13 +31,13 @@ Gentag disse trin for hver runde i quizzen.
 
 ## 🚀 Start turneringen
 
-Turneringer kan kun startes fra menuen **Avancerede spilindstillinger**.
+Turneringer kan kun startes fra **Avancerede spilindstillinger**.
 
-1. Vælg **Spil quiz**, og vælg **Avancerede spilindstillinger**.
+1. Klik på pilen ved siden af **Spil** i quizeditoren, og vælg **Avancerede spilindstillinger**.
 
    ![Et skærmbillede af menuen 'Start quiz'](/images/tutorials/tournament/tournament-start.png)
 
-2. Vælg spiltilstanden **Turnering** i pop op-vinduet, og klik på **Generér link til spillet**.
+2. Vælg spiltilstanden **Turnering** i pop op-vinduet, og klik på **Opret link til spillet med disse indstillinger**.
 
    ![Et skærmbillede af menuen 'Avancerede spilindstillinger'](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

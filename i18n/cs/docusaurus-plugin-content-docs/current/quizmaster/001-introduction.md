@@ -10,7 +10,7 @@ title: Úvod
 První ingrediencí úspěšné akce QuizWitz Live je poutavý quizmaster - někdo, kdo řídí hru a udržuje energii na vysoké úrovni. Quizmaster řídí průběh kvízu, čte otázky nahlas a dodává tu extra jiskru, která pobaví publikum.
 
 Chceš-li mít svou akci plně pod kontrolou, použij **aplikaci Quizmaster**, navrženou speciálně pro QuizWitz Live.  
-QuizWitz Live můžeš spustit přímo z editoru kvízu kliknutím na **„Start QuizWitz Live“**.
+QuizWitz Live můžeš spustit přímo z editoru kvízu kliknutím na **Hrát živě**.
 
 > 💡 **Poznámka:** Quizmaster App je **webová aplikace** - není potřeba nic instalovat. Jednoduše přejdi v prohlížeči na [**quizwitz.tv**](https://quizwitz.tv) a otevři ji na svém smart device.
 

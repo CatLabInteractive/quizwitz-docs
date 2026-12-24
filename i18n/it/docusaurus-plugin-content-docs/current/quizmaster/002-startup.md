@@ -13,7 +13,7 @@ Benvenuto su QuizWitz Live - il modo professionale per ospitare quiz per team, l
 
 Puoi avviare una partita QuizWitz Live dall’editor del quiz o direttamente dalla tua raccolta di quiz.
 
-- Nell'editor del quiz, clicca **'Avvia QuizWitz Live'**  
+- Nell'editor del quiz, clicca su **Gioca dal vivo**. Se il pulsante mostra **Gioca**, clicca sulla freccia accanto e scegli **Gioca dal vivo**  
   ![Avvia QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Dalla tua raccolta, clicca sull’**icona Live** per avviare  

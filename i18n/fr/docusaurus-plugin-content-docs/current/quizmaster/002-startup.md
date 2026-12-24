@@ -13,7 +13,7 @@ Bienvenue sur QuizWitz Live - la manière professionnelle d'organiser des quiz p
 
 Vous pouvez démarrer une partie QuizWitz Live depuis l’éditeur de quiz ou directement depuis votre collection de quiz.
 
-- Dans l'éditeur de quiz, cliquez sur **'Démarrer QuizWitz Live'**  
+- Dans l'éditeur de quiz, cliquez sur **Jouer en direct**. Si le bouton affiche **Jouer**, cliquez sur la flèche à côté et choisissez **Jouer en direct**  
   ![Démarrer QuizWitz PRO](/images/start-quizwitz-pro.png)
 
 - Depuis votre collection, cliquez sur l’**icône Live** pour lancer  

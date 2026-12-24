@@ -15,7 +15,7 @@ You can use our [theme tester](https://client.quizwitz.com/test.html?theme=emera
 
 ## Select the Emerald theme
 
-In your **Quiz settings**, select **Theme** and enable **Emerald**.
+In the quiz editor, click **Settings** and select **Emerald** under **Theme**.
 
 You can test a quiz using the Emerald theme [here](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ You can test a quiz using the Emerald theme [here](https://play.quizwitz.com/114
 
 ### Quiz attachments
 
-By far the easiest way to change the look and feel of the game is by attaching images to your quiz. Open the **Quiz settings** and scroll down to the **Attachments** section. Here you can upload images that will be used as background, client logo, connect - and wait screens (for conference - and live quizzes), and more.
+By far the easiest way to change the look and feel of the game is by attaching images to your quiz. Open the **Settings** and scroll down to the **Branding & screens** section. Here you can upload images that will be used as background, client logo, connect - and wait screens (for conference - and live quizzes), and more.
 
 ![A screenshot of the quiz attachments](/images/emerald/quiz-attachments.png)
 
@@ -116,7 +116,7 @@ The button needs a saved quiz and Premium, and works on a computer: the theme te
 
 ### Saving the modifiers on your quiz
 
-You don't have to add the parameters to every link by hand. Open **Share or embed** in the quiz editor, expand **Advanced game options** and paste the parameters (without the leading question mark, for example `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) into the **raw query string** field and click **Save settings to quiz**. Every play link and share link of the quiz carries them from then on.
+You don't have to add the parameters to every link by hand. Open **Advanced game settings** (in the menu next to **Play**) in the quiz editor, expand **Advanced game options** and paste the parameters (without the leading question mark, for example `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) into the **raw query string** field and click **Save settings to quiz**. Every play link and share link of the quiz carries them from then on.
 
 The QuizWitz AI assistant can do this for you as well: ask it to change the background colour of your quiz and it will switch the quiz to the Emerald theme and store the modifiers.
 

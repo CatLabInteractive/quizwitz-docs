@@ -15,7 +15,7 @@ S QuizWitz Live je snadné hostovat plně interaktivní livestream kvíz na plat
 
 quizmaster je srdcem celé tvé akce. Řídí tempo, prezentuje otázky a udržuje publikum zapojené.
 
-Použij **Quizmaster aplikaci** ke spuštění hry. Spusť QuizWitz Live z editoru kvízu kliknutím na **Start QuizWitz Live**.
+Použij **Quizmaster aplikaci** ke spuštění hry. Spusť QuizWitz Live z editoru kvízu kliknutím na **Hrát živě**.
 
 > 💡 Quizmaster App je **webová aplikace** - nic se neinstaluje. Stačí jít na [**kvízwitz.tv**](https://quizwitz.tv) na svém kvízu zařízení a zadat **kvízmaster kód**.
 

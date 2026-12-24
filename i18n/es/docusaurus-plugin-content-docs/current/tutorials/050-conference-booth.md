@@ -50,8 +50,8 @@ Cada vez que se ejecuta el quiz, QuizWitz selecciona 5 preguntas aleatorias de c
 
 La forma más rápida de lanzar tu quiz para conferencia:
 
-1. Haz clic en **Jugar quiz**.
-2. Selecciona **Iniciar modo conferencia**.
+1. En el editor de quiz, haz clic en la flecha junto a **Jugar**.
+2. Selecciona **Presentación** (Modo conferencia).
 
 En este modo, los jugadores utilizan sus teléfonos para conectarse al enlace del juego en la pantalla de juego.  
 Cuando todos estén listos, el anfitrión del stand pulsa Enter - y el juego funciona automáticamente.  
@@ -59,10 +59,10 @@ Después de que termine el juego, presionar Enter te lleva de vuelta a la pantal
 
 ---
 
-## ⚙️ Opciones avanzadas del juego
+## ⚙️ Ajustes avanzados del juego
 
 ¿Quieres más control?  
-Elige **Opciones avanzadas de juego** y selecciona **Modo conferencia** en el selector de modo.  
+Elige **Ajustes avanzados del juego** y selecciona **Modo conferencia** en el selector de modo.  
 Obtendrás un enlace único con todas tus opciones seleccionadas.
 
 - **Pedir correo electrónico de los jugadores:**  

@@ -31,13 +31,13 @@ Upprepa de här stegen för varje runda i quizet.
 
 ## 🚀 Starta turneringen
 
-Turneringar kan bara startas från menyn **Avancerade spelalternativ**.
+Turneringar kan bara startas från **Avancerade spelinställningar**.
 
-1. Välj **Spela quiz** och välj **Avancerade spelalternativ**.
+1. Klicka på pilen bredvid **Spela** i quizredigeraren och välj **Avancerade spelinställningar**.
 
    ![En skärmbild av menyn ’Starta quizet’](/images/tutorials/tournament/tournament-start.png)
 
-2. I popup-fönstret väljer du **Turneringsläge** och klickar på **Skapa spellänk**.
+2. I popup-fönstret väljer du **Turneringsläge** och klickar på **Skapa spellänk med de här inställningarna**.
 
    ![En skärmbild av menyn ’Avancerade spelalternativ’](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

@@ -31,13 +31,13 @@ Toista nämä vaiheet visan jokaiselle kierrokselle.
 
 ## 🚀 Aloita turnaus
 
-Turnauksen voi aloittaa vain **Pelin lisäasetukset** -valikosta.
+Turnauksen voi aloittaa vain kohdasta **Pelin lisäasetukset**.
 
-1. Valitse **Pelaa visaa** ja valitse **Pelin lisäasetukset**.
+1. Napsauta visaeditorissa nuolta painikkeen **Pelaa** vieressä ja valitse **Pelin lisäasetukset**.
 
    ![Kuvakaappaus ”Aloita visa” -valikosta](/images/tutorials/tournament/tournament-start.png)
 
-2. Valitse ponnahdusikkunassa pelitilaksi **Turnaus** ja napsauta **Luo pelilinkki**.
+2. Valitse ponnahdusikkunassa pelitilaksi **Turnaus** ja napsauta **Luo pelilinkki näillä asetuksilla**.
 
    ![Kuvakaappaus ”Pelin lisäasetukset” -valikosta](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

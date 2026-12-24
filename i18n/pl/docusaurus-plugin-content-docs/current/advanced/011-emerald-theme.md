@@ -15,7 +15,7 @@ Możesz użyć naszego [testera motywów](https://client.quizwitz.com/test.html?
 
 ## Wybierz motyw Emerald
 
-W **ustawieniach quizu** wybierz **Motyw** i włącz **Emerald**.
+W edytorze quizów kliknij **Ustawienia** i w sekcji **Motyw** wybierz **Emerald**.
 
 Quiz z motywem Emerald możesz przetestować [tutaj](https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default).
 
@@ -25,7 +25,7 @@ Quiz z motywem Emerald możesz przetestować [tutaj](https://play.quizwitz.com/1
 
 ### Załączniki quizu
 
-Zdecydowanie najprostszym sposobem na zmianę wyglądu i klimatu gry jest dołączenie obrazów do quizu. Otwórz **ustawienia quizu** i przewiń w dół do sekcji **Załączniki**. Tutaj możesz przesłać obrazy, które zostaną użyte jako tło, logo klienta, ekrany dołączania i oczekiwania (w quizach konferencyjnych i na żywo) i nie tylko.
+Zdecydowanie najprostszym sposobem na zmianę wyglądu i klimatu gry jest dołączenie obrazów do quizu. Otwórz **Ustawienia** i przewiń w dół do sekcji **Branding i ekrany**. Tutaj możesz przesłać obrazy, które zostaną użyte jako tło, logo klienta, ekrany dołączania i oczekiwania (w quizach konferencyjnych i na żywo) i nie tylko.
 
 ![Zrzut ekranu załączników quizu](/images/emerald/quiz-attachments.png)
 
@@ -118,7 +118,7 @@ Przycisk wymaga zapisanego quizu i Premium oraz działa na komputerze: tester mo
 
 ### Zapisywanie modyfikatorów w quizie
 
-Nie musisz ręcznie dodawać parametrów do każdego linku. Otwórz **Udostępnij lub osadź** w edytorze quizu, rozwiń **Zaawansowane opcje gry**, wklej parametry (bez początkowego znaku zapytania, na przykład `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) w pole **surowy ciąg zapytania** i kliknij **Zapisz ustawienia w quizie**. Od tej pory zawiera je każdy link do gry i każdy link do udostępnienia quizu.
+Nie musisz ręcznie dodawać parametrów do każdego linku. Otwórz **Zaawansowane ustawienia gry** (w menu obok przycisku **Graj**) w edytorze quizu, rozwiń **Zaawansowane opcje gry**, wklej parametry (bez początkowego znaku zapytania, na przykład `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) w pole **surowy ciąg zapytania** i kliknij **Zapisz ustawienia w quizie**. Od tej pory zawiera je każdy link do gry i każdy link do udostępnienia quizu.
 
 Asystent AI QuizWitz też może to zrobić za ciebie: poproś go o zmianę koloru tła quizu, a przełączy quiz na motyw Emerald i zapisze modyfikatory.
 

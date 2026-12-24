@@ -15,7 +15,7 @@ Met QuizWitz Live is het makkelijk om een volledig interactieve livestreamquiz t
 
 De quizmaster is het hart van je evenement. Hij of zij stuurt het tempo, presenteert de vragen en houdt je publiek betrokken.
 
-Gebruik de **Quizmaster App** om het spel te leiden. Start QuizWitz Live vanaf de quiz editor door te klikken op **Start QuizWitz Live**.
+Gebruik de **Quizmaster App** om het spel te leiden. Start QuizWitz Live vanaf de quiz editor door te klikken op **Live spelen**.
 
 > 💡 De Quizmaster App is een **webapp** - je hoeft niets te installeren. Ga gewoon op je quizmasterapparaat naar [**quizwitz.tv**](https://quizwitz.tv) en voer de **quizmastercode** in.
 

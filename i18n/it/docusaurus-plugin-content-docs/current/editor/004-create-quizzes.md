@@ -29,7 +29,7 @@ Puoi aggiungere **traduzioni** più tardi, se serve: non devi decidere tutto sub
 
 ## ➕ Aggiungi round e domande
 
-Fai clic su **Aggiungi nuovo round** per iniziare a costruire il tuo quiz. Ogni round può includere impostazioni e struttura proprie.
+Fai clic su **Aggiungi round** per iniziare a costruire il tuo quiz. Ogni round può includere impostazioni e struttura proprie.
 
 Nella barra laterale sinistra potrai:
 
@@ -66,7 +66,11 @@ Ricordati di:
 - **Testare e giocare** in qualsiasi momento
 - **Pubblicare** il tuo quiz quando è pronto per essere condiviso
 
-> 📢 Per pubblicare un quiz, deve contenere **almeno 14 domande**. Una volta pubblicato, diventa disponibile per la community, ma puoi annullarne la pubblicazione più tardi, se serve.
+L'intestazione mostra **Salvato** o **Modifiche non salvate**. Clicca su questo stato o premi Ctrl+S per salvare. Puoi giocare il quiz solo quando tutto è salvato.
+
+Il menu con i tre puntini alla fine dell'intestazione contiene il resto: le viste **Costruisci** e **Scrivi**, l'attività del team e le opzioni per duplicare o eliminare il quiz.
+
+> 📢 Per pubblicare un quiz, deve contenere **almeno 14 domande**. Una volta pubblicato, diventa disponibile per la community, ma puoi annullarne la pubblicazione più tardi, se serve. Dopo la pubblicazione, il pulsante **Pubblica** mostra **Pubblicato**, oppure che il quiz è in revisione. Clicca sul pulsante per trovare **Annulla pubblicazione**.
 
 > 📝 **La pubblicazione è del tutto facoltativa.** Puoi giocare privatamente a qualsiasi quiz o Round-About senza pubblicarlo. È perfetto per uso personale, test o eventi privati.
 
@@ -74,13 +78,13 @@ Ricordati di:
 
 ## ▶️ Test e gioco
 
-Quando sei pronto a testare o avviare il tuo quiz, premi il pulsante **Avvia quiz**. Vedrai le seguenti opzioni:
+Quando sei pronto a testare o avviare il tuo quiz, salvalo e clicca su **Gioca** nell'intestazione dell'editor. Se il quiz ha un quizmaster, il pulsante mostra **Gioca dal vivo** e avvia una partita QuizWitz Live. Clicca sulla freccia accanto al pulsante per vedere tutte le opzioni:
 
 ![Link di gioco del quiz](/images/quiz-playlinks.png)
 
-- **[Gioca un Party game](../players/001-playing-quizwitz.md)** - Un'esperienza di quiz informale da vivere con gli amici sullo stesso schermo o tramite condivisione dello schermo. Il gioco viene eseguito automaticamente; l'host può metterlo in pausa, ma non ha ulteriori controlli sul ritmo.
-- **[Avvia QuizWitz Live (PRO)](../quizmaster/001-introduction.md)** - Avvia un evento quiz dal vivo professionale usando la Quizmaster App. Questa è la **modalità unica in cui il quizmaster controlla il pacing** del gioco.
-- **[Avvia la modalità conferenza (PRO)](../tutorials/050-conference-booth.md)** - Ospita un quiz in stile conferenza per un pubblico più grande, con posti assegnati, codici team e strumenti di produzione. Come Party Games, i giochi di conferenza vengono eseguiti automaticamente.
+- **[Gioca](../players/001-playing-quizwitz.md)** (Party Game) - Un'esperienza di quiz informale da vivere con gli amici sullo stesso schermo o tramite condivisione dello schermo. Il gioco viene eseguito automaticamente; l'host può metterlo in pausa, ma non ha ulteriori controlli sul ritmo.
+- **[Gioca dal vivo (PRO)](../quizmaster/001-introduction.md)** - Avvia un evento quiz dal vivo professionale usando la Quizmaster App. Questa è la **modalità unica in cui il quizmaster controlla il pacing** del gioco.
+- **[Presentazione (PRO)](../tutorials/050-conference-booth.md)** (Modalità conferenza) - Ospita un quiz in stile conferenza per un pubblico più grande, con posti assegnati, codici team e strumenti di produzione. Come Party Games, i giochi di conferenza vengono eseguiti automaticamente.
 
 ---
 
@@ -89,7 +93,7 @@ Quando sei pronto a testare o avviare il tuo quiz, premi il pulsante **Avvia qui
 Vuoi simulare un'intera esecuzione del quiz? Usa gli strumenti di test avanzati:
 
 - **Simula** - Esegui una partita di prova con bot (senza presentazione)
-- **Simula Live** - Simula una partita completa di [QuizWitz Live](../quizmaster/001-introduction.md) con bot, incluse le viste del quizmaster, della giuria e del giocatore
+- **Simula live** - Simula una partita completa di [QuizWitz Live](../quizmaster/001-introduction.md) con bot, incluse le viste del quizmaster, della giuria e del giocatore
 
 ---
 

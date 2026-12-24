@@ -50,8 +50,8 @@ Ogni volta che il quiz viene avviato, QuizWitz selezionerà 5 domande casuali da
 
 Il modo più veloce per avviare il tuo quiz da conferenza:
 
-1. Clicca su **Gioca il quiz**.
-2. Seleziona **Avvia modalità conferenza**.
+1. Nell'editor del quiz, clicca sulla freccia accanto a **Gioca**.
+2. Seleziona **Presentazione** (Modalità conferenza).
 
 In questa modalità, i giocatori usano i loro telefoni per connettersi al link di gioco sulla schermata di gioco.  
 Quando tutti sono pronti, chi gestisce lo stand preme Invio - e la partita parte automaticamente.  
@@ -59,10 +59,10 @@ Al termine del gioco, premendo Invio torni subito alla schermata di connessione 
 
 ---
 
-## ⚙️ Opzioni di gioco avanzate
+## ⚙️ Impostazioni di gioco avanzate
 
 Vuoi più controllo?  
-Scegli **Opzioni di gioco avanzate** e seleziona **Modalità conferenza** nel selettore della modalità.  
+Scegli **Impostazioni di gioco avanzate** e seleziona **Modalità conferenza** nel selettore della modalità.  
 Otterrai un link unico con tutte le opzioni che hai scelto.
 
 - **Chiedi l’email ai giocatori:**  
