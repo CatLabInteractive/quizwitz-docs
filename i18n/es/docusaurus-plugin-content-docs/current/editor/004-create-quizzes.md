@@ -70,7 +70,7 @@ La cabecera muestra **Guardado** o **Cambios sin guardar**. Haz clic en ese esta
 
 El menú de tres puntos al final de la cabecera contiene lo demás: las vistas **Construir** y **Escribir**, la actividad del equipo y las opciones para duplicar o eliminar el quiz.
 
-> 📢 Para publicar un quiz, debe contener **al menos 14 preguntas**. Una vez publicado, está disponible para la comunidad - pero puedes despublicarlo después si es necesario. Después de publicar, el botón **Publicar** muestra **Publicado**, o que el quiz está en revisión. Haz clic en él para encontrar **Despublicar**.
+> 📢 Para publicar un quiz, debe contener **al menos 14 preguntas**. Una vez publicado, está disponible para la comunidad - pero puedes despublicarlo después si es necesario. Después de publicar, el botón **Publicar** muestra **Publicado**, o **En revisión** mientras el quiz espera la revisión. Haz clic en él para encontrar **Despublicar**.
 
 > 📝 **Publicar es completamente opcional.** Puedes jugar cualquier quiz o Round-About en privado sin publicarlo. Esto es genial para uso personal, pruebas o eventos privados.
 

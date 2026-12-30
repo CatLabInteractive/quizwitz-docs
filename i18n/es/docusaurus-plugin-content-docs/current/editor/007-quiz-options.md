@@ -5,7 +5,7 @@ title: Opciones del quiz
 
 # ⚙️ Opciones del quiz
 
-Al crear un quiz, haz clic en **Ajustes** (el engranaje) en la cabecera del editor para abrir el panel de ajustes. Allí configuras el comportamiento global y las opciones de presentación de **todo el quiz**. Para cerrar el panel, haz clic en el botón de cerrar, haz clic fuera del panel o pulsa Escape.
+Al crear un quiz, haz clic en **Ajustes** (el engranaje) en la cabecera del editor para abrir el panel **Ajustes del juego**. Allí configuras el comportamiento global y las opciones de presentación de **todo el quiz**. Para cerrar el panel, haz clic en **Listo** o en el botón de cerrar, haz clic fuera del panel o pulsa Escape.
 
 | ![Abrir opciones del quiz](/images/open-quiz-options.png) | ![Opciones del quiz](/images/quiz-options.png) |
 | :-------------------------------------------------------: | :--------------------------------------------: |

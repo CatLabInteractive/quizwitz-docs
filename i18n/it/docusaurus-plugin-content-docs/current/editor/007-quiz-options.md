@@ -5,7 +5,7 @@ title: Opzioni del quiz
 
 # ⚙️ Opzioni del quiz
 
-Quando crei un quiz, clicca su **Impostazioni** (l'ingranaggio) nell'intestazione dell'editor per aprire il pannello delle impostazioni. Lì configuri il comportamento globale e le opzioni di presentazione dell'**intero quiz**. Per chiudere il pannello, clicca sul pulsante di chiusura, clicca fuori dal pannello o premi Esc.
+Quando crei un quiz, clicca su **Impostazioni** (l'ingranaggio) nell'intestazione dell'editor per aprire il pannello **Impostazioni di gioco**. Lì configuri il comportamento globale e le opzioni di presentazione dell'**intero quiz**. Per chiudere il pannello, clicca su **Fatto** o sul pulsante di chiusura, clicca fuori dal pannello o premi Esc.
 
 | ![Apri le opzioni del quiz](/images/open-quiz-options.png) | ![Opzioni del quiz](/images/quiz-options.png) |
 | :--------------------------------------------------------: | :-------------------------------------------: |

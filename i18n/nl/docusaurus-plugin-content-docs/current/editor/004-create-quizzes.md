@@ -70,7 +70,7 @@ Bovenaan in de editor staat **Bewaard** of **Niet-opgeslagen wijzigingen**. Klik
 
 Het menu met de drie puntjes aan het einde van de balk bevat de rest: de weergaven **Bouwen** en **Schrijven**, de teamactiviteit en de opties om de quiz te dupliceren of te verwijderen.
 
-> 📢 Om een quiz te publiceren, moet hij **minstens 14 vragen** bevatten. Eenmaal gepubliceerd is hij beschikbaar voor de community - maar je kunt hem later ook weer terugtrekken indien nodig. Na het publiceren staat op de knop **Publiceren** de tekst **Gepubliceerd**, of dat de quiz in beoordeling is. Klik erop om **Publicatie ongedaan maken** te vinden.
+> 📢 Om een quiz te publiceren, moet hij **minstens 14 vragen** bevatten. Eenmaal gepubliceerd is hij beschikbaar voor de community - maar je kunt hem later ook weer terugtrekken indien nodig. Na het publiceren staat op de knop **Publiceren** de tekst **Gepubliceerd**, of **In beoordeling** zolang de quiz op beoordeling wacht. Klik erop om **Publicatie ongedaan maken** te vinden.
 
 > 📝 **Publiceren is geheel optioneel.** Je kunt elke quiz of Round-About privé spelen zonder deze te publiceren. Dit is ideaal voor persoonlijk gebruik, testen of privé-evenementen.
 

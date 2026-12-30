@@ -70,7 +70,7 @@ L'en-tête affiche **Enregistré** ou **Modifications non enregistrées**. Cliqu
 
 Le menu à trois points à la fin de l'en-tête contient le reste : les vues **Construire** et **Écrire**, l'activité de l'équipe et les options pour dupliquer ou supprimer le quiz.
 
-> 📢 Pour publier un quiz, il doit contenir **au moins 14 questions**. Une fois publié, il devient disponible pour la communauté - mais vous pouvez le dépublier plus tard si besoin. Après la publication, le bouton **Publier** affiche **Publié**, ou indique que le quiz est en révision. Cliquez dessus pour trouver **Dépublier**.
+> 📢 Pour publier un quiz, il doit contenir **au moins 14 questions**. Une fois publié, il devient disponible pour la communauté - mais vous pouvez le dépublier plus tard si besoin. Après la publication, le bouton **Publier** affiche **Publié**, ou **En révision** tant que le quiz attend sa révision. Cliquez dessus pour trouver **Dépublier**.
 
 > 📝 **La publication est entièrement optionnelle.** Vous pouvez jouer à n’importe quel quiz ou Round-About en privé sans le publier. C’est parfait pour un usage personnel, des tests ou des événements privés.
 

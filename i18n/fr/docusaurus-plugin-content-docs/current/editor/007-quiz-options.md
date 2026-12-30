@@ -5,7 +5,7 @@ title: Options du quiz
 
 # ⚙️ Options du quiz
 
-Lors de la création d'un quiz, cliquez sur **Réglages** (la roue dentée) dans l'en-tête de l'éditeur pour ouvrir le panneau des réglages. Vous y configurez le comportement global et les options de présentation de **l'ensemble du quiz**. Pour fermer le panneau, cliquez sur le bouton de fermeture, cliquez en dehors du panneau ou appuyez sur Échap.
+Lors de la création d'un quiz, cliquez sur **Réglages** (la roue dentée) dans l'en-tête de l'éditeur pour ouvrir le panneau **Paramètres du jeu**. Vous y configurez le comportement global et les options de présentation de **l'ensemble du quiz**. Pour fermer le panneau, cliquez sur **Terminé** ou sur le bouton de fermeture, cliquez en dehors du panneau ou appuyez sur Échap.
 
 | ![Ouvrir les options du quiz](/images/open-quiz-options.png) | ![Options du quiz](/images/quiz-options.png) |
 | :----------------------------------------------------------: | :------------------------------------------: |

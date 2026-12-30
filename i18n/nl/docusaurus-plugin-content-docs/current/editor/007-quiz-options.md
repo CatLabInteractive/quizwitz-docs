@@ -5,7 +5,7 @@ title: Quiz opties
 
 # ⚙️ Quiz opties
 
-Klik bij het maken van een quiz op **Instellingen** (het tandwiel) bovenaan in de editor om het instellingenpaneel te openen. Daar configureer je de globale gedrags- en presentatieopties voor de **hele quiz**. Om het paneel te sluiten, klik je op de sluitknop, klik je naast het paneel of druk je op Escape.
+Klik bij het maken van een quiz op **Instellingen** (het tandwiel) bovenaan in de editor om het paneel **Spelinstellingen** te openen. Daar configureer je de globale gedrags- en presentatieopties voor de **hele quiz**. Om het paneel te sluiten, klik je op **Klaar** of op de sluitknop, klik je naast het paneel of druk je op Escape.
 
 | ![Open quiz opties](/images/open-quiz-options.png) | ![Quiz opties](/images/quiz-options.png) |
 | :------------------------------------------------: | :--------------------------------------: |
