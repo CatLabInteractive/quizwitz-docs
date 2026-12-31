@@ -78,7 +78,7 @@ export function demoData(appDir, lang) {
 }
 
 /** Answer everything the page asks from outside the dev server. Returns the calls nobody answered. */
-export async function stubApi(context, base, data, quiz) {
+export async function stubApi(context, base, data, quiz, textsLoaded) {
 	const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
 	const missed = [];
 	const answers = [
@@ -114,6 +114,8 @@ export async function stubApi(context, base, data, quiz) {
 		const file = files.find(([pattern]) => pattern.test(url.pathname));
 		if (file) return route.fulfill({ headers: cors, contentType: file[1], body: file[2] });
 		const answer = answers.find(([pattern]) => pattern.test(url.pathname));
+		// The app translates some labels only once, when it opens the quiz.
+		if (/\/translated$/.test(url.pathname)) await textsLoaded;
 		if (!answer) missed.push(`${request.method()} ${url.pathname}`);
 		return route.fulfill({ status: answer ? 200 : 404, headers: cors, contentType: 'application/json', body: JSON.stringify(answer ? answer[1]() : {}) });
 	});

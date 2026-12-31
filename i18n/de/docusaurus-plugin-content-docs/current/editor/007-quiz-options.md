@@ -5,7 +5,7 @@ title: Quiz-Optionen
 
 # ⚙️ Quiz-Optionen
 
-Wenn du ein Quiz erstellst, klicke oben im Editor auf **Einstellungen** (das Zahnrad), um das Einstellungspanel zu öffnen. Dort konfigurierst du globale Verhaltens- und Darstellungsoptionen für das **gesamte Quiz**. Zum Schließen klicke auf die Schließen-Schaltfläche oder neben das Panel, oder drücke Escape.
+Wenn du ein Quiz erstellst, klicke oben im Editor auf **Einstellungen** (das Zahnrad), um das Panel **Spieleinstellungen** zu öffnen. Dort konfigurierst du globale Verhaltens- und Darstellungsoptionen für das **gesamte Quiz**. Zum Schließen klicke auf **Fertig**, auf die Schließen-Schaltfläche oder neben das Panel, oder drücke Escape.
 
 | ![Quiz-Optionen öffnen](/images/open-quiz-options.png) | ![Quiz-Optionen](/images/quiz-options.png) |
 | :----------------------------------------------------: | :----------------------------------------: |
@@ -48,7 +48,7 @@ Verleihe deinem Quiz mit Bildern, Audio oder Video in bestimmten Slots mehr Ausd
 
 🎥 Du kannst unsere [fertigen Anleitungsvideos](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC) nutzen, um Spielern den Einstieg zu erleichtern.
 
-- **Outro während des Spiels** - (nur Audio) Wird über dem Gewinnerbildschirm abgespielt
+- **Während des Spiel-Outros** - (nur Audio) Wird über dem Gewinnerbildschirm abgespielt
 
 Die Logos, den Wartebildschirm, den Hintergrund und den Verbindungsbildschirm findest du im Einstellungspanel unter **Branding & Bildschirme**. Anhänge vor und nach dem Quiz fügst du im Quiz selbst hinzu, am Anfang und am Ende.
 
@@ -61,12 +61,12 @@ Die Logos, den Wartebildschirm, den Hintergrund und den Verbindungsbildschirm fi
 Optionale Einstellungen zur Anpassung des Spielablaufs und der Sichtbarkeit:
 
 - **Multiplayer** - Standardmäßig AN. Ermöglicht Spielen als Gruppe mit Freunden
-- **Runden zufällig** - Mischt die Reihenfolge der Runden
+- **Runden zufällig anordnen** - Mischt die Reihenfolge der Runden
   > ⚠️ Nicht empfohlen bei Vorbereitung auf [QuizWitz Live](../quizmaster/001-introduction.md)
 - **Bewertungen erlauben** - Spieler können nach einer Runde jede Frage bewerten
 - **Kommentare erlauben** - Ermöglicht Feedback nach der Veröffentlichung
-- **Früh beenden, sobald alle geantwortet haben** - Ist diese Option aktiviert, springt das Spiel vor, wenn alle Spieler geantwortet haben
-  > ⏱️ Empfohlen bei Verwendung von **zeitbasierter Wertung**
+- **Vorzeitig beenden, sobald alle geantwortet haben** - Ist diese Option aktiviert, springt das Spiel vor, wenn alle Spieler geantwortet haben
+  > ⏱️ Empfohlen bei Verwendung von **zeitbasierter Punktevergabe**
 
 ---
 
@@ -83,6 +83,6 @@ Aktiviere zuerst **Von einem Quizmaster moderiert** im Einstellungspanel. Ohne d
 Eigene Quizmaster-Anweisungen hinzufügen für:
 
 - **Quiz introduction**
-- **Quiz outro**
+- **Quiz-Outro**
 
 Diese werden in der [Quizmaster-App](../quizmaster/001-introduction.md) angezeigt, wenn QuizWitz Live verwendet wird.

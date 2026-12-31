@@ -5,7 +5,7 @@ title: Opcje quizu
 
 # ⚙️ Opcje quizu
 
-Podczas tworzenia quizu kliknij **Ustawienia** (ikona koła zębatego) w nagłówku edytora, aby otworzyć panel ustawień. Skonfigurujesz tam ogólne zachowanie i opcje prezentacji **całego quizu**. Aby zamknąć panel, kliknij przycisk zamykania, kliknij poza panelem lub naciśnij Escape.
+Podczas tworzenia quizu kliknij **Ustawienia** (ikona koła zębatego) w nagłówku edytora, aby otworzyć panel **Ustawienia gry**. Skonfigurujesz tam ogólne zachowanie i opcje prezentacji **całego quizu**. Aby zamknąć panel, kliknij **Gotowe** lub przycisk zamykania, kliknij poza panelem lub naciśnij Escape.
 
 | ![Otwieranie opcji quizu](/images/open-quiz-options.png) | ![Opcje quizu](/images/quiz-options.png) |
 | :------------------------------------------------------: | :--------------------------------------: |

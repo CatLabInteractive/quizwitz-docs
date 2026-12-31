@@ -70,7 +70,7 @@ Husk at:
 
 Menuen med de tre prikker yderst i bjælken rummer resten: visningerne **Byg** og **Skriv**, teamets aktivitet og mulighederne for at duplikere eller slette quizzen.
 
-> 📢 For at udgive en quiz skal den indeholde **mindst 14 spørgsmål**. Når den er udgivet, bliver den tilgængelig for fællesskabet - men du kan trække udgivelsen tilbage senere, hvis det bliver nødvendigt. Efter udgivelsen viser knappen **Udgiv** teksten **Udgivet**, eller at quizzen er til gennemgang. Klik på den for at finde **Træk udgivelse tilbage**.
+> 📢 For at udgive en quiz skal den indeholde **mindst 14 spørgsmål**. Når den er udgivet, bliver den tilgængelig for fællesskabet - men du kan trække udgivelsen tilbage senere, hvis det bliver nødvendigt. Efter udgivelsen viser knappen **Udgiv** teksten **Udgivet**, eller **Under gennemgang**, mens quizzen venter på gennemgang. Klik på den for at finde **Træk udgivelse tilbage**.
 
 > 📝 **Det er helt valgfrit at udgive.** Du kan spille enhver quiz eller Round-About privat uden at udgive den. Det er perfekt til personligt brug, test eller private events.
 

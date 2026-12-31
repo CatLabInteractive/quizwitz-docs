@@ -68,9 +68,9 @@ Nezapomeň:
 
 Záhlaví ukazuje **Uloženo** nebo **Neuložené změny**. Kvíz uložíš kliknutím na tento stav nebo klávesami Ctrl+S. Hrát ho můžeš, jen když je všechno uložené.
 
-Nabídka se třemi tečkami na konci záhlaví obsahuje vše ostatní: zobrazení **Postavit** a **Napsat**, aktivitu týmu a možnosti kvíz duplikovat nebo smazat.
+Nabídka se třemi tečkami na konci záhlaví obsahuje vše ostatní: zobrazení **Sestavení** a **Psaní**, aktivitu týmu a možnosti kvíz duplikovat nebo smazat.
 
-> 📢 Aby šel kvíz publikovat, musí obsahovat **alespoň 14 otázek**. Po zveřejnění bude dostupný komunitě - ale v případě potřeby jeho zveřejnění můžeš později zrušit. Po publikování tlačítko **Publikovat** ukazuje **Zveřejněno**, nebo že je kvíz v recenzi. Po kliknutí na něj najdeš **Zrušit publikování**.
+> 📢 Aby šel kvíz publikovat, musí obsahovat **alespoň 14 otázek**. Po zveřejnění bude dostupný komunitě - ale v případě potřeby jeho zveřejnění můžeš později zrušit. Po zveřejnění tlačítko **Zveřejnit** ukazuje **Zveřejněno**, nebo **V recenzi**, dokud kvíz čeká na recenzi. Po kliknutí na něj najdeš **Zrušit zveřejnění**.
 
 > 📝 **Publikování je zcela volitelné.** Jakýkoli kvíz nebo Round-About si můžeš zahrát soukromě bez publikování. Skvělé pro osobní použití, testování nebo soukromé události.
 

@@ -5,7 +5,7 @@ title: Možnosti kvízu
 
 # ⚙️ Možnosti kvízu
 
-Při vytváření kvízu klikni v záhlaví editoru na **Nastavení** (ozubené kolo) a otevře se panel nastavení. Tam nastavíš globální chování a možnosti prezentace pro **celý kvíz**. Panel zavřeš tlačítkem pro zavření, kliknutím mimo panel nebo klávesou Escape.
+Při vytváření kvízu klikni v záhlaví editoru na **Nastavení** (ozubené kolo) a otevře se panel **Nastavení hry**. Tam nastavíš globální chování a možnosti prezentace pro **celý kvíz**. Panel zavřeš tlačítkem **Hotovo**, tlačítkem pro zavření, kliknutím mimo panel nebo klávesou Escape.
 
 | ![Otevřít možnosti kvízu](/images/open-quiz-options.png) | ![Možnosti kvízu](/images/quiz-options.png) |
 | :------------------------------------------------------: | :-----------------------------------------: |
@@ -48,9 +48,9 @@ Vylepši svůj kvíz o vizuály, audio nebo video v konkrétních místech:
 
 🎥 Můžeš použít naše [hotová instruktážní videa](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC), aby ses hráčům pomohl/a připojit.
 
-- **Outro během hry** - (Pouze audio) Přehrává se přes obrazovku odhalení vítěze
+- **Během závěru hry** - (Pouze audio) Přehrává se přes obrazovku odhalení vítěze
 
-Loga, čekací obrazovku, pozadí a obrazovku připojení najdeš v panelu nastavení v části **Značka & obrazovky**. Přílohy před kvízem a po kvízu přidáš přímo v kvízu, na jeho začátku a konci.
+Loga, čekací obrazovku, pozadí a obrazovku připojení najdeš v panelu nastavení v části **Značka a obrazovky**. Přílohy před kvízem a po kvízu přidáš přímo v kvízu, na jeho začátku a konci.
 
 📘 Technické podrobnosti a doporučení najdeš v [průvodci přílohami](../editor/006-attachments.md).
 
@@ -65,7 +65,7 @@ Volitelná nastavení pro přizpůsobení hry a viditelnosti:
   > ⚠️ Nedoporučuje se při přípravě na [QuizWitz Live](../quizmaster/001-introduction.md)
 - **Povolit hodnocení** - Umožní hráčům ohodnotit každou otázku po kole
 - **Povolit komentáře** - Povolit zpětnou vazbu po zveřejnění
-- **Konec začátku, když všichni odpověděli** - Pokud je zapnuto, hra přeskočí dál, jakmile odpověděli všichni hráči
+- **Ukončit dříve, když všichni odpověděli** - Pokud je zapnuto, hra přeskočí dál, jakmile odpověděli všichni hráči
   > ⏱️ Doporučeno při použití **bodování podle času**
 
 ---

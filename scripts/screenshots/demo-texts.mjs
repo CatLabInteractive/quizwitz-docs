@@ -9,11 +9,11 @@ const rows = {
 	es: ['Quiz Un mundo hermoso', 'La humanidad', '¿Cuál es la construcción más alta del mundo?', 'El gran quiz de QuizWitz', 'Tutorial del tema Emerald', 'Ronda 1', 'Ejemplo de QuizWitz Live', 'Perfil de demostración'],
 	hi: ['खूबसूरत दुनिया क्विज़', 'मानवता', 'दुनिया की सबसे ऊँची मानव निर्मित संरचना कौन सी है?', 'सबसे बड़ा QuizWitz क्विज़', 'Emerald थीम ट्यूटोरियल', 'राउंड 1', 'QuizWitz Live उदाहरण', 'डेमो प्रोफ़ाइल'],
 	it: ['Quiz Mondo meraviglioso', 'L\'umanità', 'Qual è la costruzione più alta del mondo?', 'Il più grande quiz QuizWitz', 'Tutorial del tema Emerald', 'Round 1', 'Esempio QuizWitz Live', 'Profilo demo'],
-	pt: ['Quiz Mundo maravilhoso', 'A humanidade', 'Qual é a construção mais alta do mundo?', 'O maior quiz QuizWitz', 'Tutorial do tema Emerald', 'Ronda 1', 'Exemplo QuizWitz Live', 'Perfil de demonstração'],
+	pt: ['Quiz Mundo maravilhoso', 'A humanidade', 'Qual é a construção mais alta do mundo?', 'O maior quiz QuizWitz', 'Tutorial Emerald', 'Ronda 1', 'Exemplo QuizWitz Live', 'Perfil de demonstração'],
 	bg: ['Куиз Красив свят', 'Човечеството', 'Коя е най-високата постройка в света?', 'Най-големият QuizWitz куиз', 'Урок за темата Emerald', 'Рунд 1', 'Пример за QuizWitz Live', 'Демо профил'],
 	cs: ['Kvíz Krásný svět', 'Lidstvo', 'Která stavba je nejvyšší na světě?', 'Největší kvíz QuizWitz', 'Návod k motivu Emerald', 'Kolo 1', 'Ukázka QuizWitz Live', 'Ukázkový profil'],
 	da: ['Smukke verden-quiz', 'Menneskeheden', 'Hvad er verdens højeste bygningsværk?', 'Den største QuizWitz-quiz', 'Guide til Emerald-temaet', 'Runde 1', 'QuizWitz Live-eksempel', 'Demoprofil'],
-	de: ['Quiz Schöne Welt', 'Die Menschheit', 'Was ist das höchste Bauwerk der Welt?', 'Das größte QuizWitz-Quiz', 'Anleitung zum Emerald-Theme', 'Runde 1', 'QuizWitz Live Beispiel', 'Demoprofil'],
+	de: ['Quiz Schöne Welt', 'Die Menschheit', 'Was ist das höchste Bauwerk der Welt?', 'Das größte QuizWitz-Quiz', 'Emerald-Anleitung', 'Runde 1', 'QuizWitz Live Beispiel', 'Demoprofil'],
 	el: ['Κουίζ Όμορφος κόσμος', 'Η ανθρωπότητα', 'Ποια είναι η ψηλότερη κατασκευή στον κόσμο;', 'Το μεγαλύτερο κουίζ QuizWitz', 'Οδηγός θέματος Emerald', 'Γύρος 1', 'Παράδειγμα QuizWitz Live', 'Προφίλ επίδειξης'],
 	fi: ['Kaunis maailma -visa', 'Ihmiskunta', 'Mikä on maailman korkein rakennelma?', 'Suurin QuizWitz-visa', 'Emerald-teeman opas', 'Kierros 1', 'QuizWitz Live -esimerkki', 'Demoprofiili'],
 	hu: ['Gyönyörű világ kvíz', 'Az emberiség', 'Melyik a világ legmagasabb építménye?', 'A legnagyobb QuizWitz kvíz', 'Emerald téma útmutató', '1. forduló', 'QuizWitz Live példa', 'Demóprofil'],
@@ -23,7 +23,7 @@ const rows = {
 	sk: ['Kvíz Krásny svet', 'Ľudstvo', 'Ktorá stavba je najvyššia na svete?', 'Najväčší kvíz QuizWitz', 'Návod k téme Emerald', 'Kolo 1', 'Ukážka QuizWitz Live', 'Ukážkový profil'],
 	sv: ['Vackra världen-quiz', 'Mänskligheten', 'Vilket är världens högsta byggnadsverk?', 'Det största QuizWitz-quizet', 'Guide till Emerald-temat', 'Runda 1', 'QuizWitz Live-exempel', 'Demoprofil'],
 	tr: ['Güzel Dünya Quizi', 'İnsanlık', 'Dünyanın en yüksek yapısı hangisidir?', 'En büyük QuizWitz quizi', 'Emerald teması rehberi', 'Tur 1', 'QuizWitz Live örneği', 'Demo profili'],
-	uk: ['Квіз Прекрасний світ', 'Людство', 'Яка найвища споруда у світі?', 'Найбільший квіз QuizWitz', 'Посібник з теми Emerald', 'Раунд 1', 'Приклад QuizWitz Live', 'Демопрофіль'],
+	uk: ['Квіз Прекрасний світ', 'Людство', 'Яка найвища споруда у світі?', 'Найбільший квіз QuizWitz', 'Тема Emerald', 'Раунд 1', 'Приклад QuizWitz Live', 'Демопрофіль'],
 };
 
 export function demoTexts(lang) {

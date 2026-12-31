@@ -26,9 +26,9 @@ Egy kör beállításainak konfigurálásához kattints a **+ Beállítás** gom
 A legtöbb körtípusnál a következő beállítások érhetők el:
 
 - **Kérdések korlátozása** - A fordulót egy adott számú kérdésre korlátozza
-- **Véletlenszerű kérdésrend** - Összekeveri a kérdések sorrendjét a fordulón belül
-- **Kör bevezetőjének megjelenítése** - Animált címet jelenít meg a forduló kezdete előtt
-- **Forduló záró és részeredmények megjelenítése** - Felfedi a rangsort a forduló végén
+- **Véletlenszerű kérdéssorrend** - Összekeveri a kérdések sorrendjét a fordulón belül
+- **Forduló bevezetőjének megjelenítése** - Animált címet jelenít meg a forduló kezdete előtt
+- **Forduló zárásának és a részeredményeknek a megjelenítése** - Felfedi a rangsort a forduló végén
 - **Minden visszajelzés csoportosítása** - A kérdések visszajelzéseit egy blokkban gyűjti össze a forduló vége után
 - **Minden visszajelzés megjelenítése a végén** - A kérdések visszajelzését a forduló végéig késlelteti
 - **Azonnali visszajelzés kényszerítése** - Azonnali visszajelzést biztosít
@@ -58,7 +58,7 @@ Ezeket a pontozási beállításokat a kör szerkesztésekor a körbeállításo
 
 ## 💬 Forduló magyarázata
 
-Egyes fordulótípusok és pontozási beállítások az első kérdés előtt rövid magyarázatot jelenítenek meg a játékképernyőn, például *„Folytatólagosan helyesen válaszolj, hogy magasabb szintekre juss, és bónuszpontokat kapj.”*, ha a forduló Strike pontozást használ. Kattints a forduló elején a **+ Kör magyarázata** gombra, hogy ezt a szöveget a sajátodra cseréld. Egy hagyományos Trivia forduló magyarázatára is használhatod, amelynek alapértelmezés szerint nincs magyarázata.
+Egyes fordulótípusok és pontozási beállítások az első kérdés előtt rövid magyarázatot jelenítenek meg a játékképernyőn, például *„Folytatólagosan helyesen válaszolj, hogy magasabb szintekre juss, és bónuszpontokat kapj.”*, ha a forduló Strike pontozást használ. Kattints a forduló elején a **+ Forduló magyarázata** gombra, hogy ezt a szöveget a sajátodra cseréld. Egy hagyományos Trivia forduló magyarázatára is használhatod, amelynek alapértelmezés szerint nincs magyarázata.
 
 - Hagyd üresen a mezőt, ha a fordulótípus alapértelmezett magyarázatát szeretnéd megtartani.
 - Ha el szeretnéd rejteni az alapértelmezett magyarázatot, vedd ki a pipát a **Forduló magyarázatának megjelenítése** elől a forduló nyitásában. Ez a lehetőség csak akkor jelenik meg, ha a fordulótípusnak vagy a pontozási módnak van alapértelmezett magyarázata. A saját forduló-magyarázatod mindig megjelenik.

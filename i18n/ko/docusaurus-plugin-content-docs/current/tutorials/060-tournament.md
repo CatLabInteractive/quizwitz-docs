@@ -37,7 +37,7 @@ title: 토너먼트
 
    ![‘퀴즈 시작’ 메뉴 스크린샷](/images/tutorials/tournament/tournament-start.png)
 
-2. 팝업에서 **토너먼트** 게임 모드를 선택하고 **이 설정으로 플레이 링크 만들기**를 클릭합니다.
+2. 팝업에서 **토너먼트 모드** 게임 모드를 선택하고 **이 설정으로 플레이 링크 만들기**를 클릭합니다.
 
    ![‘고급 게임 옵션’ 메뉴 스크린샷](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

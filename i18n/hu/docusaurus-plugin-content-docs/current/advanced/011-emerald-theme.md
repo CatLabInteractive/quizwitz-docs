@@ -25,13 +25,13 @@ A kvízszerkesztőben kattints a **Beállítások** gombra, és a **Téma** rés
 
 ### Kvíz mellékletei
 
-A játék kinézetét és hangulatát messze a legegyszerűbben úgy változtathatod meg, ha képeket csatolsz a kvízedhez. Nyisd meg a **Beállítások** panelt, és görgess le a **Branding és képernyők** szakaszhoz. Itt olyan képeket tölthetsz fel, amelyeket háttérként, klienslogóként, csatlakozási és várakozási képernyőként (konferencia- és élő kvízekhez), valamint más célokra használhatsz.
+A játék kinézetét és hangulatát messze a legegyszerűbben úgy változtathatod meg, ha képeket csatolsz a kvízedhez. Nyisd meg a **Beállítások** panelt, és görgess le a **Arculat és képernyők** szakaszhoz. Itt olyan képeket tölthetsz fel, amelyeket háttérként, klienslogóként, csatlakozási és várakozási képernyőként (konferencia- és élő kvízekhez), valamint más célokra használhatsz.
 
 ![Képernyőkép a kvíz mellékleteiről](/images/emerald/quiz-attachments.png)
 
 ### Forduló mellékletei
 
-Olyan képeket vagy videókat is feltölthetsz, amelyek a játék előtt és után lesznek lejátszva. Ez a fordulókra is igaz: keress egy képet, amelyet fordulóbevezetőként szeretnél használni, menj a **fordulóbeállításokhoz**, kapcsold ki a **Fordulóbevezető megjelenítése** opciót az alapértelmezett fordulóbevezető elrejtéséhez, majd töltsd fel a képedet vagy videódat a **Megjelenítés a forduló előtt** résznél. Amikor a forduló elindul, az alapértelmezett bevezető helyett a kép vagy videó jelenik meg.
+Olyan képeket vagy videókat is feltölthetsz, amelyek a játék előtt és után lesznek lejátszva. Ez a fordulókra is igaz: keress egy képet, amelyet fordulóbevezetőként szeretnél használni, menj a **forduló beállításaihoz**, kapcsold ki a **Forduló bevezetőjének megjelenítése** opciót az alapértelmezett fordulóbevezető elrejtéséhez, majd töltsd fel a képedet vagy videódat a **Megjelenítés a forduló előtt** résznél. Amikor a forduló elindul, az alapértelmezett bevezető helyett a kép vagy videó jelenik meg.
 
 ![Képernyőkép a forduló mellékleteiről](/images/emerald/round-settings.png)
 
@@ -51,7 +51,7 @@ A játékban minden zene lecserélhető mellékletekkel is. A **kérdés közben
 
 ## Emerald témamódosítók
 
-A mellékletek mellett **query paraméterekkel** is alakíthatod az Emerald témát. Ezek olyan paraméterek, amelyeket hozzáadhatsz a **haladó játékbeállítások** URL-jéhez - és megváltoztatják a téma kinézetét.
+A mellékletek mellett **query paraméterekkel** is alakíthatod az Emerald témát. Ezek olyan paraméterek, amelyeket hozzáadhatsz a **speciális játékbeállítások** URL-jéhez - és megváltoztatják a téma kinézetét.
 
 Ehhez egy példakvízzel kezdünk (mellékletek nélkül):  
 https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default
@@ -118,7 +118,7 @@ A gombhoz mentett kvíz és Premium kell, és számítógépen működik: a tém
 
 ### A módosítók mentése a kvízbe
 
-Nem kell minden linkhez kézzel hozzáadnod a paramétereket. Nyisd meg a kvízszerkesztőben a **Haladó játékbeállítások** (a **Játék** gomb melletti menüben) ablakot, bontsd ki a **Speciális játékbeállítások** részt, illeszd be a paramétereket (a kezdő kérdőjel nélkül, például `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) a **nyers lekérdezési karakterlánc** mezőbe, majd kattints a **Beállítások mentése a quizbe** gombra. Ettől kezdve a kvíz minden játék- és megosztási linkje tartalmazza őket.
+Nem kell minden linkhez kézzel hozzáadnod a paramétereket. Nyisd meg a kvízszerkesztőben a **Haladó játékbeállítások** (a **Játék** gomb melletti menüben) ablakot, bontsd ki a **Speciális játékbeállítások** részt, illeszd be a paramétereket (a kezdő kérdőjel nélkül, például `backgroundColor=ff1b6b-45caff&accentColor=00ff87`) a **nyers lekérdezési karakterlánc** mezőbe, majd kattints a **Beállítások mentése a kvízbe** gombra. Ettől kezdve a kvíz minden játék- és megosztási linkje tartalmazza őket.
 
 A QuizWitz AI-asszisztens ezt is megteheti helyetted: kérd meg, hogy változtassa meg a kvízed háttérszínét, és átállítja a kvízt az Emerald témára, majd elmenti a módosítókat.
 

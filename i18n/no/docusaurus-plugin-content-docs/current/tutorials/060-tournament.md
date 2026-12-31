@@ -37,7 +37,7 @@ Turneringer kan bare startes fra **Avanserte spillinnstillinger**.
 
    ![Et skjermbilde av menyen «Start quizen»](/images/tutorials/tournament/tournament-start.png)
 
-2. Velg spillmodusen **Turnering** i popup-vinduet og klikk på **Lag spillelenke med disse innstillingene**.
+2. Velg spillmodusen **Turneringsmodus** i popup-vinduet og klikk på **Lag spillelenke med disse innstillingene**.
 
    ![Et skjermbilde av menyen «Avanserte spillalternativer»](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

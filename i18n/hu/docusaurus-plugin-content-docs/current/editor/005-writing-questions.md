@@ -23,7 +23,7 @@ Kattints a kérdés bal felső sarkában lévő **fogaskerék ikonra** a teljes 
 
 ### 🎮 Mód és pontozás
 
-- **Kérdéstípus** - Válaszd ki, hogyan játsszák le a kérdést (pl. feleletválasztós, nyílt válasz, puzzle)  
+- **Kérdés típusa** - Válaszd ki, hogyan játsszák le a kérdést (pl. feleletválasztós, nyílt válasz, puzzle)  
   → Tudj meg többet a [kérdéstípusokról](../question-types/000-question-types.md)
 - **Pontok** - Állítsd be, hány pontot ér egy helyes válasz
 - **Kérdés időzítője** - Állítsd be az időkorlátot a csúszkával

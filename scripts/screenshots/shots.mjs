@@ -4,6 +4,7 @@
 //   path       page of the app (default: the quiz editor)
 //   quiz       (data) => the quiz to open, see demoData() in api.mjs
 //   width, height, scale   size of the browser window, and pixels per CSS pixel
+//   wider      { lang: width } for languages whose site menu does not fit in `width`
 //   act        (page) => clicks that bring the page in the right state
 //   crop       (page) => { x, y, width, height } in CSS pixels (default: the window)
 //   highlight  (page) => the element that gets an outline
@@ -48,9 +49,9 @@ const emeraldQuiz = (options) => (data) => data.quiz({ name: data.text.emerald, 
 export const shots = [
 	{ file: 'quiz-playlinks.png', ...editor, height: 560, act: openPlayMenu, highlight: playMenu, color: PINK },
 	{
-		file: 'start-quizwitz-pro.png', ...editor, width: 1180, height: 640, act: openPlayMenu,
+		file: 'start-quizwitz-pro.png', ...editor, width: 1180, height: 640, wider: { bg: 1240 }, act: openPlayMenu,
 		// The menu grows to the left when its labels are longer.
-		crop: async (page) => { const { x } = await playMenu(page).boundingBox(); const left = Math.min(420, x - 60); return { x: left, y: 0, width: 1180 - left, height: 640 }; },
+		crop: async (page) => { const { x } = await playMenu(page).boundingBox(); const { width } = page.viewportSize(); const left = Math.min(width - 760, x - 60); return { x: left, y: 0, width: width - left, height: 640 }; },
 		highlight: (page) => test(page, 'play'),
 	},
 	{ file: 'open-quiz-options.png', ...editor, highlight: (page) => test(page, 'chrome-setup') },
@@ -62,7 +63,7 @@ export const shots = [
 	},
 	{ file: 'open-round-options.png', ...editor, highlight: addRoundSetting },
 	// Taller than the others: the menu must fit below its button in every language.
-	{ file: 'round-options.png', ...editor, height: 760, act: async (page) => { await scrollTo('app-round-card', 90)(page); await page.waitForTimeout(600); await addRoundSetting(page).click(); } },
+	{ file: 'round-options.png', ...editor, height: 800, act: async (page) => { await scrollTo('app-round-card', 90)(page); await page.waitForTimeout(600); await addRoundSetting(page).click(); } },
 	{
 		file: 'question-attachments.png', ...editor,
 		act: async (page) => { await page.locator('app-question-card button').first().click(); await page.waitForTimeout(500); await scrollTo('app-question-card', 125)(page); },
@@ -75,9 +76,9 @@ export const shots = [
 		crop: (page) => around([page.locator('.setup-branding').last()], { left: 12, right: 8, top: 10 }),
 	},
 	{
-		file: 'tutorials/tournament/tournament-start.png', width: 1180, height: 640, scale: 1.25, quiz: tournamentQuiz({ quizmaster: false }),
+		file: 'tutorials/tournament/tournament-start.png', width: 1180, height: 640, wider: { bg: 1240 }, scale: 1.25, quiz: tournamentQuiz({ quizmaster: false }),
 		act: async (page) => { await openPlayMenu(page); await test(page, 'share').hover(); },
-		crop: async (page) => { const box = await playMenu(page).boundingBox(); const left = Math.min(715, box.x - 23); return { x: left, y: 68, width: 1180 - left, height: Math.max(434, box.y + box.height + 16 - 68) }; },
+		crop: async (page) => { const box = await playMenu(page).boundingBox(); const { width } = page.viewportSize(); const left = Math.min(width - 465, box.x - 23); return { x: left, y: 68, width: width - left, height: Math.max(434, box.y + box.height + 16 - 68) }; },
 		keepMouse: true,
 	},
 	{ file: 'tutorials/tournament/tournament-advanced-game-settings.png', width: 1200, height: 1900, scale: 1.15, quiz: tournamentQuiz(), act: advancedSettings('leaderboard'), crop: (page) => dialog(page).boundingBox() },

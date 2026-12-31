@@ -18,7 +18,7 @@ The script starts the app, renders all images, compresses them and stops the app
 | Option | Meaning |
 | --- | --- |
 | `--app <folder>` | The `quizwitz-social` checkout. The default is `../quizwitz-social` next to this repository, or `$QUIZWITZ_SOCIAL`. |
-| `--lang nl,fr` | Only these languages. `all` also renders the languages that the app does not support yet. |
+| `--lang nl,fr` | Only these languages. The default is all languages in `PUBLISHED`. `all` also renders the languages in `UNSUPPORTED`. |
 | `--shot quiz-options` | Only the images with this text in their file name. |
 | `--jobs 8` | Number of browser pages at the same time. The default is 5. |
 | `--port 4300` | Port of the app. |
@@ -31,15 +31,17 @@ Look at every new image before you commit it.
 | --- | --- |
 | English | `assets/images/` |
 | Languages in `PUBLISHED` | `i18n/<lang>/assets/images/` |
-| Languages in `UNSUPPORTED` | `scripts/screenshots/out/<lang>/` (not in git) |
+| Languages in `UNSUPPORTED` (none now) | `scripts/screenshots/out/<lang>/` (not in git) |
 
 Pages in all languages use the same path, for example `/images/quiz-options.png`. The site build looks in `i18n/<lang>/assets/` first and then in `assets/`. A page without a translated image shows the English one.
 
 ## Add a language
 
-The app shows English for a language that `getLocale()` in `src/localesniffer.ts` of `quizwitz-social` does not list. Readers must see the same language in the docs as in the app, so these languages keep the English images.
+The app supports all 20 languages of the docs, and all of them are in `PUBLISHED` in `languages.mjs`.
 
-When the app supports a language, move it from `UNSUPPORTED` to `PUBLISHED` in `languages.mjs`. Then run the script with `--lang <lang>`. The script stops with an error if the app still shows English.
+When the docs get a new language, add its demo texts to `demo-texts.mjs`. The app shows English for a language that `getLocale()` in `src/localesniffer.ts` of `quizwitz-social` does not list. Put such a language in `UNSUPPORTED`, so that its pages keep the English images.
+
+When the app supports the language, put it in `PUBLISHED`. Then run the script with `--lang <lang>`. The script stops with an error if the app still shows English. It also reports a failed image when a text that the app can translate is still in English.
 
 ## Change or add an image
 

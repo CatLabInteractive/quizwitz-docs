@@ -70,7 +70,7 @@ Husk å:
 
 Menyen med tre prikker ytterst i linjen inneholder resten: visningene **Bygg** og **Skriv**, teamaktiviteten og alternativene for å duplisere eller slette quizen.
 
-> 📢 For å kunne publisere en quiz må den inneholde **minst 14 spørsmål**. Når den er publisert, blir den tilgjengelig for fellesskapet - men du kan avpublisere den senere om nødvendig. Etter publisering viser knappen **Publiser** teksten **Publisert**, eller at quizen er til gjennomgang. Klikk på den for å finne **Avpubliser**.
+> 📢 For å kunne publisere en quiz må den inneholde **minst 14 spørsmål**. Når den er publisert, blir den tilgjengelig for fellesskapet - men du kan avpublisere den senere om nødvendig. Etter publisering viser knappen **Publiser** teksten **Publisert**, eller **Under vurdering** mens quizen venter på vurdering. Klikk på den for å finne **Avpubliser**.
 
 > 📝 **Publisering er helt valgfritt.** Du kan spille alle quizer og Round-Abouts privat uten å publisere dem. Dette er fint til personlig bruk, testing eller private arrangementer.
 

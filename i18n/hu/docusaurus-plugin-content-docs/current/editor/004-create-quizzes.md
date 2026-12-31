@@ -70,7 +70,7 @@ A fejlécben **Mentve** vagy **Nem mentett változtatások** látható. A menté
 
 A fejléc végén lévő hárompontos menüben van minden más: a **Felépítés** és **Írás** nézet, a csapattevékenység, valamint a kvíz duplikálása és törlése.
 
-> 📢 Egy kvíz közzétételéhez **legalább 14 kérdést** kell tartalmaznia. Miután közzétetted, elérhetővé válik a közösség számára - de később visszavonhatod a közzétételt, ha szükséges. Közzététel után a **Közzététel** gombon **Közzétéve** látható, vagy az, hogy a kvíz ellenőrzés alatt áll. Kattints rá, és megtalálod a **Közzététel visszavonása** lehetőséget.
+> 📢 Egy kvíz közzétételéhez **legalább 14 kérdést** kell tartalmaznia. Miután közzétetted, elérhetővé válik a közösség számára - de később visszavonhatod a közzétételt, ha szükséges. Közzététel után a **Közzététel** gombon **Közzétéve** látható, vagy **Ellenőrzés alatt**, amíg a kvíz ellenőrzésre vár. Kattints rá, és megtalálod a **Közzététel visszavonása** lehetőséget.
 
 > 📝 **A közzététel teljesen opcionális.** Bármelyik kvízt vagy Round-About elemet játszhatod privátban, közzététel nélkül. Ez nagyszerű személyes használatra, teszteléshez vagy privát eseményekhez.
 

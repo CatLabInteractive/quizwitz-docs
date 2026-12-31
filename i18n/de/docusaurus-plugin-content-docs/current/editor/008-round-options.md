@@ -29,8 +29,8 @@ Die folgenden Optionen sind für die meisten Rundentypen verfügbar:
 - **Zufällige Fragenreihenfolge** - Mische die Reihenfolge der Fragen innerhalb der Runde
 - **Runden-Intro anzeigen** - Zeige einen animierten Titel vor Beginn der Runde an
 - **Runden-Outro und Zwischenstände anzeigen** - Zeige Ranglisten am Ende der Runde an
-- **Alle Feedback gruppieren** - Sammle das Feedback zu den Fragen in einem Block nach Ende der Runde
-- **Alle Rückmeldungen am Ende anzeigen** - Verzögere das Feedback zu den Fragen bis zum Ende der Runde
+- **Gesamtes Feedback gruppieren** - Sammle das Feedback zu den Fragen in einem Block nach Ende der Runde
+- **Gesamtes Feedback am Ende anzeigen** - Verzögere das Feedback zu den Fragen bis zum Ende der Runde
 - **Sofortiges Feedback erzwingen** - Sofortiges Feedback sicherstellen
   > ⚠️ Dies gilt nur für Rundentypen und Fragearten, bei denen das Feedback sonst verzögert wäre, wie zum Beispiel bei offenen Fragen oder Blitzrunden.
 

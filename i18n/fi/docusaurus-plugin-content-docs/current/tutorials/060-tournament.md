@@ -37,7 +37,7 @@ Turnauksen voi aloittaa vain kohdasta **Pelin lisäasetukset**.
 
    ![Kuvakaappaus ”Aloita visa” -valikosta](/images/tutorials/tournament/tournament-start.png)
 
-2. Valitse ponnahdusikkunassa pelitilaksi **Turnaus** ja napsauta **Luo pelilinkki näillä asetuksilla**.
+2. Valitse ponnahdusikkunassa pelitilaksi **Turnaustila** ja napsauta **Luo pelilinkki näillä asetuksilla**.
 
    ![Kuvakaappaus ”Pelin lisäasetukset” -valikosta](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

@@ -25,7 +25,7 @@ Hogy izgalmas maradjon, legyen sok kérdésed - elég ahhoz, hogy véletlenszer�
 
 1. **Válaszd a „Kvíz” lehetőséget** a Létrehozás menüben, és adj nevet a kvízednek. Állítsd be a megfelelő nyelvet.
 2. **Adj hozzá 3 kört**, és nevezd el őket (például: 1. kör, 2. kör, 3. kör).
-3. A **Kör beállításaiban** (fogaskerék ikon) kapcsold be a **„Csak x kérdés megjelenítése”** opciót, és állítsd a számot 5-re.  
+3. A **Forduló beállításaiban** (fogaskerék ikon) kapcsold be a **„Csak x kérdés megjelenítése”** opciót, és állítsd a számot 5-re.  
    Kapcsold be a **„Véletlenszerű kérdéssorrend”** opciót is - különben a játék mindig az első 5 kérdést választja ki.  
    Ismételd meg minden körnél.
 
@@ -62,11 +62,11 @@ A játék vége után az Enter megnyomásával rögtön visszajutsz a csatlakoz�
 ## ⚙️ Haladó játékbeállítások
 
 Több irányítást szeretnél?  
-Válaszd a **Haladó játékbeállítások** lehetőséget, majd a módválasztóban a **Konferenciamódot**.  
+Válaszd a **Haladó játékbeállítások** lehetőséget, majd a módválasztóban a **Konferencia módot**.  
 Egy egyedi linket kapsz az összes kiválasztott beállításoddal.
 
 - **Játékosok e-mail-címének kérése:**  
-  Gyűjts látogatói e-mail-címeket a standodhoz! Ha ezt bekapcsolod, mindenképp állítsd be az **Adatvédelmi irányelvek URL-címét** is.
+  Gyűjts látogatói e-mail-címeket a standodhoz! Ha ezt bekapcsolod, mindenképp állítsd be az **Adatvédelmi irányelvek URL-jét** is.
 - Amikor a speciális beállítások linkjén keresztül indítasz játékot, előfordulhat, hogy indulás előtt be kell jelentkezned - ez ellenőrzi a tartalmaidat és a licenceidet.
 
 ![Képernyőkép a speciális játékbeállításokról](/images/tutorials/conference/advanced_game_settings.png)

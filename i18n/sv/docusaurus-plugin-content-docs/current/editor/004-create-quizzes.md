@@ -70,7 +70,7 @@ Högst upp i redigeraren står det **Sparat** eller **Osparade ändringar**. Kli
 
 Menyn med tre punkter längst ut i raden innehåller resten: vyerna **Bygg** och **Skriv**, teamaktiviteten och alternativen för att duplicera eller ta bort quizet.
 
-> 📢 För att publicera ett quiz måste det innehålla **minst 14 frågor**. När det har publicerats blir det tillgängligt för communityn - men du kan avpublicera det senare om det behövs. Efter publiceringen visar knappen **Publicera** texten **Publicerad**, eller att quizet granskas. Klicka på den för att hitta **Avpublicera**.
+> 📢 För att publicera ett quiz måste det innehålla **minst 14 frågor**. När det har publicerats blir det tillgängligt för communityn - men du kan avpublicera det senare om det behövs. Efter publiceringen visar knappen **Publicera** texten **Publicerad**, eller **Under granskning** medan quizet väntar på granskning. Klicka på den för att hitta **Avpublicera**.
 
 > 📝 **Det är helt valfritt att publicera.** Du kan spela vilket quiz eller vilken Round-About som helst privat utan att publicera. Det är perfekt för personligt bruk, tester eller privata evenemang.
 

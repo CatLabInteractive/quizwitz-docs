@@ -66,7 +66,7 @@ Wähle **Erweiterte Spieleinstellungen** und wähle **Konferenzmodus** im Modus-
 Du erhältst einen einzigartigen Link mit all deinen gewählten Optionen.
 
 - **Frage nach der E-Mail der Spieler:**  
-  Erfasse E-Mails von Besuchern für deinen Messestand! Wenn du das aktivierst, stelle unbedingt auch deine **Datenschutzerklärung-URL** ein.
+  Erfasse E-Mails von Besuchern für deinen Messestand! Wenn du das aktivierst, stelle unbedingt auch deine **URL der Datenschutzerklärung** ein.
 - Beim Starten eines Spiels über den erweiterten Link wirst du eventuell aufgefordert, dich einzuloggen - das prüft deinen Inhalt und deine Lizenzen.
 
 ![Screenshot der erweiterten Spieleinstellungen](/images/tutorials/conference/advanced_game_settings.png)

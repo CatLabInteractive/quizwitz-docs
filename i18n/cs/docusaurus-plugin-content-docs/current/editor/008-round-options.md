@@ -27,8 +27,8 @@ Pro většinu typů kol jsou dostupné tyhle možnosti:
 
 - **Omezit otázky** - Omezí kolo na konkrétní počet otázek
 - **Náhodné pořadí otázek** - Zamíchá pořadí otázek v rámci kola
-- **Zobrazit intro kola** - Před začátkem kola zobrazí animovaný název
-- **Zobrazit závěr kola (průběžné skóre)** - Na konci kola odhalí pořadí
+- **Zobrazit úvod kola** - Před začátkem kola zobrazí animovaný název
+- **Zobrazit závěr kola a průběžné skóre** - Na konci kola odhalí pořadí
 - **Seskupit veškerou zpětnou vazbu** - Po skončení kola shromáždí zpětnou vazbu k otázkám do jednoho bloku
 - **Zobrazit veškerou zpětnou vazbu na konci** - Odloží zpětnou vazbu k otázkám až do konce kola
 - **Vynutit okamžitou zpětnou vazbu** - Zajistí okamžitou zpětnou vazbu

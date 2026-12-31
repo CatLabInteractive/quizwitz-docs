@@ -95,13 +95,35 @@ async function annotate(page, shot) {
 	if (shot.arrow) await draw(shot.arrow(page), 'arrow');
 }
 
+/** Visible texts that the app can translate, but that are still in English. */
+async function englishTexts(page, lang) {
+	if (lang === 'en') return [];
+	const texts = JSON.parse(readFileSync(join(appDir, 'src/assets/i18n', `${lang}.json`)));
+	const lower = (text) => text.trim().toLowerCase();
+	const translated = new Set(Object.values(texts).map(lower));
+	const english = new Set(Object.keys(texts).map(lower).filter((text) => !translated.has(text)));
+	english.delete(lang); // the language code on the page
+	const visible = await page.evaluate(() => {
+		const found = [];
+		const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+		while (walker.nextNode()) {
+			const parent = walker.currentNode.parentElement;
+			// The name of an icon is text too.
+			if (walker.currentNode.data.trim() && parent.getClientRects().length && !parent.closest('mat-icon, script, style')) found.push(walker.currentNode.data.trim());
+		}
+		return found;
+	});
+	return [...new Set(visible.filter((text) => english.has(lower(text))))];
+}
+
 async function render(browser, lang, shot) {
 	const data = demoData(appDir, lang);
-	const context = await browser.newContext({ viewport: { width: shot.width, height: shot.height }, deviceScaleFactor: shot.scale, locale: 'en-US', serviceWorkers: 'block', reducedMotion: 'reduce' });
+	const context = await browser.newContext({ viewport: { width: shot.wider?.[lang] ?? shot.width, height: shot.height }, deviceScaleFactor: shot.scale, locale: 'en-US', serviceWorkers: 'block', reducedMotion: 'reduce' });
 	try {
 		await context.addInitScript(() => { try { localStorage.setItem('access_token', 'demo'); /* no first-visit hint */ localStorage.setItem('ai-assistant.opened', '1'); } catch { /* opaque page */ } });
 		await context.addCookies([{ name: 'language', value: lang, url: base }]);
-		const missed = await stubApi(context, base, data, shot.quiz ? shot.quiz(data) : data.quiz());
+		const textsLoaded = context.waitForEvent('response', { predicate: (response) => response.url().includes(`/assets/i18n/${UNSUPPORTED.includes(lang) ? 'en' : lang}.json`), timeout: 45000 }).then((response) => response.finished()).then(() => new Promise((done) => { setTimeout(done, 300); })).catch(() => {});
+		const missed = await stubApi(context, base, data, shot.quiz ? shot.quiz(data) : data.quiz(), textsLoaded);
 		// The app shows English for these, so give it their texts under the English name.
 		if (UNSUPPORTED.includes(lang)) {
 			await context.route('**/assets/i18n/en.json*', (route) => route.fulfill({ contentType: 'application/json', body: readFileSync(join(appDir, 'src/assets/i18n', `${lang}.json`)) }));
@@ -119,6 +141,8 @@ async function render(browser, lang, shot) {
 		await annotate(page, shot);
 		const broken = await page.evaluate(() => [...document.images].filter((img) => img.complete && !img.naturalWidth && img.getClientRects().length).map((img) => img.src));
 		if (broken.length) throw new Error(`broken image: ${broken}`);
+		const english = await englishTexts(page, lang);
+		if (english.length) throw new Error(`these texts are still in English: ${english.join(', ')}`);
 		const png = await page.screenshot({ clip: shot.crop ? await shot.crop(page) : undefined });
 		const small = await sharp(png).png({ palette: true, quality: 90, effort: 10 }).toBuffer();
 		const path = target(lang, shot.file);

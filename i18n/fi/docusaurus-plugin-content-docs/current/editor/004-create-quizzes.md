@@ -70,7 +70,7 @@ Yläpalkissa lukee **Tallennettu** tai **Tallentamattomia muutoksia**. Tallenna 
 
 Yläpalkin lopussa olevasta kolmen pisteen valikosta löytyy loput: näkymät **Rakenna** ja **Kirjoita**, tiimin toiminta sekä visan monistaminen ja poistaminen.
 
-> 📢 Visan julkaisemiseksi siinä on oltava **vähintään 14 kysymystä**. Julkaisun jälkeen se on yhteisön käytettävissä - mutta voit tarvittaessa perua julkaisun myöhemmin. Julkaisemisen jälkeen painikkeessa **Julkaise** lukee **Julkaistu**, tai se näyttää, että visa on tarkistettavana. Napsauta sitä, niin löydät valinnan **Peru julkaisu**.
+> 📢 Visan julkaisemiseksi siinä on oltava **vähintään 14 kysymystä**. Julkaisun jälkeen se on yhteisön käytettävissä - mutta voit tarvittaessa perua julkaisun myöhemmin. Julkaisemisen jälkeen painikkeessa **Julkaise** lukee **Julkaistu**, tai **Tarkistettavana**, kun visa odottaa tarkistusta. Napsauta sitä, niin löydät valinnan **Peru julkaisu**.
 
 > 📝 **Julkaiseminen on täysin vapaaehtoista.** Voit pelata mitä tahansa visaa tai Round-Aboutia yksityisesti julkaisematta sitä. Tämä sopii hyvin henkilökohtaiseen käyttöön, testaamiseen tai yksityisiin tapahtumiin.
 
@@ -93,7 +93,7 @@ Kun haluat testata tai pyörittää visaasi, tallenna se ja napsauta editorin yl
 Haluatko simuloida kokonaisen visan läpikäynnin? Käytä edistyneitä testaustyökaluja:
 
 - **Simuloi** - Aja testiläpikäynti boteilla (ilman esitystä)
-- **Simuloi live** - Simuloi kokonainen [QuizWitz Live](../quizmaster/001-introduction.md) -peli boteilla, mukaan lukien visamestarin, tuomariston ja pelaajan näkymät
+- **Simuloi livenä** - Simuloi kokonainen [QuizWitz Live](../quizmaster/001-introduction.md) -peli boteilla, mukaan lukien visamestarin, tuomariston ja pelaajan näkymät
 
 ---
 

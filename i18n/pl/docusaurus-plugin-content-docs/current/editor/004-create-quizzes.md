@@ -70,7 +70,7 @@ Nagłówek pokazuje **Zapisano** lub **Niezapisane zmiany**. Kliknij ten status 
 
 Menu z trzema kropkami na końcu nagłówka zawiera całą resztę: widoki **Twórz** i **Pisz**, aktywność zespołu oraz opcje duplikowania i usuwania quizu.
 
-> 📢 Aby opublikować quiz, musi on zawierać **co najmniej 14 pytań**. Po opublikowaniu staje się dostępny dla społeczności - ale w razie potrzeby możesz później cofnąć publikację. Po opublikowaniu przycisk **Opublikuj** pokazuje **Opublikowane** lub informację, że quiz czeka na sprawdzenie. Kliknij go, aby znaleźć opcję **Cofnij publikację**.
+> 📢 Aby opublikować quiz, musi on zawierać **co najmniej 14 pytań**. Po opublikowaniu staje się dostępny dla społeczności - ale w razie potrzeby możesz później cofnąć publikację. Po opublikowaniu przycisk **Opublikuj** pokazuje **Opublikowane** lub **W weryfikacji**, gdy quiz czeka na weryfikację. Kliknij go, aby znaleźć opcję **Cofnij publikację**.
 
 > 📝 **Publikowanie jest całkowicie opcjonalne.** W każdy quiz lub Round-About możesz grać prywatnie bez publikowania. To świetne rozwiązanie do użytku osobistego, testów lub prywatnych wydarzeń.
 

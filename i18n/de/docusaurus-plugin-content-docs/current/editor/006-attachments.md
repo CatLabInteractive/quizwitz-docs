@@ -44,7 +44,7 @@ Jeder Anhang kann einen Namen und eine optionale Quellenangabe haben:
 
 ## 📱 Auf Spieler-Geräten anzeigen
 
-Bilder, die zwischen den Bildschirmen gezeigt werden - vor oder nach einer Frage, vor oder nach ihrem Feedback und vor oder nach einer Runde - können auch auf den **Geräten der Spieler** angezeigt werden, nicht nur auf dem Spielbildschirm. Aktiviere dazu beim Anhang **Auf Spieler-Geräten anzeigen**.
+Bilder, die zwischen den Bildschirmen gezeigt werden - vor oder nach einer Frage, vor oder nach ihrem Feedback und vor oder nach einer Runde - können auch auf den **Geräten der Spieler** angezeigt werden, nicht nur auf dem Spielbildschirm. Aktiviere dazu beim Anhang **Auf Spielergeräten anzeigen**.
 
 > ℹ️ Das gilt nur für Bilder. Ein Bild im Slot **Während der Frage** wird nie gespiegelt: Die Spieler sehen es auf dem Spielbildschirm. Soll dieses Bild stattdessen den ganzen Spielbildschirm füllen, nutze die **Benutzerdefinierte Ansicht** der Frage (siehe [Fragen schreiben](../editor/005-writing-questions.md)).
 

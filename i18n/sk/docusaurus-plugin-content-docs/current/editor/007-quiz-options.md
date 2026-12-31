@@ -5,7 +5,7 @@ title: Možnosti kvízu
 
 # ⚙️ Možnosti kvízu
 
-Pri vytváraní kvízu klikni v hlavičke editora na **Nastavenia** (ozubené koliesko) a otvorí sa panel nastavení. Tam nastavíš globálne správanie aj možnosti zobrazenia pre **celý kvíz**. Panel zavrieš tlačidlom na zatvorenie, kliknutím mimo panela alebo klávesom Escape.
+Pri vytváraní kvízu klikni v hlavičke editora na **Nastavenia** (ozubené koliesko) a otvorí sa panel **Nastavenia hry**. Tam nastavíš globálne správanie aj možnosti zobrazenia pre **celý kvíz**. Panel zavrieš tlačidlom **Hotovo**, tlačidlom na zatvorenie, kliknutím mimo panela alebo klávesom Escape.
 
 | ![Otvoriť možnosti kvízu](/images/open-quiz-options.png) | ![Možnosti kvízu](/images/quiz-options.png) |
 | :------------------------------------------------------: | :-----------------------------------------: |
@@ -48,7 +48,7 @@ Vylepši svoj kvíz vizuálmi, zvukom alebo videom v konkrétnych slotoch:
 
 🎥 Môžeš použiť naše [hotové inštruktážne videá](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC), ktoré pomôžu hráčom pripojiť sa.
 
-- **Outro počas hry** - (iba zvuk) Prehráva sa cez obrazovku odhalenia víťaza
+- **Počas záveru hry** - (iba zvuk) Prehráva sa cez obrazovku odhalenia víťaza
 
 Logá, čakaciu obrazovku, pozadie a obrazovku pripojenia nájdeš v paneli nastavení v časti **Branding a obrazovky**. Prílohy pred kvízom a po kvíze pridáš priamo v kvíze, na jeho začiatku a konci.
 

@@ -26,7 +26,7 @@ Klikni na **ikonu ozubeného kolieska** v ľavom hornom rohu otázky a otvoríš
 - **Typ otázky** - Vyber, ako sa otázka bude hrať (napr. výber z možností, otvorená odpoveď, puzzle)  
   → Viac sa dozvieš v časti [typy otázok](../question-types/000-question-types.md)
 - **Body** - Nastav, koľko bodov má správna odpoveď hodnotu
-- **Časovač otázky** - Uprav časový limit pomocou posuvníka
+- **Časomiera otázky** - Uprav časový limit pomocou posuvníka
 
 ---
 
@@ -35,7 +35,7 @@ Klikni na **ikonu ozubeného kolieska** v ľavom hornom rohu otázky a otvoríš
 Prispôsob, ako sa otázka správa počas hrania:
 
 - **Bodovanie podľa času** - Odmeň hráčov, ktorí odpovedajú rýchlejšie
-- **Viac správnych odpovedí** - Povoľ viac než jednu platnú možnosť
+- **Viacero správnych odpovedí** - Povoľ viac než jednu platnú možnosť
 - **Náhodné poradie odpovedí** - Zamiešaj možnosti na obrazovke
 - **Zastaviť časovač, keď všetci odpovedali** - Pokračuj hneď, ako sú odoslané všetky odpovede
 - **Zobraziť výsledky otázky** - Zobraz spätnú väzbu po otázke (alebo ju vypni)

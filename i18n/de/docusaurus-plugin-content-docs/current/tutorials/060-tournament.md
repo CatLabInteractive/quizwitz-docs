@@ -37,7 +37,7 @@ Turniere können nur über **Erweiterte Spieleinstellungen** gestartet werden.
 
    ![Ein Screenshot des "Quiz starten"-Menüs](/images/tutorials/tournament/tournament-start.png)
 
-2. Wähle im Popup den Spielmodus **Turnier** und klicke auf **Spiellink mit diesen Einstellungen erstellen**.
+2. Wähle im Popup den Spielmodus **Turniermodus** und klicke auf **Spiellink mit diesen Einstellungen erstellen**.
 
    ![Ein Screenshot des Menüs "Erweiterte Spieloptionen"](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 
