@@ -25,7 +25,7 @@ Kvíz s motivem Emerald si můžeš vyzkoušet [tady](https://play.quizwitz.com/
 
 ### Přílohy kvízu
 
-Zdaleka nejjednodušší způsob, jak změnit vzhled a dojem ze hry, je připojit ke kvízu obrázky. Otevři **Nastavení** a sjeď dolů do sekce **Značka & obrazovky**. Tady můžeš nahrát obrázky, které se použijí jako pozadí, logo klienta, obrazovky připojení a čekací obrazovky (pro konferenční a živé kvízy) a další.
+Zdaleka nejjednodušší způsob, jak změnit vzhled a dojem ze hry, je připojit ke kvízu obrázky. Otevři **Nastavení** a sjeď dolů do sekce **Značka a obrazovky**. Tady můžeš nahrát obrázky, které se použijí jako pozadí, logo klienta, obrazovky připojení a čekací obrazovky (pro konferenční a živé kvízy) a další.
 
 ![Snímek obrazovky příloh kvízu](/images/emerald/quiz-attachments.png)
 

@@ -66,7 +66,7 @@ Choisissez **Paramètres avancés du jeu** et sélectionnez le **mode conférenc
 Vous recevrez un lien unique avec toutes vos options choisies.
 
 - **Demander l'email des joueurs :**  
-  Recueillez les emails des visiteurs de votre stand ! Si vous activez cela, pensez à aussi définir votre **URL de politique de confidentialité**.
+  Recueillez les emails des visiteurs de votre stand ! Si vous activez cela, pensez à aussi définir votre **URL de la politique de confidentialité**.
 - Quand vous lancez une partie via le lien d'options avancées, on peut vous demander de vous connecter avant de commencer - cela vérifie votre contenu et licences.
 
 ![Capture d'écran des paramètres avancés de jeu](/images/tutorials/conference/advanced_game_settings.png)

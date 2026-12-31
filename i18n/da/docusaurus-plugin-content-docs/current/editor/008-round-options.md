@@ -25,13 +25,13 @@ For at indstille en rundes muligheder skal du klikke på **+ Indstilling** i run
 
 Følgende muligheder er tilgængelige for de fleste rundetyper:
 
-- **Vis kun _X_ spørgsmål** - Begrænser runden til et bestemt antal spørgsmål
+- **Begræns antal spørgsmål** - Begrænser runden til et bestemt antal spørgsmål
 - **Tilfældig spørgsmålsrækkefølge** - Bland rækkefølgen af spørgsmål i runden
 - **Vis rundens intro** - Vis en animeret titel, før runden begynder
-- **Vis rundens outro (mellemstand)** - Vis stillingen ved slutningen af runden
-- **Saml al feedback på én skærm** - Saml feedback på spørgsmålene i én blok, når runden er slut
-- **Vis al feedback på spørgsmål i slutningen af runden** - Udskyd feedback på spørgsmålene, til runden er slut
-- **Gennemtving feedback efter hvert enkelt spørgsmål** - Sørg for øjeblikkelig feedback
+- **Vis rundens outro og mellemstand** - Vis stillingen ved slutningen af runden
+- **Saml al feedback** - Saml feedback på spørgsmålene i én blok, når runden er slut
+- **Vis al feedback til sidst** - Udskyd feedback på spørgsmålene, til runden er slut
+- **Gennemtving øjeblikkelig feedback** - Sørg for øjeblikkelig feedback
   > ⚠️ Det har kun virkning i runde- og spørgsmålstyper, hvor feedback ellers ville blive forsinket, f.eks. åbne spørgsmål eller lynrunder.
 
 📘 Se [spørgsmålstyper](../question-types/000-question-types.md) for mere information om timing og opførsel af feedback.

@@ -12,7 +12,7 @@ The rules for working on QuizWitz are kept in the sibling repo `../quizwitz-stra
 
 ## This repo
 
-Docusaurus 3 site for docs.quizwitz.com. English source in `docs/`; translations in `i18n/<lang>/` are maintained in this repo (they left Crowdin on 2026-10-16 to stay under its plan limit). Screenshots live in `assets/images/` and are referenced as `/images/...`.
+Docusaurus 3 site for docs.quizwitz.com. English source in `docs/`; translations in `i18n/<lang>/` are maintained in this repo (they left Crowdin on 2026-10-16 to stay under its plan limit). Screenshots live in `assets/images/` and are referenced as `/images/...`. A file with the same path in `i18n/<lang>/assets/images/` replaces it for that language; without one the page shows the English image. Render the app screenshots with `scripts/screenshots/` (see its README) instead of taking them by hand.
 
 Git workflow: feature branch + pull request to `main`; never push directly to `main`.
 

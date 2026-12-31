@@ -25,13 +25,13 @@ For å konfigurere alternativene for en runde klikker du på **+ Innstilling** i
 
 Følgende alternativer er tilgjengelige for de fleste rundetyper:
 
-- **Vis bare _X_ spørsmål** - Begrenser runden til et bestemt antall spørsmål
+- **Begrens antall spørsmål** - Begrenser runden til et bestemt antall spørsmål
 - **Tilfeldig spørsmålsrekkefølge** - Stokk rekkefølgen på spørsmålene i runden
 - **Vis rundeintro** - Vis en animert tittel før runden begynner
-- **Vis rundeavslutning (mellomstilling)** - Vis rangeringen på slutten av runden
-- **Samle all tilbakemelding på én skjerm** - Samle tilbakemeldingen på spørsmålene i én blokk etter at runden er slutt
-- **Vis all tilbakemelding på spørsmålene på slutten av runden** - Utsett tilbakemeldingen på spørsmålene til runden er slutt
-- **Tving tilbakemelding etter hvert enkelt spørsmål** - Sørg for umiddelbar tilbakemelding
+- **Vis rundeavslutning og mellomstilling** - Vis rangeringen på slutten av runden
+- **Samle all tilbakemelding** - Samle tilbakemeldingen på spørsmålene i én blokk etter at runden er slutt
+- **Vis all tilbakemelding til slutt** - Utsett tilbakemeldingen på spørsmålene til runden er slutt
+- **Tving umiddelbar tilbakemelding** - Sørg for umiddelbar tilbakemelding
   > ⚠️ Dette har bare virkning i runde- og spørsmålstyper der tilbakemeldingen ellers ville blitt utsatt, for eksempel åpne spørsmål eller lynrunder.
 
 📘 Se [spørsmålstyper](../question-types/000-question-types.md) for mer informasjon om timing og oppførsel for tilbakemelding.

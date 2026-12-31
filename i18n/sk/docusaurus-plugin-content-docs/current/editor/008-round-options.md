@@ -25,13 +25,13 @@ Ak chceš nakonfigurovať možnosti kola, klikni na **+ Nastavenie** v paneli ko
 
 Nasledujúce možnosti sú dostupné pre väčšinu typov kôl:
 
-- **Zobraziť iba _X_ otázok** - Obmedzí kolo na konkrétny počet otázok
+- **Obmedziť otázky** - Obmedzí kolo na konkrétny počet otázok
 - **Náhodné poradie otázok** - Zamieša poradie otázok v rámci kola
 - **Zobraziť úvod kola** - Zobrazí animovaný nadpis pred začiatkom kola
-- **Zobraziť záver kola (priebežné skóre)** - Odhalí poradie na konci kola
-- **Zoskupiť všetku spätnú väzbu na jednej obrazovke** - Zhromaždí spätnú väzbu k otázkam do jedného bloku po skončení kola
-- **Zobraziť všetku spätnú väzbu k otázkam na konci kola** - Odloží spätnú väzbu k otázkam až do skončenia kola
-- **Vynútiť spätnú väzbu po každej jednotlivej otázke** - Zabezpečí okamžitú spätnú väzbu
+- **Zobraziť záver kola a priebežné skóre** - Odhalí poradie na konci kola
+- **Zoskupiť všetku spätnú väzbu** - Zhromaždí spätnú väzbu k otázkam do jedného bloku po skončení kola
+- **Zobraziť všetku spätnú väzbu na konci** - Odloží spätnú väzbu k otázkam až do skončenia kola
+- **Vynútiť okamžitú spätnú väzbu** - Zabezpečí okamžitú spätnú väzbu
   > ⚠️ Toto sa prejaví iba pri typoch kôl a otázok, kde by sa spätná väzba inak odložila, napríklad pri otvorených otázkach alebo bleskových kolách.
 
 📘 Viac informácií o načasovaní a správaní spätnej väzby nájdeš v časti [typy otázok](../question-types/000-question-types.md).

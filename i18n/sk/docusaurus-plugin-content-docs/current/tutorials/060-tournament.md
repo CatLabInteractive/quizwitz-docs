@@ -37,7 +37,7 @@ Turnaje sa dajú spustiť iba cez **Pokročilé nastavenia hry**.
 
    ![Snímka obrazovky menu „Spustiť kvíz“](/images/tutorials/tournament/tournament-start.png)
 
-2. Vo vyskakovacom okne vyber herný režim **Turnaj** a klikni na **Vytvoriť herný odkaz s týmito nastaveniami**.
+2. Vo vyskakovacom okne vyber herný režim **Turnajový režim** a klikni na **Vytvoriť herný odkaz s týmito nastaveniami**.
 
    ![Snímka obrazovky menu „Rozšírené možnosti hry“](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

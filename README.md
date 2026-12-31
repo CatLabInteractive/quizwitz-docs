@@ -43,7 +43,9 @@ Documentation pages are in the docs/ folder.
 
 Sidebar navigation is configured in sidebars.js.
 
-Images and static files are located in /assets/.
+Images and static files are located in /assets/. A translated image goes in `i18n/<lang>/assets/` with the same path. Pages without one show the English image.
+
+The app screenshots come from a script, in every language the app supports. See [`scripts/screenshots/README.md`](scripts/screenshots/README.md).
 
 ## Translations
 Translations live in this repository, in `i18n/<lang>/` (pages under `docusaurus-plugin-content-docs/current/`, site labels in the JSON files). They are no longer managed in Crowdin. To fix or improve a translation, edit the file and open a pull request.

@@ -34,8 +34,8 @@ Clica no **ícone de engrenagem** no canto superior esquerdo de uma pergunta par
 
 Personaliza como a pergunta se comporta durante o jogo:
 
-- **Pontuação baseada no tempo** - Recompensa jogadores que respondem mais rapidamente
-- **Múltiplas respostas corretas** - Permite mais do que uma escolha válida
+- **Pontuação baseada em tempo** - Recompensa jogadores que respondem mais rapidamente
+- **Várias respostas corretas** - Permite mais do que uma escolha válida
 - **Ordem aleatória das respostas** - Baralha as opções no ecrã
 - **Parar temporizador quando todos responderem** - Continua assim que todas as respostas chegarem
 - **Mostrar resultados da pergunta** - Mostra feedback depois da pergunta (ou desativa-o)

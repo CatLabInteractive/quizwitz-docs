@@ -62,7 +62,7 @@ Depois de o jogo terminar, ao premir Enter voltas diretamente ao ecrã de ligaç
 ## ⚙️ Configurações avançadas de jogo
 
 Queres mais controlo?  
-Escolhe **Configurações avançadas de jogo** e seleciona **Modo de conferência** no seletor de modo.  
+Escolhe **Configurações avançadas de jogo** e seleciona **Modo conferência** no seletor de modo.  
 Vais receber um link único com todas as opções que escolheste.
 
 - **Pedir o email dos jogadores:**  

@@ -34,7 +34,7 @@ Klicke auf das **Zahnrad-Symbol** oben links bei einer Frage, um das volle Einst
 
 Passe an, wie sich die Frage während des Spiels verhält:
 
-- **Punktevergabe nach Zeit** - Belohne Spieler, die schneller antworten
+- **Zeitbasierte Punktevergabe** - Belohne Spieler, die schneller antworten
 - **Mehrere richtige Antworten** - Erlaube mehr als eine gültige Antwortmöglichkeit
 - **Zufällige Antwortreihenfolge** - Mische die Optionen auf dem Bildschirm
 - **Timer stoppen, wenn alle geantwortet haben** - Gehe weiter, sobald alle Antworten eingegangen sind
@@ -63,7 +63,7 @@ Manche Themes können eine Frage in mehr als einem Bildschirmlayout zeigen. Wenn
 - **Anhang im Vollbild** - Das Bild oder Video im Slot **Während der Frage** füllt den ganzen Spielbildschirm; Fragetext und Optionen werden nicht dargestellt. Die Spieler lesen die Frage weiterhin auf ihrem eigenen Gerät und antworten dort. Ideal für Bildfragen wie *„Was ist das?“* und für Videofragen.
 - **Anhang im Vollbild ohne Timer** - Dasselbe, zusätzlich ist der Countdown ausgeblendet *(Emerald-Theme)*
 
-> ℹ️ Eine benutzerdefinierte Ansicht verändert nur Fragen, die ein Bild oder Video im Slot **Während der Frage** haben. Sie ist nicht dasselbe wie **Auf Spieler-Geräten anzeigen** (siehe [Anhänge](../editor/006-attachments.md)), das ein Bild auf die Handys der Spieler spiegelt.
+> ℹ️ Eine benutzerdefinierte Ansicht verändert nur Fragen, die ein Bild oder Video im Slot **Während der Frage** haben. Sie ist nicht dasselbe wie **Auf Spielergeräten anzeigen** (siehe [Anhänge](../editor/006-attachments.md)), das ein Bild auf die Handys der Spieler spiegelt.
 
 📘 Welche Ansichten verfügbar sind, hängt vom Theme ab - siehe die Seiten [Emerald-Theme](../advanced/011-emerald-theme.md) und [Theming](../advanced/010-theming.md).
 

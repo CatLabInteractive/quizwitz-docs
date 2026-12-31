@@ -5,7 +5,7 @@ title: Quizindstillinger
 
 # ⚙️ Quizindstillinger
 
-Når du opretter en quiz, skal du klikke på **Indstillinger** (tandhjulet) øverst i editoren for at åbne indstillingspanelet. Der indstiller du den overordnede opførsel og præsentation for **hele quizzen**. Luk panelet ved at klikke på lukkeknappen, klikke uden for panelet eller trykke på Escape.
+Når du opretter en quiz, skal du klikke på **Indstillinger** (tandhjulet) øverst i editoren for at åbne panelet **Spilindstillinger**. Der indstiller du den overordnede opførsel og præsentation for **hele quizzen**. Luk panelet ved at klikke på **Færdig** eller lukkeknappen, klikke uden for panelet eller trykke på Escape.
 
 | ![Åbn quizindstillinger](/images/open-quiz-options.png) | ![Quizindstillinger](/images/quiz-options.png) |
 | :-----------------------------------------------------: | :--------------------------------------------: |

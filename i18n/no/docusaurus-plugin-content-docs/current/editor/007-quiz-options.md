@@ -5,7 +5,7 @@ title: Quizalternativer
 
 # ⚙️ Quizalternativer
 
-Når du lager en quiz, klikker du på **Innstillinger** (tannhjulet) øverst i editoren for å åpne innstillingspanelet. Der konfigurerer du overordnet oppførsel og presentasjonsvalg for **hele quizen**. Lukk panelet ved å klikke på lukkeknappen, klikke utenfor panelet eller trykke på Escape.
+Når du lager en quiz, klikker du på **Innstillinger** (tannhjulet) øverst i editoren for å åpne panelet **Spillinnstillinger**. Der konfigurerer du overordnet oppførsel og presentasjonsvalg for **hele quizen**. Lukk panelet ved å klikke på **Ferdig** eller lukkeknappen, klikke utenfor panelet eller trykke på Escape.
 
 | ![Åpne quizalternativene](/images/open-quiz-options.png) | ![Quizalternativer](/images/quiz-options.png) |
 | :------------------------------------------------------: | :-------------------------------------------: |

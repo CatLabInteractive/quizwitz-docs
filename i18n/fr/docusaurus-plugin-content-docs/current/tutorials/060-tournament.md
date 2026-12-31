@@ -37,7 +37,7 @@ Les tournois ne peuvent être lancés qu’à partir de **Paramètres avancés d
 
    ![Une capture d’écran du menu « Démarrer le quiz »](/images/tutorials/tournament/tournament-start.png)
 
-2. Dans la fenêtre popup, sélectionnez le mode de jeu **Tournoi** et cliquez sur **Créer un lien de jeu avec ces paramètres**.
+2. Dans la fenêtre popup, sélectionnez le mode de jeu **Mode tournoi** et cliquez sur **Créer un lien de jeu avec ces paramètres**.
 
    ![Une capture d’écran du menu « Options de jeu avancées »](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

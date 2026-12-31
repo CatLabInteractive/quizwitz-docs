@@ -31,7 +31,7 @@ De loin, la façon la plus simple de changer l'aspect et l'ambiance du jeu est d
 
 ### Pièces jointes de la manche
 
-Vous pouvez également télécharger des images ou vidéos qui seront diffusées avant et après le jeu. Cela s'applique aussi aux manches : trouvez une image que vous souhaitez utiliser comme introduction de manche, allez dans les **paramètres de la manche**, désactivez **Afficher l'introduction de la manche** pour masquer l'introduction par défaut, et téléchargez votre image ou vidéo en tant que **Afficher avant la manche**. Lorsque la manche commence, l'image ou la vidéo s'affichera à la place de l'introduction par défaut.
+Vous pouvez également télécharger des images ou vidéos qui seront diffusées avant et après le jeu. Cela s'applique aussi aux manches : trouvez une image que vous souhaitez utiliser comme introduction de manche, allez dans les **paramètres de la manche**, désactivez **Afficher l'intro de la manche** pour masquer l'introduction par défaut, et téléchargez votre image ou vidéo en tant que **Afficher avant la manche**. Lorsque la manche commence, l'image ou la vidéo s'affichera à la place de l'introduction par défaut.
 
 ![Une capture d'écran des pièces jointes de la manche](/images/emerald/round-settings.png)
 
@@ -51,7 +51,7 @@ Toute la musique dans le jeu peut également être remplacée par des pièces jo
 
 ## Modificateurs du thème Emerald
 
-En plus des pièces jointes, vous pouvez aussi manipuler le thème Emerald avec des **paramètres de requête**. Ce sont des paramètres que vous pouvez ajouter à l'URL des **options avancées du jeu** - ils modifient l'apparence du thème.
+En plus des pièces jointes, vous pouvez aussi manipuler le thème Emerald avec des **paramètres de requête**. Ce sont des paramètres que vous pouvez ajouter à l'URL des **Options de jeu avancées** - ils modifient l'apparence du thème.
 
 Pour cela, nous commencerons avec un quiz exemple (sans pièces jointes) :  
 https://play.quizwitz.com/11486:gFUabUFh7i/emerald-theme-tutorial-default

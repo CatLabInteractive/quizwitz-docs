@@ -13,7 +13,7 @@ Möchtest du ein vollständiges Quiz-Erlebnis für Spieler oder Events erstellen
 
 Im Hauptmenü:
 
-1. Klicke auf **Create**
+1. Klicke auf **Erstellen**
 2. Wähle **Quiz** aus dem Dropdown-Menü
 
 ![QuizWitz create quiz](/images/create-quiz.png)
@@ -70,7 +70,7 @@ Oben im Editor steht **Gespeichert** oder **Ungespeicherte Änderungen**. Klicke
 
 Das Drei-Punkte-Menü am Ende der Kopfzeile enthält alles Weitere: die Ansichten **Bauen** und **Schreiben**, die Teamaktivität und die Optionen, das Quiz zu duplizieren oder zu löschen.
 
-> 📢 Um ein Quiz zu veröffentlichen, muss es **mindestens 14 Fragen** enthalten. Nach der Veröffentlichung wird es der Community zugänglich - du kannst es aber bei Bedarf später wieder zurückziehen. Nach dem Veröffentlichen zeigt die Schaltfläche **Veröffentlichen** den Text **Veröffentlicht** oder dass das Quiz in Prüfung ist. Klicke darauf, um **Veröffentlichung rückgängig machen** zu finden.
+> 📢 Um ein Quiz zu veröffentlichen, muss es **mindestens 14 Fragen** enthalten. Nach der Veröffentlichung wird es der Community zugänglich - du kannst es aber bei Bedarf später wieder zurückziehen. Nach dem Veröffentlichen zeigt die Schaltfläche **Veröffentlichen** den Text **Veröffentlicht** oder **In Prüfung**, solange das Quiz auf die Prüfung wartet. Klicke darauf, um **Zurückziehen** zu finden.
 
 > 📝 **Veröffentlichen ist vollkommen optional.** Du kannst jedes Quiz oder Round-About privat spielen, ohne es zu veröffentlichen. Das ist ideal für den persönlichen Gebrauch, zum Testen oder für private Events.
 

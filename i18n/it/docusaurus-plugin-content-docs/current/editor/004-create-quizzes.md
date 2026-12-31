@@ -70,7 +70,7 @@ L'intestazione mostra **Salvato** o **Modifiche non salvate**. Clicca su questo 
 
 Il menu con i tre puntini alla fine dell'intestazione contiene il resto: le viste **Costruisci** e **Scrivi**, l'attività del team e le opzioni per duplicare o eliminare il quiz.
 
-> 📢 Per pubblicare un quiz, deve contenere **almeno 14 domande**. Una volta pubblicato, diventa disponibile per la community, ma puoi annullarne la pubblicazione più tardi, se serve. Dopo la pubblicazione, il pulsante **Pubblica** mostra **Pubblicato**, oppure che il quiz è in revisione. Clicca sul pulsante per trovare **Annulla pubblicazione**.
+> 📢 Per pubblicare un quiz, deve contenere **almeno 14 domande**. Una volta pubblicato, diventa disponibile per la community, ma puoi annullarne la pubblicazione più tardi, se serve. Dopo la pubblicazione, il pulsante **Pubblica** mostra **Pubblicato**, oppure **In revisione** mentre il quiz attende la revisione. Clicca sul pulsante per trovare **Annulla pubblicazione**.
 
 > 📝 **La pubblicazione è del tutto facoltativa.** Puoi giocare privatamente a qualsiasi quiz o Round-About senza pubblicarlo. È perfetto per uso personale, test o eventi privati.
 

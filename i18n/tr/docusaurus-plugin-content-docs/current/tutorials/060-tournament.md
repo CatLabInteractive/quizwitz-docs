@@ -37,7 +37,7 @@ Turnuvalar yalnızca **Gelişmiş oyun ayarları** üzerinden başlatılabilir.
 
    ![‘Quizi başlat’ menüsünün ekran görüntüsü](/images/tutorials/tournament/tournament-start.png)
 
-2. Açılır pencerede **Turnuva** oyun modunu seç ve **Bu ayarlarla oynatma bağlantısı oluştur** düğmesine tıkla.
+2. Açılır pencerede **Turnuva modu** oyun modunu seç ve **Bu ayarlarla oyun bağlantısı oluştur** düğmesine tıkla.
 
    ![‘Gelişmiş oyun seçenekleri’ menüsünün ekran görüntüsü](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

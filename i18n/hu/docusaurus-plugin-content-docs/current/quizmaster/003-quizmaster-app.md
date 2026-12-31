@@ -37,7 +37,7 @@ Minden kérdésnek saját képernyője van a Quizmaster appban:
 Ezt fogod látni:
 
 - **Kérdésszám** - pl. az `1.1` a nyitóforduló nyitókérdését jelenti
-- **Kérdéstípus** - például feleletválasztós, a hozzá tartozó pontozási módosítókkal
+- **Kérdés típusa** - például feleletválasztós, a hozzá tartozó pontozási módosítókkal
 - **A kérdés hosszú változata** - ezt olvasd fel hangosan
 - **Kérdésinfó** - többek között az időzítő hosszával és a megszerezhető pontokkal
 - **Rövid kérdés** - a játékképernyőn megjelenő változat

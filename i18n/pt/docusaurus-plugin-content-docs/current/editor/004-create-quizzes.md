@@ -70,7 +70,7 @@ O cabeçalho mostra **Guardado** ou **Alterações não salvas**. Clica nesse es
 
 O menu de três pontos no fim do cabeçalho contém o resto: as vistas **Construir** e **Escrever**, a atividade da equipa e as opções para duplicar ou eliminar o quiz.
 
-> 📢 Para publicar um quiz, ele tem de conter **pelo menos 14 perguntas**. Depois de publicado, fica disponível para a comunidade - mas podes despublicá-lo mais tarde, se precisares. Depois de publicares, o botão **Publicar** mostra **Publicado**, ou que o quiz está em revisão. Clica nele para encontrar **Despublicar**.
+> 📢 Para publicar um quiz, ele tem de conter **pelo menos 14 perguntas**. Depois de publicado, fica disponível para a comunidade - mas podes despublicá-lo mais tarde, se precisares. Depois de publicares, o botão **Publicar** mostra **Publicado**, ou **Em revisão** enquanto o quiz aguarda a revisão. Clica nele para encontrar **Despublicar**.
 
 > 📝 **Publicar é totalmente opcional.** Podes jogar qualquer quiz ou Round-About em privado sem o publicar. Isto é ótimo para uso pessoal, testes ou eventos privados.
 

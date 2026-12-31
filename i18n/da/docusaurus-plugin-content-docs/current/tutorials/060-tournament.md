@@ -37,7 +37,7 @@ Turneringer kan kun startes fra **Avancerede spilindstillinger**.
 
    ![Et skærmbillede af menuen 'Start quiz'](/images/tutorials/tournament/tournament-start.png)
 
-2. Vælg spiltilstanden **Turnering** i pop op-vinduet, og klik på **Opret link til spillet med disse indstillinger**.
+2. Vælg spiltilstanden **Turneringstilstand** i pop op-vinduet, og klik på **Opret link til spillet med disse indstillinger**.
 
    ![Et skærmbillede af menuen 'Avancerede spilindstillinger'](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

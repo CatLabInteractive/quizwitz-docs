@@ -25,13 +25,13 @@ Määritä kierroksen asetukset napsauttamalla kierrospaneelissa **+ Asetus**:
 
 Seuraavat asetukset ovat käytettävissä useimmissa kierrostyypeissä:
 
-- **Näytä vain _X_ kysymystä** - Rajaa kierroksen tiettyyn määrään kysymyksiä
+- **Rajoita kysymyksiä** - Rajaa kierroksen tiettyyn määrään kysymyksiä
 - **Satunnainen kysymysjärjestys** - Sekoita kysymysten järjestys kierroksen sisällä
 - **Näytä kierroksen intro** - Näytä animoitu otsikko ennen kierroksen alkua
-- **Näytä kierroksen outro (välitilanne)** - Paljasta sijoitukset kierroksen lopussa
-- **Ryhmittele kaikki palaute yhdelle näytölle** - Kokoa kysymysten palaute yhteen jaksoon kierroksen päätyttyä
-- **Näytä kaikkien kysymysten palaute kierroksen lopussa** - Viivästä kysymysten palautetta kierroksen loppuun asti
-- **Pakota palaute jokaisen yksittäisen kysymyksen jälkeen** - Varmista välitön palaute
+- **Näytä kierroksen outro ja välitilanne** - Paljasta sijoitukset kierroksen lopussa
+- **Ryhmittele kaikki palaute** - Kokoa kysymysten palaute yhteen jaksoon kierroksen päätyttyä
+- **Näytä kaikki palaute lopussa** - Viivästä kysymysten palautetta kierroksen loppuun asti
+- **Pakota välitön palaute** - Varmista välitön palaute
   > ⚠️ Tällä on vaikutusta vain niissä kierros- ja kysymystyypeissä, joissa palaute muuten viivästyisi, kuten avoimissa kysymyksissä tai salamakierroksissa.
 
 📘 Lisätietoja palautteen ajoituksesta ja toiminnasta löydät kohdasta [kysymystyypit](../question-types/000-question-types.md).

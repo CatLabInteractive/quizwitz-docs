@@ -5,7 +5,7 @@ title: Quiz seçenekleri
 
 # ⚙️ Quiz seçenekleri
 
-Bir quiz oluştururken ayarlar panelini açmak için editörün üst kısmındaki **Ayarlar** düğmesine (dişli simgesi) tıkla. **Quizin tamamı** için genel davranışı ve sunum seçeneklerini burada yapılandırırsın. Paneli kapatmak için kapatma düğmesine tıkla, panelin dışına tıkla veya Escape tuşuna bas.
+Bir quiz oluştururken **Oyun ayarları** panelini açmak için editörün üst kısmındaki **Ayarlar** düğmesine (dişli simgesi) tıkla. **Quizin tamamı** için genel davranışı ve sunum seçeneklerini burada yapılandırırsın. Paneli kapatmak için **Bitti** veya kapatma düğmesine tıkla, panelin dışına tıkla veya Escape tuşuna bas.
 
 | ![Quiz seçeneklerini açma](/images/open-quiz-options.png) | ![Quiz seçenekleri](/images/quiz-options.png) |
 | :-------------------------------------------------------: | :-------------------------------------------: |

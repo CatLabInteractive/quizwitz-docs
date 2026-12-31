@@ -25,13 +25,13 @@ Klicka på **+ Inställning** i rundpanelen för att konfigurera rundans alterna
 
 Följande alternativ finns för de flesta rundtyper:
 
-- **Visa bara _X_ frågor** - Begränsar rundan till ett visst antal frågor
+- **Begränsa antal frågor** - Begränsar rundan till ett visst antal frågor
 - **Slumpmässig frågeordning** - Blanda frågornas ordning inom rundan
 - **Visa rundans intro** - Visa en animerad titel innan rundan börjar
-- **Visa rundans avslutning (mellanställning)** - Visa rankningen i slutet av rundan
-- **Gruppera all feedback på en skärm** - Samla feedbacken för frågorna i ett block när rundan är slut
-- **Visa all feedback för frågorna i slutet av rundan** - Fördröj feedbacken för frågorna tills rundan är slut
-- **Tvinga feedback efter varje enskild fråga** - Säkerställ omedelbar feedback
+- **Visa rundans avslutning och mellanställning** - Visa rankningen i slutet av rundan
+- **Gruppera all feedback** - Samla feedbacken för frågorna i ett block när rundan är slut
+- **Visa all feedback i slutet** - Fördröj feedbacken för frågorna tills rundan är slut
+- **Tvinga omedelbar feedback** - Säkerställ omedelbar feedback
   > ⚠️ Det här gäller bara i rund- och frågetyper där feedbacken annars skulle fördröjas, till exempel öppna frågor eller blixtrundor.
 
 📘 Se [frågetyper](../question-types/000-question-types.md) för mer information om när och hur feedback visas.
@@ -61,7 +61,7 @@ De här poängalternativen finns i panelen med rundalternativ när du redigerar 
 Vissa rundtyper och poängalternativ visar en kort förklaring på spelskärmen före den första frågan, till exempel *”Svara rätt på flera frågor i följd för att nå högre Level och få bonuspoäng.”* när en runda använder Strike-poängsättning. Klicka på **+ Rundans förklaring** i rundans inledning för att ersätta texten med din egen. Du kan också använda den för att förklara en vanlig Trivia-runda, som inte har någon förklaring som standard.
 
 - Lämna fältet tomt för att behålla rundtypens standardförklaring.
-- Om du vill dölja standardförklaringen avmarkerar du **Visa rundans förklaring** i rundans öppning. Alternativet visas bara när rundtypen eller poängmetoden har en standardförklaring. Din egen förklaring till rundan visas alltid.
+- Om du vill dölja standardförklaringen avmarkerar du **Visa rundförklaring** i rundans öppning. Alternativet visas bara när rundtypen eller poängmetoden har en standardförklaring. Din egen förklaring till rundan visas alltid.
 - Rundans förklaring översätts som all annan text: lägg till den på alla språk i ditt quiz.
 - När en quizmaster leder quizet hoppar spelskärmen över rundans förklaring. Använd i stället quizmastermanuset nedan.
 

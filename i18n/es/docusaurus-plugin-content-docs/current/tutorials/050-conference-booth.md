@@ -25,7 +25,7 @@ Para mantenerlo fresco, asegúrate de tener muchas preguntas - suficientes para 
 
 1. **Elige “Quiz”** en el menú Crear y ponle un nombre a tu quiz. Configura el idioma correcto.
 2. **Agrega 3 rondas** y nómbralas (por ejemplo: Ronda 1, Ronda 2, Ronda 3).
-3. En la **configuración de rondas** (icono de engranaje), activa **“Mostrar solo x preguntas”** y pon el número en 5.  
+3. En los **Ajustes de la ronda** (icono de engranaje), activa **“Mostrar solo x preguntas”** y pon el número en 5.  
    También activa **“Orden aleatorio de preguntas”** - si no, el juego siempre seleccionará las primeras 5 preguntas.  
    Repite para cada ronda.
 
@@ -66,7 +66,7 @@ Elige **Ajustes avanzados del juego** y selecciona **Modo conferencia** en el se
 Obtendrás un enlace único con todas tus opciones seleccionadas.
 
 - **Pedir correo electrónico de los jugadores:**  
-  ¡Recopila correos de visitantes para tu stand! Si activas esto, asegúrate también de configurar tu **URL de política de privacidad**.
+  ¡Recopila correos de visitantes para tu stand! Si activas esto, asegúrate también de configurar tu **URL de la política de privacidad**.
 - Al lanzar un juego vía el enlace de opciones avanzadas, es posible que te pidan iniciar sesión antes de comenzar - esto verifica tu contenido y licencias.
 
 ![Captura de pantalla de configuración avanzada del juego](/images/tutorials/conference/advanced_game_settings.png)

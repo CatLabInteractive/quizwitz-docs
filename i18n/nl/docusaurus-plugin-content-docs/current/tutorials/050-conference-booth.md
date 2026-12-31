@@ -25,7 +25,7 @@ Zorg dat je genoeg vragen hebt om het fris te houden - genoeg om te blijven vari
 
 1. **Kies “Quiz”** in het Maak-menu en geef je quiz een naam. Stel de juiste taal in.
 2. **Voeg 3 rondes toe** en geef ze een naam (bijvoorbeeld: Ronde 1, Ronde 2, Ronde 3).
-3. Schakel in **Ronde instellingen** (cog icon) **"Toon slechts x vragen"** in en zet het nummer op 5.  
+3. Schakel in **Ronde-instellingen** (cog icon) **"Toon slechts x vragen"** in en zet het nummer op 5.  
    Zet ook **“Willekeurige vraagvolgorde”** aan - anders kiest het spel altijd de eerste 5 vragen.  
    Herhaal dit voor elke ronde.
 

@@ -22,8 +22,8 @@ Laat het spel een willekeurige set vragen uit je pool kiezen, zodat elke keer sp
 
 - Kies **Quiz** in het Maak menu en geef je quiz een naam. Stel de correcte taal in.
 - Maak 3 rondes, noem ze (bijv. Round 1, Round 2, Round 3).
-- Schakel bij **Ronde instellingen** (tandwiel icoon) **Toon slechts x vragen** in en stel dit in op 5.
-- Schakel **Willekeurige vraagvolgorde** in zodat het spel niet altijd dezelfde vragen eerst kiest.
+- Schakel bij **Ronde-instellingen** (tandwiel icoon) **Toon slechts x vragen** in en stel dit in op 5.
+- Schakel **Vragen in willekeurige volgorde** in zodat het spel niet altijd dezelfde vragen eerst kiest.
 
 Herhaal deze stappen voor elke ronde in de quiz.
 
@@ -37,7 +37,7 @@ Toernooien kunnen alleen gestart worden vanuit **Geavanceerde spelinstellingen**
 
    ![Een screenshot van het 'Start quiz' menu](/images/tutorials/tournament/tournament-start.png)
 
-2. Selecteer in het popup venster de **Toernooi** spelmodus en klik op **Speellink aanmaken met deze instellingen**.
+2. Selecteer in het popup venster de spelmodus **Toernooimodus** en klik op **Speellink aanmaken met deze instellingen**.
 
    ![Een screenshot van het 'Geavanceerde spelopties' menu](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

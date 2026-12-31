@@ -168,4 +168,15 @@ const config = {
 
 };
 
-module.exports = config;
+// Docusaurus builds one language at a time and sets this variable. An image in
+// i18n/<lang>/assets/ replaces the one with the same path in assets/. Without a
+// translated image, the page shows the English one. See scripts/screenshots/.
+// This must be a function: the file is loaded once, the function runs for every
+// language.
+module.exports = () => {
+  const locale = process.env.DOCUSAURUS_CURRENT_LOCALE || config.i18n.defaultLocale;
+  return {
+    ...config,
+    staticDirectories: [ `i18n/${locale}/assets`, ...config.staticDirectories ],
+  };
+};

@@ -70,7 +70,7 @@ Hlavička ukazuje **Uložené** alebo **Neuložené zmeny**. Kvíz uložíš kli
 
 Menu s tromi bodkami na konci hlavičky obsahuje všetko ostatné: zobrazenia **Zostaviť** a **Písať**, aktivitu tímu a možnosti kvíz duplikovať alebo zmazať.
 
-> 📢 Na publikovanie musí kvíz obsahovať **aspoň 14 otázok**. Po publikovaní bude dostupný komunite - ale ak budeš potrebovať, môžeš neskôr zrušiť jeho publikovanie. Po publikovaní tlačidlo **Publikovať** ukazuje **Publikované** alebo to, že kvíz je v recenzii. Po kliknutí naň nájdeš **Zrušiť publikovanie**.
+> 📢 Na publikovanie musí kvíz obsahovať **aspoň 14 otázok**. Po publikovaní bude dostupný komunite - ale ak budeš potrebovať, môžeš neskôr zrušiť jeho publikovanie. Po publikovaní tlačidlo **Publikovať** ukazuje **Publikované** alebo **V recenzii**, kým kvíz čaká na recenziu. Po kliknutí naň nájdeš **Zrušiť publikovanie**.
 
 > 📝 **Publikovanie je úplne voliteľné.** Akýkoľvek kvíz alebo Round-About môžeš hrať súkromne bez publikovania. Je to super na osobné použitie, testovanie alebo súkromné podujatia.
 
@@ -93,7 +93,7 @@ Keď chceš svoj kvíz otestovať alebo spustiť, ulož ho a klikni v hlavičke 
 Chceš si nasimulovať celý priebeh kvízu? Použi pokročilé testovacie nástroje:
 
 - **Simulovať** - Spusti testovacie hranie s botmi (bez prezentácie)
-- **Simulovať live** - Nasimuluj celú hru [QuizWitz Live](../quizmaster/001-introduction.md) s botmi vrátane zobrazení quizmastera, poroty a hráča
+- **Simulovať naživo** - Nasimuluj celú hru [QuizWitz Live](../quizmaster/001-introduction.md) s botmi vrátane zobrazení quizmastera, poroty a hráča
 
 ---
 

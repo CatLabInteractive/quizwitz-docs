@@ -70,7 +70,7 @@ Editörün üst kısmında **Kaydedildi** veya **Kaydedilmemiş değişiklikler*
 
 Üst çubuğun sonundaki üç nokta menüsünde geri kalan her şey bulunur: **Oluştur** ve **Yaz** görünümleri, ekip etkinliği ve quizi çoğaltma veya silme seçenekleri.
 
-> 📢 Bir quizi yayınlamak için quizin **en az 14 soru** içermesi gerekir. Yayınlandığında toplulukta kullanılabilir hale gelir - ancak gerekirse daha sonra yayından kaldırabilirsin. Yayınladıktan sonra **Yayınla** düğmesinde **Yayınlandı** yazar veya quizin incelemede olduğu gösterilir. **Yayından kaldır** seçeneğini bulmak için düğmeye tıkla.
+> 📢 Bir quizi yayınlamak için quizin **en az 14 soru** içermesi gerekir. Yayınlandığında toplulukta kullanılabilir hale gelir - ancak gerekirse daha sonra yayından kaldırabilirsin. Yayınladıktan sonra **Yayınla** düğmesinde **Yayınlandı** yazar, quiz inceleme beklerken ise **İncelemede** yazar. **Yayından kaldır** seçeneğini bulmak için düğmeye tıkla.
 
 > 📝 **Yayınlamak tamamen isteğe bağlıdır.** Herhangi bir quizi veya Round-About'u yayınlamadan gizli olarak oynayabilirsin. Bu, kişisel kullanım, test veya özel etkinlikler için idealdir.
 

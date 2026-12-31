@@ -34,7 +34,7 @@ Cliquez sur l'**icône d'engrenage** en haut à gauche d'une question pour ouvri
 
 Personnalisez comment la question se comporte pendant la partie :
 
-- **Notation basée sur le temps** - Récompense les joueurs qui répondent plus vite
+- **Score basé sur le temps** - Récompense les joueurs qui répondent plus vite
 - **Plusieurs bonnes réponses** - Autorisez plus d'un choix valide
 - **Ordre aléatoire des réponses** - Mélangez les options à l'écran
 - **Arrêter le minuteur lorsque toutes les réponses sont reçues** - Passez à la suite dès que toutes les réponses sont entrées

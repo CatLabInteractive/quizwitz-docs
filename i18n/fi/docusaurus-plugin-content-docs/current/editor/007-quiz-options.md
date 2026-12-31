@@ -5,7 +5,7 @@ title: Visan asetukset
 
 # ⚙️ Visan asetukset
 
-Kun luot visaa, avaa asetuspaneeli napsauttamalla editorin yläpalkissa **Asetukset** (hammasratas). Siellä määrität toiminnan ja esitystavan **koko visalle**. Sulje paneeli napsauttamalla sulkemispainiketta tai paneelin ulkopuolelta, tai paina Escape.
+Kun luot visaa, avaa **Pelin asetukset** -paneeli napsauttamalla editorin yläpalkissa **Asetukset** (hammasratas). Siellä määrität toiminnan ja esitystavan **koko visalle**. Sulje paneeli napsauttamalla **Valmis**-painiketta, sulkemispainiketta tai paneelin ulkopuolelta, tai paina Escape.
 
 | ![Visan asetusten avaaminen](/images/open-quiz-options.png) | ![Visan asetukset](/images/quiz-options.png) |
 | :---------------------------------------------------------: | :------------------------------------------: |

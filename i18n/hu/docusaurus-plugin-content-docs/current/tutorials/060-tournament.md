@@ -22,7 +22,7 @@ Versenykvíz készítésekor legyen rövid és izgalmas. Ha a látogatóknak tú
 
 - Válaszd a **Kvíz** lehetőséget a Létrehozás menüben, és nevezd el a kvízedet. Állítsd be a megfelelő nyelvet.
 - Hozz létre 3 kört, és nevezd el őket (pl. 1. kör, 2. kör, 3. kör).
-- Minden **Körbeállítások** résznél (fogaskerék ikon) kapcsold be a **Csak x kérdés megjelenítése** opciót, és állítsd 5-re.
+- Minden **Forduló beállításai** résznél (fogaskerék ikon) kapcsold be a **Csak x kérdés megjelenítése** opciót, és állítsd 5-re.
 - Kapcsold be a **Véletlenszerű kérdéssorrend** opciót, hogy a játék ne mindig ugyanazokat a kérdéseket válassza ki először.
 
 Ismételd meg ezeket a lépéseket a kvíz minden körénél.
@@ -37,7 +37,7 @@ Versenyeket csak a **Haladó játékbeállítások** ablakból lehet elindítani
 
    ![Képernyőkép a 'Kvíz indítása' menüről](/images/tutorials/tournament/tournament-start.png)
 
-2. A felugró ablakban válaszd a **Verseny** játékmódot, majd kattints a **Játék link létrehozása ezekkel a beállításokkal** gombra.
+2. A felugró ablakban válaszd a **Verseny mód** játékmódot, majd kattints a **Játéklink létrehozása ezekkel a beállításokkal** gombra.
 
    ![Képernyőkép a 'Speciális játékbeállítások' menüről](/images/tutorials/tournament/tournament-advanced-game-settings.png)
 

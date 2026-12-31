@@ -5,7 +5,7 @@ title: Ronde-opties
 
 # 🔄 Ronde-opties
 
-Elke ronde heeft een specifiek **type**. De standaard is **Multiple Choice (Trivia)**, maar voel je vrij om te testen en experimenteren met alle beschikbare types. Op deze pagina worden de instellingen en bijlagen uitgelegd die je per ronde kunt configureren.
+Elke ronde heeft een specifiek **type**. De standaard is **Trivia**, maar voel je vrij om te testen en experimenteren met alle beschikbare types. Op deze pagina worden de instellingen en bijlagen uitgelegd die je per ronde kunt configureren.
 
 📘 Voor een gedetailleerd overzicht van alle ronde types, bezoek de [documentatie over ronde types](../round-types/000-round-types.md).
 
@@ -25,13 +25,13 @@ Om de opties van een ronde te configureren, klik je op **+ Instelling** in het r
 
 De volgende opties zijn beschikbaar voor de meeste ronde types:
 
-- **Toon alleen _X_ vragen** - Beperkt de ronde tot een specifiek aantal vragen
-- **Willekeurige vraagvolgorde** - Schud de volgorde van vragen binnen de ronde
-- **Toon ronde-intro** - Toon een geanimeerde titel voordat de ronde begint
-- **Toon ronde-outro (tussenstand)** - Toon de rangschikking aan het einde van de ronde
-- **Groeperen van alle feedback in één scherm** - Verzamel alle vraagfeedback in één blok nadat de ronde is geëindigd
-- **Toon alle vraagfeedback aan het einde van de ronde** - Stel vraagfeedback uit tot het einde van de ronde
-- **Forceer feedback na elke individuele vraag** - Zorg voor directe feedback
+- **Vragen beperken** - Beperkt de ronde tot een specifiek aantal vragen
+- **Vragen in willekeurige volgorde** - Schud de volgorde van vragen binnen de ronde
+- **Toon de ronde-intro** - Toon een geanimeerde titel voordat de ronde begint
+- **Toon ronde-outro en tussenstand** - Toon de rangschikking aan het einde van de ronde
+- **Groepeer alle feedback** - Verzamel alle vraagfeedback in één blok nadat de ronde is geëindigd
+- **Toon alle feedback aan het einde** - Stel vraagfeedback uit tot het einde van de ronde
+- **Directe feedback forceren** - Zorg voor directe feedback
   > ⚠️ Dit werkt alleen in ronde- en vraagtypes waar feedback anders uitgesteld zou worden, zoals open vragen of lightning rounds.
 
 📘 Zie [vraagtypes](../question-types/000-question-types.md) voor meer informatie over timing en gedrag van feedback.
@@ -42,7 +42,7 @@ De volgende opties zijn beschikbaar voor de meeste ronde types:
 
 QuizWitz biedt flexibele scoring om het eerlijk en boeiend te houden voor alle spelers.
 
-- **Tijdgebaseerde scoring** - Spelers verdienen meer punten voor snellere antwoorden.
+- **Tijdgebaseerde punten** - Spelers verdienen meer punten voor snellere antwoorden.
   - Voor de meeste vraagtypen nemen tijdgebaseerde punten **continu af per microseconde**: hoe sneller je antwoordt, hoe meer punten je scoort.
   - Voor **alleen open vragen**, worden tijdbased punten verdeeld in blokken. Bijvoorbeeld: antwoorden in het eerste blok (bijv. eerste paar seconden) verdienen **100%** van het tijdbased gedeelte, het volgende blok verdient **80%**, enzovoorts. Dit helpt om het speelveld gelijk te trekken voor langzamere typers.
 
@@ -61,7 +61,7 @@ Deze score-opties vind je in het ronde-opties paneel tijdens het bewerken van ee
 Sommige rondetypes en puntenstrategieën tonen vóór de eerste vraag een korte uitleg op het spelscherm, bijvoorbeeld *"Beantwoord opeenvolgende vragen juist om te stijgen op de ladder en bonuspunten te verdienen."* wanneer een ronde de Strike-puntentelling gebruikt. Klik op **+ Uitleg over de ronde** in de ronde-opening om die tekst door je eigen tekst te vervangen. Je kunt dit ook gebruiken om een gewone Trivia-ronde uit te leggen, die standaard geen uitleg heeft.
 
 - Laat het veld leeg om de standaarduitleg van het rondetype te behouden.
-- Wil je de standaarduitleg verbergen, vink dan **Toon uitleg over de ronde** uit in de ronde-opening. Die optie verschijnt alleen als het rondetype of de puntentelling een standaarduitleg heeft. Je eigen uitleg over de ronde wordt altijd getoond.
+- Wil je de standaarduitleg verbergen, vink dan **Uitleg over de ronde tonen** uit in de ronde-opening. Die optie verschijnt alleen als het rondetype of de puntentelling een standaarduitleg heeft. Je eigen uitleg over de ronde wordt altijd getoond.
 - De uitleg over de ronde wordt vertaald zoals elke andere tekst: voeg hem toe in elke taal van je quiz.
 - Wanneer een quizmaster de quiz presenteert, slaat het spelscherm de uitleg over de ronde over. Gebruik in dat geval het quizmasterscript hieronder.
 

@@ -13,7 +13,7 @@ Wil je een complete quizervaring bouwen voor spelers of evenementen? Deze gids b
 
 Vanaf het hoofdmenu:
 
-1. Klik op **Create**
+1. Klik op **Aanmaken**
 2. Kies **Quiz** uit de keuzelijst
 
 ![QuizWitz create quiz](/images/create-quiz.png)
@@ -45,7 +45,7 @@ In de hoofdeditor kun je:
 - Ronden of vragen herschikken met de **pijltjestoetsen**
 - Ronden of vragen verwijderen met het **prullenbak-icoon**
 
-> 💡 Gebruik de **Import questions** tool om snel meerdere vragen tegelijk toe te voegen. Volg de instructies op het scherm en [controleer of alles correct is geïmporteerd](../editor/015-importing-questions.md).
+> 💡 Gebruik de **Importeer vragen** tool om snel meerdere vragen tegelijk toe te voegen. Volg de instructies op het scherm en [controleer of alles correct is geïmporteerd](../editor/015-importing-questions.md).
 
 ---
 
@@ -70,7 +70,7 @@ Bovenaan in de editor staat **Bewaard** of **Niet-opgeslagen wijzigingen**. Klik
 
 Het menu met de drie puntjes aan het einde van de balk bevat de rest: de weergaven **Bouwen** en **Schrijven**, de teamactiviteit en de opties om de quiz te dupliceren of te verwijderen.
 
-> 📢 Om een quiz te publiceren, moet hij **minstens 14 vragen** bevatten. Eenmaal gepubliceerd is hij beschikbaar voor de community - maar je kunt hem later ook weer terugtrekken indien nodig. Na het publiceren staat op de knop **Publiceren** de tekst **Gepubliceerd**, of dat de quiz in beoordeling is. Klik erop om **Publicatie ongedaan maken** te vinden.
+> 📢 Om een quiz te publiceren, moet hij **minstens 14 vragen** bevatten. Eenmaal gepubliceerd is hij beschikbaar voor de community - maar je kunt hem later ook weer terugtrekken indien nodig. Na het publiceren staat op de knop **Publiceren** de tekst **Gepubliceerd**, of **In beoordeling** zolang de quiz op beoordeling wacht. Klik erop om **Publicatie ongedaan maken** te vinden.
 
 > 📝 **Publiceren is geheel optioneel.** Je kunt elke quiz of Round-About privé spelen zonder deze te publiceren. Dit is ideaal voor persoonlijk gebruik, testen of privé-evenementen.
 

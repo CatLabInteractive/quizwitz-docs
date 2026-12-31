@@ -5,7 +5,7 @@ title: Kvízbeállítások
 
 # ⚙️ Kvízbeállítások
 
-Kvíz létrehozásakor kattints a szerkesztő fejlécében a **Beállítások** gombra (a fogaskerékre) a beállítások panel megnyitásához. Itt állíthatod be az általános működést és a megjelenítési opciókat a **teljes kvízre**. A panel bezárásához kattints a bezárás gombra vagy a panelen kívülre, vagy nyomd meg az Escape billentyűt.
+Kvíz létrehozásakor kattints a szerkesztő fejlécében a **Beállítások** gombra (a fogaskerékre) a **Játékbeállítások** panel megnyitásához. Itt állíthatod be az általános működést és a megjelenítési opciókat a **teljes kvízre**. A panel bezárásához kattints a **Kész** gombra, a bezárás gombra vagy a panelen kívülre, vagy nyomd meg az Escape billentyűt.
 
 | ![Kvízbeállítások megnyitása](/images/open-quiz-options.png) | ![Kvízbeállítások](/images/quiz-options.png) |
 | :----------------------------------------------------------: | :------------------------------------------: |
@@ -48,9 +48,9 @@ Dobd fel a kvízedet képekkel, hanggal vagy videóval meghatározott helyeken:
 
 🎥 Használhatod a [kész oktatóvideóinkat](https://drive.google.com/drive/folders/1-KgABfLJ7cblm0aqxb7niMdGmTd3UXZC), hogy segíts a játékosoknak csatlakozni.
 
-- **Játék közbeni outro** - (Csak hang) A győztes felfedésének képernyője alatt játszódik le
+- **A játék zárása alatt** - (Csak hang) A győztes felfedésének képernyője alatt játszódik le
 
-A logók, a várakozó képernyő, a háttér és a csatlakozási képernyő a beállítások panel **Branding és képernyők** részében találhatók. A kvíz előtti és utáni mellékleteket magában a kvízben adod hozzá, az elején és a végén.
+A logók, a várakozó képernyő, a háttér és a csatlakozási képernyő a beállítások panel **Arculat és képernyők** részében találhatók. A kvíz előtti és utáni mellékleteket magában a kvízben adod hozzá, az elején és a végén.
 
 📘 Technikai részletekért és ajánlásokért nézd meg a [csatolmányok útmutatóját](../editor/006-attachments.md).
 
@@ -83,6 +83,6 @@ Először kapcsold be a **Quizmaster vezeti** beállítást a beállítások pan
 Adj egyedi quizmaster utasításokat ehhez:
 
 - **Kvízbevezető**
-- **Kvíz-outro**
+- **Kvíz zárása**
 
 Ezek a [Quizmaster appban](../quizmaster/001-introduction.md) látszanak, amikor QuizWitz Live-ot használsz.

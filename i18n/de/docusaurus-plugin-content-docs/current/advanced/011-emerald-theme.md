@@ -31,7 +31,7 @@ Bei weitem der einfachste Weg, das Aussehen und Gefühl des Spiels zu ändern, i
 
 ### Runden-Anhänge
 
-Du kannst auch Bilder oder Videos hochladen, die vor und nach dem Spiel abgespielt werden. Das gilt auch für Runden: Finde ein Bild, das du als Runden-Einführung verwenden möchtest, gehe zu den **Rundeneinstellungen**, deaktiviere **Runden-Einführung anzeigen** um die Standard-Einführung zu verbergen, und lade dein Bild oder Video als **Vor der Runde zeigen** hoch. Wenn die Runde startet, wird das Bild oder Video anstelle der Standard-Einführung angezeigt.
+Du kannst auch Bilder oder Videos hochladen, die vor und nach dem Spiel abgespielt werden. Das gilt auch für Runden: Finde ein Bild, das du als Runden-Einführung verwenden möchtest, gehe zu den **Rundeneinstellungen**, deaktiviere **Runden-Intro anzeigen** um die Standard-Einführung zu verbergen, und lade dein Bild oder Video als **Vor der Runde anzeigen** hoch. Wenn die Runde startet, wird das Bild oder Video anstelle der Standard-Einführung angezeigt.
 
 ![Ein Screenshot der Runden-Anhänge](/images/emerald/round-settings.png)
 

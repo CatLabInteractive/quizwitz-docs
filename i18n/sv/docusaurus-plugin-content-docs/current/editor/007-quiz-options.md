@@ -5,7 +5,7 @@ title: Quizalternativ
 
 # ⚙️ Quizalternativ
 
-När du skapar ett quiz klickar du på **Inställningar** (kugghjulet) högst upp i redigeraren för att öppna inställningspanelen. Där konfigurerar du övergripande beteende och presentationsalternativ för **hela quizet**. Stäng panelen genom att klicka på stängknappen, klicka utanför panelen eller trycka på Escape.
+När du skapar ett quiz klickar du på **Inställningar** (kugghjulet) högst upp i redigeraren för att öppna panelen **Spelinställningar**. Där konfigurerar du övergripande beteende och presentationsalternativ för **hela quizet**. Stäng panelen genom att klicka på **Klar** eller stängknappen, klicka utanför panelen eller trycka på Escape.
 
 | ![Öppna quizalternativ](/images/open-quiz-options.png) | ![Quizalternativ](/images/quiz-options.png) |
 | :----------------------------------------------------: | :-----------------------------------------: |
